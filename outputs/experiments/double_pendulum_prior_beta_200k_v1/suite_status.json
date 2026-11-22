@@ -1,0 +1,7 @@
+{
+  "stage": 3,
+  "label": "逐run先验评估与Flow训练",
+  "status": "interrupted",
+  "updated_utc": "2026-11-19T13:05:23Z",
+  "error": "KeyboardInterrupt: "
+}

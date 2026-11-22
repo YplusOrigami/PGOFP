@@ -297,8 +297,9 @@
         "previous_config_hash": "5eefea1344114413"
       }
     ],
-    "started_utc": "2026-11-19T10:45:34Z",
-    "pid": 115505
+    "started_utc": "2026-11-19T10:46:38Z",
+    "pid": 119299,
+    "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_prior_beta_300k_v1/runs/double_pendulum_prior_beta_300k_v1__inverted_double_pendulum__mpc__beta0__s0__6c4087"
   },
   {
     "run_key": "double_pendulum_prior_beta_300k_v1__inverted_double_pendulum__mpc__beta0__s1",
@@ -373,8 +374,9 @@
         "previous_config_hash": "b5386f1793908919"
       }
     ],
-    "started_utc": "2026-11-19T10:45:34Z",
-    "pid": 115506
+    "started_utc": "2026-11-19T10:46:38Z",
+    "pid": 119300,
+    "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_prior_beta_300k_v1/runs/double_pendulum_prior_beta_300k_v1__inverted_double_pendulum__mpc__beta0__s1__ec3b06"
   },
   {
     "run_key": "double_pendulum_prior_beta_300k_v1__inverted_double_pendulum__mpc__beta0__s2",
@@ -449,7 +451,8 @@
         "previous_config_hash": "55f42bf7efce6f3a"
       }
     ],
-    "started_utc": "2026-11-19T10:45:34Z",
-    "pid": 115507
+    "started_utc": "2026-11-19T10:46:38Z",
+    "pid": 119301,
+    "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_prior_beta_300k_v1/runs/double_pendulum_prior_beta_300k_v1__inverted_double_pendulum__mpc__beta0__s2__ac187d"
   }
 ]

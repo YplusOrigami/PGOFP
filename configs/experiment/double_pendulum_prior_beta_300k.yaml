@@ -1,14 +1,15 @@
-# 2 priors x 3 betas x 3 training seeds = 18 independent Flow runs.
+# MPC prior only x 5 betas x 3 training seeds = 15 independent Flow runs.
+# Betas run in the listed order (run_key list order == launch order under max_parallel).
 # Read by benchmark_suite via launch_double_pendulum_300k.sh.
 suite:
-  name: double_pendulum_prior_beta_300k_v1
+  name: double_pendulum_mpc_beta_sweep_200k_v1
   device: cuda
-  flow_steps: 300000
+  flow_steps: 200000
   max_parallel: 3
   wandb_online: false
   seeds: [0, 1, 2]
-  betas: [0.0, 0.5, 1.0]
-  ppo_envs: [inverted_double_pendulum]
+  betas: [1.0, 0.75, 0.5, 0.0, 0.25]
+  ppo_envs: []
   pid_envs: []
   mpc_envs: [inverted_double_pendulum]
   prior_seed: 100
@@ -34,7 +35,7 @@ suite:
     - source=constant
     - condition.mode=public_state
     - condition.use_controller_features=false
-    - train.total_env_steps=300000
+    - train.total_env_steps=200000
     - train.num_envs=1
     - train.learning_starts=5000
     - train.utd_ratio=1.0

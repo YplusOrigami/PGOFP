@@ -1,0 +1,57 @@
+{
+  "run_id": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s2__639958",
+  "parent_run_id": null,
+  "outcome": "completed",
+  "config_hash": "9bb5c275aaaded56",
+  "provenance": {
+    "utc_time": "2026-11-20T12:18:00Z",
+    "python": "3.10.12",
+    "platform": "Linux-5.10.134-16.3.al8.x86_64-x86_64-with-glibc2.35",
+    "machine": "x86_64",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.2.6",
+      "gymnasium": "1.4.0",
+      "mujoco": "3.16.0",
+      "omegaconf": "2.3.0",
+      "tensorboard": "2.18.0",
+      "wandb": "0.31.0"
+    },
+    "cuda_available": true,
+    "cuda_device": "NVIDIA A100-SXM4-80GB",
+    "torch_threads": 1,
+    "git": {
+      "commit": "89fb80d93a09248c7e691ab6a9ce2ec0084c1168",
+      "dirty": true
+    }
+  },
+  "env_spec_hash": "08a1d9a83dd73b61",
+  "controller_versions": [
+    "double_pendulum_cem_v1"
+  ],
+  "smoke": false,
+  "updated_utc": "2026-11-20T12:18:01Z",
+  "summary": {
+    "outcome": "completed",
+    "env_transitions": 200000,
+    "gradient_steps": 195001,
+    "wall_time_sec": 14795.674922943115,
+    "best_eval_return": 4866.655865998522,
+    "final_eval": {
+      "eval/return_mean": 2298.4826533043374,
+      "eval/return_std": 3238.9531239701487,
+      "eval/length_mean": 247.9,
+      "eval/failure_rate": 1.0,
+      "eval/episodes": 10.0,
+      "eval/action_saturation": 0.13810202027029886,
+      "eval/action_smoothness": 0.9676406171336117,
+      "eval_representative/return_mean": 3789.127992719368,
+      "eval_representative/return_std": 4518.246944745908,
+      "eval_representative/length_mean": 407.2,
+      "eval_representative/failure_rate": 0.6,
+      "eval_representative/episodes": 5.0,
+      "eval_representative/action_saturation": 0.08573333333333333,
+      "eval_representative/action_smoothness": 1.0535204692285134
+    }
+  }
+}

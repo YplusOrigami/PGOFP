@@ -1,14 +1,14 @@
 {
   "matrix_id": "double_pendulum_prior_beta_300k_v1",
   "created_utc": "2026-11-17T17:55:12Z",
-  "updated_utc": "2026-11-19T10:46:38Z",
+  "updated_utc": "2026-11-19T10:51:37Z",
   "counts": {
     "planned": 6,
-    "running": 3,
+    "running": 0,
     "completed": 6,
     "failed": 3,
     "skipped": 0,
-    "interrupted": 0
+    "interrupted": 3
   },
   "runs": [
     {
@@ -744,7 +744,7 @@
         "source.beta": 0.0
       },
       "config_hash": "1132bad73aef6e08",
-      "status": "running",
+      "status": "interrupted",
       "reason": "reset to restart from scratch (old checkpoint incompatible after nthread perf change); per user instruction",
       "retries": 0,
       "config_hash_history": [
@@ -821,7 +821,7 @@
         "source.beta": 0.0
       },
       "config_hash": "76aba27ab5443528",
-      "status": "running",
+      "status": "interrupted",
       "reason": "reset to restart from scratch (old checkpoint incompatible after nthread perf change); per user instruction",
       "retries": 0,
       "config_hash_history": [
@@ -898,7 +898,7 @@
         "source.beta": 0.0
       },
       "config_hash": "b4750f9b77f1bdb4",
-      "status": "running",
+      "status": "interrupted",
       "reason": "reset to restart from scratch (old checkpoint incompatible after nthread perf change); per user instruction",
       "retries": 0,
       "config_hash_history": [

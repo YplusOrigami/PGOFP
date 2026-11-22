@@ -1,0 +1,326 @@
+{
+  "created_utc": "2026-11-20T12:18:05Z",
+  "validation_only": false,
+  "counts": {
+    "planned": 0,
+    "running": 0,
+    "completed": 14,
+    "failed": 1,
+    "skipped": 0,
+    "interrupted": 0
+  },
+  "local": {
+    "all_passed": false,
+    "checks": [
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta1__s0",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta1__s0__84e1b1",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 87,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta1__s1",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta1__s1__15bf59",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 87,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta1__s2",
+        "ok": false,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta1__s2__6a8410",
+        "eval_records": 14,
+        "update_log_records": 140,
+        "wandb": null,
+        "record_audit": {
+          "ok": false,
+          "missing_files": [
+            "evaluation/summary.json",
+            "checkpoints/final.pt",
+            "checkpoints/final.json"
+          ],
+          "missing_metrics": [],
+          "finite_metric_count": 87,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.75__s0",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.75__s0__387471",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.75__s1",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.75__s1__10aeb4",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.75__s2",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.75__s2__8b7065",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.5__s0",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.5__s0__8feea7",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.5__s1",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.5__s1__321a59",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.5__s2",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.5__s2__c59af4",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0__s0",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0__s0__b0e677",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 87,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0__s1",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0__s1__46d1ac",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 87,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0__s2",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0__s2__1ce14f",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 87,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s0",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s0__7af364",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s1",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s1__6b92e0",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s2",
+        "ok": true,
+        "run_dir": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/runs/double_pendulum_mpc_beta_sweep_200k_v1__inverted_double_pendulum__mpc__beta0.25__s2__639958",
+        "eval_records": 21,
+        "update_log_records": 196,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 89,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      }
+    ]
+  },
+  "wandb_mode": "disabled",
+  "cloud": {
+    "skipped": true,
+    "reason": "WandB is disabled; all metrics remain local"
+  }
+}

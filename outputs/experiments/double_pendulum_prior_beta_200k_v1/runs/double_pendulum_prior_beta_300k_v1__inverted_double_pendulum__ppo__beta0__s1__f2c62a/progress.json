@@ -1,0 +1,9 @@
+{
+  "stage": "flow_training",
+  "current": 154261,
+  "total": 200000,
+  "unit": "steps",
+  "message": "gradient_steps=149262",
+  "status": "running",
+  "updated_at": 1795093522.8795176
+}

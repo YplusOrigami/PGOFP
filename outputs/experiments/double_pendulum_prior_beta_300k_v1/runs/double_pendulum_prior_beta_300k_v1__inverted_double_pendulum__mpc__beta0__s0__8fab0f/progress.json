@@ -1,9 +1,9 @@
 {
-  "stage": "prior_evaluation",
-  "current": 4,
-  "total": 10,
-  "unit": "episodes",
-  "message": "episode_step=50/1000",
+  "stage": "flow_training",
+  "current": 6439,
+  "total": 300000,
+  "unit": "steps",
+  "message": "gradient_steps=1440",
   "status": "running",
-  "updated_at": 1795085212.2125204
+  "updated_at": 1795085496.8569381
 }

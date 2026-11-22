@@ -1,0 +1,9 @@
+{
+  "stage": "flow_training",
+  "current": 144829,
+  "total": 200000,
+  "unit": "steps",
+  "message": "non-finite values in critic loss",
+  "status": "failed",
+  "updated_at": 1795107083.4092696
+}

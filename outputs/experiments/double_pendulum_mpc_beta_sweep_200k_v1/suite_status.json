@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "stage": 6,
+  "counts": {
+    "planned": 0,
+    "running": 0,
+    "completed": 14,
+    "failed": 1,
+    "skipped": 0,
+    "interrupted": 0
+  },
+  "verification": "/inspire/hdd/project/fdu-weilong/public/PGOFP/outputs/experiments/double_pendulum_mpc_beta_sweep_200k_v1/verification.json",
+  "updated_utc": "2026-11-20T12:18:05Z"
+}
