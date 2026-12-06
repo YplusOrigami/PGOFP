@@ -1,0 +1,20 @@
+{
+  "time": "2026-12-04T14:24:11.376376+08:00",
+  "diagnostic_only": true,
+  "comparison": "same original32 training/16 validation states and source noise as step21, plus an independent32 added-state sample; no paired transport RMSE",
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/preregistered.json": "a24f893b61b080c3b92b18f4e1e76fcd1debe2bb36d39ea2713d96c0096875dc",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/qualification.json": "ebdcfc94d4330d68c091553eac8625f4dd45febd1cc4b2e76ed375c9530a51b0",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/best.pt": "7273e28e626e61ef6d11d6f84fe91f5d4266268f72c9089aacdba0c59e931f4c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/last.pt": "e3a9537fe61802d046f070b3c12d34555259e632011362311ecb674e87d229af",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/cache_manifest.json": "6298e889192ed1403b3e9e346045d4978342c632089124d67659bd4ed1b58ce9",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_mixture21/diagnostic.json": "6d4cf82d6af7049ba79cf869287a46add4000aacaf966957c7f0813e5a7ea8d0",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_mixture21/best.pt": "9e9fa756f2f0cf1cd6c6364fd56b3ca41bb04549c262d19dab600638364cb927",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_response19/transport_cache.pt": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd"
+  },
+  "sources": {
+    "scripts/audit_kappa_mixture_coverage.py": "dcb40d8130ef85118b29a940b1443296f4f57c382760cc9176465bbfeabc76fd",
+    "scripts/audit_kappa_mixture_student.py": "bcdb9f34c6588158af36c619e3aa6a8a2063917f72456c2090952e0f5cb998a3",
+    "scripts/audit_kappa_rank_student_round.py": "2755a10358fecafb0fbccd16dfd356ba0db23563da11b1e981ae70cb0468dbab"
+  }
+}

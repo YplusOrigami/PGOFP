@@ -1,0 +1,51 @@
+{
+  "train_seed": 0,
+  "additional_env_steps_per_run": 20000,
+  "eval_seeds": [
+    4120400,
+    4120401,
+    4120402,
+    4120403,
+    4120404,
+    4120405,
+    4120406,
+    4120407,
+    4120408,
+    4120409,
+    4120410,
+    4120411,
+    4120412,
+    4120413,
+    4120414,
+    4120415,
+    4120416,
+    4120417,
+    4120418,
+    4120419
+  ],
+  "checkpoint": "20k final",
+  "historical_configs": {
+    "half_cheetah": "outputs/experiments/mujoco_30k_a100_v1/runs/mujoco_prior_beta_30k_v1__half_cheetah__ppo__beta1__s0__249f5d/config_resolved.yaml",
+    "walker2d": "outputs/experiments/mujoco_30k_a100_v1/runs/mujoco_prior_beta_30k_v1__walker2d__ppo__beta1__s0__bd9d25/config_resolved.yaml"
+  },
+  "device": "cpu",
+  "torch_threads_per_worker": 1,
+  "jobs": [
+    [
+      "half_cheetah",
+      "standard_normal"
+    ],
+    [
+      "half_cheetah",
+      "replay_action"
+    ],
+    [
+      "walker2d",
+      "standard_normal"
+    ],
+    [
+      "walker2d",
+      "replay_action"
+    ]
+  ]
+}

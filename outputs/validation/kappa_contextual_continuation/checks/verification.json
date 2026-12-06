@@ -1,0 +1,9 @@
+{
+  "teacher_passed": true,
+  "students_passed": false,
+  "all_students_same_teacher": true,
+  "all_audit_checkpoint_hashes_match": true,
+  "source_hashes_match_snapshot": true,
+  "per_student_final_cases": 64,
+  "regression_passed": 288
+}

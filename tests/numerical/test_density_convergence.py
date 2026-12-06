@@ -3,8 +3,8 @@ import numpy as np
 import torch
 from torch import nn
 
-from pgofp.density import ContinuousInverseProxy
-from pgofp.priors.gaussian import gaussian_source
+from rlharness.density import ContinuousInverseProxy
+from rlharness.priors.gaussian import gaussian_source
 
 D64 = torch.float64
 

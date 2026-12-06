@@ -1,0 +1,11 @@
+["/Volumes/T7/projects/PGOFP/.venv/bin/python", "-m", "rlharness", "evaluate", "checkpoint=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/inverted_pendulum__gaussian_flame_m/runs/InvertedPendulum-v5__gaussian_flame_m__none-gauss__s7__4044e421__fd6837/checkpoints/final.pt", "episodes=2", "eval_seeds_base=21000", "representative_action=false", "device=cpu", "output_dir=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/inverted_pendulum__gaussian_flame_m/evals"]
+{
+  "eval/return_mean": 6.5,
+  "eval/return_std": 0.5,
+  "eval/length_mean": 7.5,
+  "eval/failure_rate": 1.0,
+  "eval/episodes": 2.0,
+  "eval/action_saturation": 0.0,
+  "eval/action_smoothness": 0.7463339251421747
+}
+episode table: /Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/inverted_pendulum__gaussian_flame_m/evals/InvertedPendulum-v5__gaussian_flame_m__none-gauss__s7__4044e421__fd6837__507d74e4/evaluation/episodes.csv

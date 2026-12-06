@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-05T19:28:22Z",
+  "device_requested": "cpu",
+  "device_selected": "cpu",
+  "validation_only": false,
+  "wandb_online_required": false,
+  "max_parallel": 3,
+  "flow_steps_each": 150000,
+  "suite_name": "hopper_replay_action_beta1_150k_local_v1"
+}

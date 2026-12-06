@@ -1,0 +1,12 @@
+["/Volumes/T7/projects/PGOFP/.venv/bin/python", "-m", "rlharness", "train", "env=toy", "algorithm=sac", "prior=gaussian", "source.kind=gaussian", "device=cpu", "seed=7", "smoke=true", "output_dir=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__sac/runs", "train.total_env_steps=64", "train.num_envs=1", "train.learning_starts=8", "train.batch_size=8", "train.utd_ratio=0.25", "train.log_interval=8", "network.actor_hidden=[16,16]", "network.critic_hidden=[16,16]", "algorithm.params.hidden=[16,16]", "algorithm.K_train=2", "algorithm.K_local=0", "algorithm.density.steps=1", "replay.capacity=256", "eval.interval=64", "eval.episodes=2", "eval.max_steps=32", "eval.representative_action=false", "checkpoint.interval=64", "logging.tensorboard=false", "logging.wandb.mode=disabled"]
+/Volumes/T7/projects/PGOFP/src/rlharness/algorithms/baselines.py:64: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  m = {"critic/loss": float(c_loss), "critic/q1_mean": float(q1.mean()), "critic/target_mean": float(y.mean())}
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 14,
+  "wall_time_sec": 0.07221722602844238,
+  "best_eval_return": -19.588922618655488
+}
+run dir: /Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__sac/runs/ToyReach-v0__sac__none-gauss__s7__c1853504__371089

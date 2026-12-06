@@ -1,0 +1,85 @@
+{
+  "ranking": [
+    {
+      "name": "p1_uniform_diag0.5",
+      "recipe": {
+        "loss_power": 1.0,
+        "time_sampling": "uniform",
+        "diagonal_ratio": 0.5
+      },
+      "validation_error": 0.21778833866119385,
+      "report": "outputs/validation/kappa_improvement/screen/p1_uniform_diag0.5/summary.json"
+    },
+    {
+      "name": "p1_uniform_diag0.75",
+      "recipe": {
+        "loss_power": 1.0,
+        "time_sampling": "uniform",
+        "diagonal_ratio": 0.75
+      },
+      "validation_error": 0.3219304084777832,
+      "report": "outputs/validation/kappa_improvement/screen/p1_uniform_diag0.75/summary.json"
+    },
+    {
+      "name": "p0_uniform_diag0.75",
+      "recipe": {
+        "loss_power": 0.0,
+        "time_sampling": "uniform",
+        "diagonal_ratio": 0.75
+      },
+      "validation_error": 0.43596452474594116,
+      "report": "outputs/validation/kappa_improvement/screen/p0_uniform_diag0.75/summary.json"
+    },
+    {
+      "name": "p0_uniform_diag0.5",
+      "recipe": {
+        "loss_power": 0.0,
+        "time_sampling": "uniform",
+        "diagonal_ratio": 0.5
+      },
+      "validation_error": 0.5512259230017662,
+      "report": "outputs/validation/kappa_improvement/screen/p0_uniform_diag0.5/summary.json"
+    },
+    {
+      "name": "p1_logit_normal_diag0.5",
+      "recipe": {
+        "loss_power": 1.0,
+        "time_sampling": "logit_normal",
+        "diagonal_ratio": 0.5
+      },
+      "validation_error": 0.595348060131073,
+      "report": "outputs/validation/kappa_improvement/screen/p1_logit_normal_diag0.5/summary.json"
+    },
+    {
+      "name": "p1_logit_normal_diag0.75",
+      "recipe": {
+        "loss_power": 1.0,
+        "time_sampling": "logit_normal",
+        "diagonal_ratio": 0.75
+      },
+      "validation_error": 0.6292931400239468,
+      "report": "outputs/validation/kappa_improvement/screen/p1_logit_normal_diag0.75/summary.json"
+    },
+    {
+      "name": "p0_logit_normal_diag0.5",
+      "recipe": {
+        "loss_power": 0.0,
+        "time_sampling": "logit_normal",
+        "diagonal_ratio": 0.5
+      },
+      "validation_error": 0.6635087244212627,
+      "report": "outputs/validation/kappa_improvement/screen/p0_logit_normal_diag0.5/summary.json"
+    },
+    {
+      "name": "p0_logit_normal_diag0.75",
+      "recipe": {
+        "loss_power": 0.0,
+        "time_sampling": "logit_normal",
+        "diagonal_ratio": 0.75
+      },
+      "validation_error": 0.7137366570532322,
+      "report": "outputs/validation/kappa_improvement/screen/p0_logit_normal_diag0.75/summary.json"
+    }
+  ],
+  "selection_uses": "validation only"
+}

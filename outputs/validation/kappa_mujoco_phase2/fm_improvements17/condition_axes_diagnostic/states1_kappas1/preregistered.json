@@ -1,0 +1,47 @@
+{
+  "change": "1\u4e2a\u8bad\u7ec3\u72b6\u6001\u00d7\u03ba[8]",
+  "motivation": "\u5355\u6761\u4ef6\u53ef\u5b66\u540e\u5206\u62c6\u72b6\u6001\u4e0e\u03ba\u53d8\u5316\uff1b\u56fa\u5b9a5k\u66f4\u65b0\u4e0ebatch2048\uff0c\u8bca\u65ad\u6761\u4ef6\u590d\u6742\u5ea6\u53ca\u6bcf\u6761\u4ef6\u66dd\u5149\u7684\u5171\u540c\u5f71\u54cd",
+  "diagnostic_only": true,
+  "states": 1,
+  "kappas": [
+    8
+  ],
+  "spec": {
+    "name": "states1_kappas1",
+    "obs_dim": 9,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "feature_mode": "q_curve",
+    "kappa_features": "log_scale",
+    "anchor": true,
+    "steps": 5000,
+    "lr": 0.0003,
+    "check_every": 5000,
+    "initialization_seed": 17017,
+    "endpoint_weight": 0,
+    "curve_points": 129,
+    "curve_transform": "soft_rank",
+    "rank_temperature": 0.003,
+    "rank_points": 2049
+  },
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/label_bank.pt": "8e43a98b1b0a650926fc54d7f7b276bc79649fef030b89cea6c50cc6ff3850c4",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/protocol.json": "ce19e91f809d456fa3c8bc70966cd2bdf59aec2f28fe9c2bd801f8879ce22295",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f"
+  },
+  "sources": {
+    "scripts/improve_kappa_fm.py": "bebd771cc2a2e3656a27d243ecad73a130112c56433a687db17c856f0a5600ff",
+    "src/rlharness/experiments/kappa_fm_improvements.py": "7671d0b37ef385544c73858fd8ad0de6e3bb51c5295e44ff7203d2d42d1d436f",
+    "src/rlharness/experiments/kappa_mujoco_actor.py": "a8420519ed0ae228cb2195a350e0f9a3b99a79e892c0b49bca90fd687fa9be21",
+    "src/rlharness/experiments/kappa_reference_coordinates.py": "da959e3c0764e4307097e705cc61bbbff15615514ec599634c03d5d5e390c47e",
+    "src/rlharness/algorithms/best_of_kappa/policy.py": "89fc4f9770f91e36965710183729dcb6cec69893cd29aaefcad09d61a599c6a7",
+    "src/rlharness/experiments/kappa_affine_fm.py": "543de8c1c2d6e481f4db09df8ef37408517e4fbe5cd36b528a94732a017ae4c7",
+    "tests/unit/test_kappa_affine_fm.py": "8c1d9909168df02888b72979b46e78d4c7bf4e8c8fb7659da2767f989074580e",
+    "tests/unit/test_kappa_fm_improvements.py": "7c7aefdd9ee1128856023ca15a021a6e60ef89b34a105dd356ef10656e238b2a",
+    "scripts/diagnose_kappa_condition_axes.py": "5414db790c2d22e8e93818b1d4eeff7d911391898c462f15cf6b8916aaab4858"
+  },
+  "time": "2026-12-04T02:03:59.968742+08:00"
+}

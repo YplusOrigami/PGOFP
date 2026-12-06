@@ -6,11 +6,11 @@ from dataclasses import asdict
 import json,time
 import numpy as np
 from omegaconf import OmegaConf
-from pgofp.config.compose import compose
-from pgofp.envs.factory import make_pool
-from pgofp.controllers.factory import build_controllers
-from pgofp.controllers.manager import ControllerManager
-from pgofp.evaluation.evaluator import Evaluator,summarize
+from rlharness.config.compose import compose
+from rlharness.envs.factory import make_pool
+from rlharness.controllers.factory import build_controllers
+from rlharness.controllers.manager import ControllerManager
+from rlharness.evaluation.evaluator import Evaluator,summarize
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'outputs/controller_screening/reacher_20261111';OUT.mkdir(parents=True,exist_ok=True)
 assert not (OUT/'results.json').exists(), 'Results exist; use a new output directory for another evaluation'
 N=20;BASE=50000;results={}

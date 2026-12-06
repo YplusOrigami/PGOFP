@@ -1,0 +1,8 @@
+{
+  "completed_runs_reused": 2,
+  "scientific_hashes_unchanged": true,
+  "simulator_calls_forbidden": true,
+  "cumulative_environment_steps": 1014098,
+  "new_environment_steps": 0,
+  "final_test_used": false
+}

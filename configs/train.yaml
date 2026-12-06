@@ -1,9 +1,9 @@
 # Training entry: groups are selected with `group=name` overrides, leaves with dotted overrides.
-#   python scripts/train.py env=reacher algorithm=prior_flame_m prior=pid source=constant seed=0
+#   python -m rlharness train env=reacher algorithm=sac seed=0
 defaults:
-  - algorithm: prior_flame_m
+  - algorithm: sac
   - env: inverted_pendulum
-  - prior: pid
+  - prior: gaussian
   - source: constant
   - logging: local
 

@@ -8,11 +8,11 @@ import torch
 
 pytest.importorskip("mujoco")
 
-from pgofp.config.compose import compose, to_container
-from pgofp.evaluation.prior_baseline import evaluate_prior
-from pgofp.logging.jsonl import read_jsonl
-from pgofp.logging.logger import Logger
-from pgofp.training.runner import Runner
+from rlharness.config.compose import compose, to_container
+from rlharness.evaluation.prior_baseline import evaluate_prior
+from rlharness.logging.jsonl import read_jsonl
+from rlharness.logging.logger import Logger
+from rlharness.training.runner import Runner
 
 
 def cfg_for(path, extra=()):
@@ -67,7 +67,7 @@ def test_failed_baseline_never_starts_collection(tmp_path, monkeypatch):
         logger.progress("prior_evaluation", 0, 2, unit="episodes")
         raise RuntimeError("controlled baseline failure")
 
-    monkeypatch.setattr("pgofp.evaluation.prior_baseline.evaluate_prior", failed)
+    monkeypatch.setattr("rlharness.evaluation.prior_baseline.evaluate_prior", failed)
     runner = Runner(cfg_for(tmp_path, ["eval.prior_before_training=true", "replay.capacity=16"]))
     with pytest.raises(RuntimeError, match="controlled baseline failure"):
         runner.train()

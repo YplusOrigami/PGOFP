@@ -1,0 +1,9 @@
+context teacher 2500/10000: validation=0.0618/0.0604
+context teacher 5000/10000: validation=0.0575/0.0583
+context teacher 7500/10000: validation=0.0542/0.0560
+context teacher 10000/10000: validation=0.0597/0.0556
+context teacher test 0.06418030915979478 passed 103 / 104
+context solver 32 0.0542458777990511
+context solver 64 0.0518850766056389
+context solver 128 0.05140498195111309
+context qualification False 0.06144069770101768 103

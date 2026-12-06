@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-12-06T04:00:06Z",
+  "validation_only": false,
+  "counts": {
+    "planned": 0,
+    "running": 0,
+    "completed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "interrupted": 0
+  },
+  "local": {
+    "all_passed": true,
+    "checks": [
+      {
+        "run_key": "hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s0",
+        "ok": true,
+        "run_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/hopper_replay_action_beta1_150k_local_v1/runs/hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s0__61bf62",
+        "eval_records": 16,
+        "update_log_records": 146,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 93,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s1",
+        "ok": true,
+        "run_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/hopper_replay_action_beta1_150k_local_v1/runs/hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s1__c25d32",
+        "eval_records": 16,
+        "update_log_records": 146,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 93,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      },
+      {
+        "run_key": "hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s2",
+        "ok": true,
+        "run_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/hopper_replay_action_beta1_150k_local_v1/runs/hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s2__47e5b3",
+        "eval_records": 16,
+        "update_log_records": 146,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 93,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      }
+    ]
+  },
+  "wandb_mode": "disabled",
+  "cloud": {
+    "skipped": true,
+    "reason": "WandB is disabled; all metrics remain local"
+  }
+}

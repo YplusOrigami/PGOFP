@@ -1,16 +1,16 @@
 import numpy as np
 import pytest
 
-from pgofp.config.compose import compose
-from pgofp.config.validate import validate_config
-from pgofp.core.exceptions import BackendUnavailableError, ConfigError
-from pgofp.envs.fusion.actuator import ActuatorWrapper, CoilMap
-from pgofp.envs.fusion.adapter import FusionEnv, make_fusion_env_fn
-from pgofp.envs.fusion.mock_backend import MockFusionBackend
-from pgofp.envs.fusion.observation import ObservationAssembler
-from pgofp.envs.fusion.protocol import ActuatorOwnership, FieldSpec, ObservationSchema
-from pgofp.envs.fusion.reference import ReferenceTrack
-from pgofp.envs.fusion.safety import SafetyFilter
+from rlharness.config.compose import compose
+from rlharness.config.validate import validate_config
+from rlharness.core.exceptions import BackendUnavailableError, ConfigError
+from rlharness.envs.fusion.actuator import ActuatorWrapper, CoilMap
+from rlharness.envs.fusion.adapter import FusionEnv, make_fusion_env_fn
+from rlharness.envs.fusion.mock_backend import MockFusionBackend
+from rlharness.envs.fusion.observation import ObservationAssembler
+from rlharness.envs.fusion.protocol import ActuatorOwnership, FieldSpec, ObservationSchema
+from rlharness.envs.fusion.reference import ReferenceTrack
+from rlharness.envs.fusion.safety import SafetyFilter
 
 
 def _env(**kw):
@@ -136,7 +136,7 @@ def test_mock_snapshot_roundtrip_is_exact():
 
 
 def test_fusion_mock_trains_end_to_end(tmp_path):
-    from pgofp.training.runner import Runner
+    from rlharness.training.runner import Runner
 
     cfg = compose(["env=fusion_stub", "prior=gaussian", "algorithm=gaussian_flame_m", "experiment=smoke", f"output_dir={tmp_path}",
                    "train.total_env_steps=400", "train.learning_starts=100", "eval.interval=200", "eval.episodes=1", "checkpoint.interval=400",

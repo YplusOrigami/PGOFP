@@ -1,0 +1,11 @@
+{
+  "protocol.json": "8cac77d27cc5b51fda63f8089691f2fd6111fb140c8dac134b8935e64a0b217c",
+  "reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+  "reference_manifest.json": "70fa85db56ef028c4b8a2ff0304132e1f6c37e5923e91617ea1a8a0f5e85f84d",
+  "data.npz": "c0a236c98dbb21f58020b59841402bdee7401eaa7beb84ba356a3e18cf5cddf3",
+  "data.pt": "5dbf5558d2ecc9b1c284efa23454d91173f16a2657a128442ae3557964d23675",
+  "mc_probe.npz": "dae606a6e8315b6fb867eb1fcbb11db60a00a669259a162053b99804b167e81a",
+  "mc_probe.json": "c72c6cdfe09023477ac14d3b6ae78b783c2b2da016a724b654dfc077f159a202",
+  "branch_provenance.npz": "a9cbce656fe3e5baf19bfe10e94d0412eea135e9bf41917cf3af46b6c188d94e",
+  "data_report.json": "f526e60867d271ef382198d5c46860fe7e1c3628845c3f6e439653e0ee783fa0"
+}

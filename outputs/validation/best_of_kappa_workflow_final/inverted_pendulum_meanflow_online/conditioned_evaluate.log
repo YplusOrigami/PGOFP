@@ -1,0 +1,8 @@
+{
+  "eval/return_mean": 4.5,
+  "eval/return_std": 1.5,
+  "eval/length_mean": 5.5,
+  "eval/failure_rate": 1.0,
+  "eval/episodes": 2.0
+}
+episode table: outputs/validation/best_of_kappa_workflow_final/inverted_pendulum_meanflow_online/conditioned_evals/InvertedPendulum-v5__best_of_kappa__meanflow__s0__b6223338__982d3b__cad8cb37/evaluation/episodes.csv

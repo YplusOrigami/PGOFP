@@ -1,8 +1,8 @@
 """Background PID beta sweep; independent runs, bounded concurrency, local ledger refreshed at the end."""
 from pathlib import Path
 import subprocess, sys
-from pgofp.experiments.launcher import Launcher
-from pgofp.experiments.manifest import MatrixManifest
+from rlharness.experiments.launcher import Launcher
+from rlharness.experiments.manifest import MatrixManifest
 ROOT = Path(__file__).resolve().parents[1]
 name = sys.argv[1] if len(sys.argv) > 1 else 'inverted_pendulum_pid_beta_sweep_300k'
 p = ROOT / 'outputs/experiments' / name

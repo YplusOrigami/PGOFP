@@ -1,0 +1,46 @@
+{
+  "steps": 5000,
+  "trajectories": 25,
+  "episode_cap": 200,
+  "dataset_sha256": "22e34886deec46b7f2c67d994ea4242fdefbdf02fb26fa2602996241a1e83d81",
+  "split_transitions": {
+    "validation": 400,
+    "test": 400,
+    "train": 4200
+  },
+  "split_trajectories": {
+    "validation": [
+      7,
+      10
+    ],
+    "test": [
+      4,
+      20
+    ],
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "state_signature": 16383,
+  "normalizer_fit_split": "train_only"
+}

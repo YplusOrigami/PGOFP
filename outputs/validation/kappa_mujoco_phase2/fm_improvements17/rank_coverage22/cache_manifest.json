@@ -1,0 +1,27 @@
+{
+  "cache_sha256": "ef4c8ff012081c019161f16f075f389fb83378bea4a00da0716316172ba5eee6",
+  "bindings": {
+    "source_cache_sha256": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd",
+    "teacher_sha256": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+    "qualification_sha256": "4eb6d5da32c625440611a0d1b03773992ae6803ad358bf5a39942eb08bbf2b6c",
+    "dataset_sha256": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "code_sha256": "aa5336c1b8fdfb403daf277741d2b9baa3f382779852e1134d60e9ab2cb2fec0",
+    "total_states": 4096,
+    "state_seed": 61017,
+    "noise_seed": 63017
+  },
+  "states": 4096,
+  "original_states": 512,
+  "target_shape": [
+    4096,
+    4,
+    256,
+    1
+  ],
+  "feature_shape": [
+    4096,
+    523
+  ],
+  "target_formula_bit_exact_checked": true,
+  "new_environment_steps": 0
+}

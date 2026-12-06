@@ -1,0 +1,112 @@
+{"stage": "initializing", "current": 0, "total": 1, "unit": "tasks", "message": "WandB=disabled", "status": "running", "updated_at": 1796498905.285889}
+{"stage": "prior_evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "native_stochastic", "status": "running", "updated_at": 1796498906.610511}
+{"stage": "prior_evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "episode_step=348/1000", "status": "running", "updated_at": 1796498907.182993}
+{"stage": "prior_evaluation_deterministic", "current": 0, "total": 10, "unit": "episodes", "message": "native_stochastic", "status": "running", "updated_at": 1796498907.193269}
+{"stage": "prior_evaluation_deterministic", "current": 10, "total": 10, "unit": "episodes", "message": "episode_step=1000/1000", "status": "running", "updated_at": 1796498908.278501}
+{"stage": "prior_evaluation_result", "current": 10, "total": 10, "unit": "episodes", "message": "mean_return=1646.7071, std=750.3376; native_stochastic", "status": "running", "updated_at": 1796498908.294924}
+{"stage": "warmup", "current": 0, "total": 5000, "unit": "steps", "message": "gradient_steps=0", "status": "running", "updated_at": 1796498908.3008242}
+{"stage": "warmup", "current": 5000, "total": 5000, "unit": "steps", "message": "gradient_steps=1", "status": "running", "updated_at": 1796498909.903649}
+{"stage": "training", "current": 5000, "total": 150000, "unit": "steps", "message": "gradient_steps=1", "status": "running", "updated_at": 1796498909.96785}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796499845.614014}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=10000; episode_step=144/1000", "status": "running", "updated_at": 1796499846.085461}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=10000; episode_step=177/1000", "status": "running", "updated_at": 1796499846.323231}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796499846.337213}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796499846.3772109}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796499846.428231}
+{"stage": "training", "current": 10000, "total": 150000, "unit": "steps", "message": "gradient_steps=5001", "status": "running", "updated_at": 1796499846.432163}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796501882.74381}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=20000; episode_step=171/1000", "status": "running", "updated_at": 1796501883.2790651}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=20000; episode_step=171/1000", "status": "running", "updated_at": 1796501883.541383}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796501883.553298}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796501883.596511}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796501883.651372}
+{"stage": "training", "current": 20000, "total": 150000, "unit": "steps", "message": "gradient_steps=15001", "status": "running", "updated_at": 1796501883.656275}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796503956.781363}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=30000; episode_step=168/1000", "status": "running", "updated_at": 1796503957.416478}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=30000; episode_step=176/1000", "status": "running", "updated_at": 1796503957.7120059}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796503957.723881}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796503957.762509}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796503957.816463}
+{"stage": "training", "current": 30000, "total": 150000, "unit": "steps", "message": "gradient_steps=25001", "status": "running", "updated_at": 1796503957.8218381}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796506081.465069}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=40000; episode_step=56/1000", "status": "running", "updated_at": 1796506082.195332}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=40000; episode_step=235/1000", "status": "running", "updated_at": 1796506082.5540638}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796506082.5644019}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796506082.6009002}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796506082.661691}
+{"stage": "training", "current": 40000, "total": 150000, "unit": "steps", "message": "gradient_steps=35001", "status": "running", "updated_at": 1796506082.6666172}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796508200.160565}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=50000; episode_step=281/1000", "status": "running", "updated_at": 1796508202.3272069}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=50000; episode_step=1000/1000", "status": "running", "updated_at": 1796508203.344511}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796508203.353208}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796508203.388086}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796508203.448148}
+{"stage": "training", "current": 50000, "total": 150000, "unit": "steps", "message": "gradient_steps=45001", "status": "running", "updated_at": 1796508203.452671}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796510352.426741}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=60000; episode_step=888/1000", "status": "running", "updated_at": 1796510354.566525}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=60000; episode_step=827/1000", "status": "running", "updated_at": 1796510355.466254}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796510355.477076}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796510355.517292}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796510355.586498}
+{"stage": "training", "current": 60000, "total": 150000, "unit": "steps", "message": "gradient_steps=55001", "status": "running", "updated_at": 1796510355.590053}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796512448.788012}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=70000; episode_step=597/1000", "status": "running", "updated_at": 1796512450.276887}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=70000; episode_step=1000/1000", "status": "running", "updated_at": 1796512451.24059}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796512451.251746}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796512451.3433301}
+{"stage": "training", "current": 70000, "total": 150000, "unit": "steps", "message": "gradient_steps=65001", "status": "running", "updated_at": 1796512451.347554}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796514698.597842}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=80000; episode_step=316/1000", "status": "running", "updated_at": 1796514700.289563}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=80000; episode_step=402/1000", "status": "running", "updated_at": 1796514701.2107918}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796514701.223527}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796514701.320962}
+{"stage": "training", "current": 80000, "total": 150000, "unit": "steps", "message": "gradient_steps=75001", "status": "running", "updated_at": 1796514701.3295581}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796516818.622519}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=90000; episode_step=1000/1000", "status": "running", "updated_at": 1796516821.8342988}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=90000; episode_step=1000/1000", "status": "running", "updated_at": 1796516823.269129}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796516823.279553}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796516823.330783}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796516823.409085}
+{"stage": "training", "current": 90000, "total": 150000, "unit": "steps", "message": "gradient_steps=85001", "status": "running", "updated_at": 1796516823.4139268}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796518921.22603}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=100000; episode_step=1000/1000", "status": "running", "updated_at": 1796518923.580767}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=100000; episode_step=1000/1000", "status": "running", "updated_at": 1796518924.993024}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796518925.0046809}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796518925.09956}
+{"stage": "training", "current": 100000, "total": 150000, "unit": "steps", "message": "gradient_steps=95001", "status": "running", "updated_at": 1796518925.103483}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796521031.7154949}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=110000; episode_step=1000/1000", "status": "running", "updated_at": 1796521034.5763881}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=110000; episode_step=1000/1000", "status": "running", "updated_at": 1796521036.012356}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796521036.021479}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796521036.143956}
+{"stage": "training", "current": 110000, "total": 150000, "unit": "steps", "message": "gradient_steps=105001", "status": "running", "updated_at": 1796521036.15783}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796523136.957779}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=120000; episode_step=590/1000", "status": "running", "updated_at": 1796523139.776139}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=120000; episode_step=1000/1000", "status": "running", "updated_at": 1796523141.189131}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796523141.201272}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796523141.295743}
+{"stage": "training", "current": 120000, "total": 150000, "unit": "steps", "message": "gradient_steps=115001", "status": "running", "updated_at": 1796523141.303478}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796525267.384734}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=130000; episode_step=439/1000", "status": "running", "updated_at": 1796525269.18084}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=130000; episode_step=548/1000", "status": "running", "updated_at": 1796525269.990803}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796525270.000245}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796525270.1151512}
+{"stage": "training", "current": 130000, "total": 150000, "unit": "steps", "message": "gradient_steps=125001", "status": "running", "updated_at": 1796525270.119547}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796527413.203845}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=140000; episode_step=1000/1000", "status": "running", "updated_at": 1796527416.083242}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=140000; episode_step=1000/1000", "status": "running", "updated_at": 1796527417.6009338}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796527417.611784}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796527417.7298188}
+{"stage": "training", "current": 140000, "total": 150000, "unit": "steps", "message": "gradient_steps=135001", "status": "running", "updated_at": 1796527417.7343638}
+{"stage": "training", "current": 150000, "total": 150000, "unit": "steps", "message": "gradient_steps=145001", "status": "running", "updated_at": 1796529527.3446531}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796529527.39964}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=150000; episode_step=1000/1000", "status": "running", "updated_at": 1796529530.186628}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=150000; episode_step=940/1000", "status": "running", "updated_at": 1796529531.2830138}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796529531.293282}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796529531.400795}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796529531.51386}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "final", "status": "running", "updated_at": 1796529531.547638}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796529531.552514}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=150000; episode_step=1000/1000", "status": "running", "updated_at": 1796529534.443435}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=150000; episode_step=940/1000", "status": "running", "updated_at": 1796529535.541174}
+{"stage": "completed", "current": 150000, "total": 150000, "unit": "steps", "message": "", "status": "completed", "updated_at": 1796529535.5539641}

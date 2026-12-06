@@ -1,0 +1,11 @@
+{
+  "walker2d": {
+    "path": "/Volumes/T7/projects/PGOFP/artifacts/priors/mujoco_prior_beta_30k_v1/walker2d_ppo_seed100/stage_1000000",
+    "status": "ready",
+    "content_hash": "187f6087195c4e6daf3ac39cd933654be5077c70175b2176fe3f12348093423a",
+    "actual_env_steps": 1001472,
+    "prior_seed": 100,
+    "validation_only": false,
+    "updated_utc": "2026-12-05T04:31:50Z"
+  }
+}

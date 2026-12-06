@@ -1,0 +1,44 @@
+{
+  "steps": 20000,
+  "inherited_updates": 0,
+  "extra_gradient_updates": 20000,
+  "history": [
+    {
+      "step": 5000,
+      "negative_log_likelihood": 1.0002087354660034,
+      "cdf_loss": 0.010350559838116169,
+      "cdf_weight": 10.0,
+      "raw": 0.451171875,
+      "ema": 0.501953125
+    },
+    {
+      "step": 10000,
+      "negative_log_likelihood": 0.9983779788017273,
+      "cdf_loss": 0.005902706645429134,
+      "cdf_weight": 10.0,
+      "raw": 0.4482421875,
+      "ema": 0.4267578125
+    },
+    {
+      "step": 15000,
+      "negative_log_likelihood": 0.8582472801208496,
+      "cdf_loss": 0.003090674290433526,
+      "cdf_weight": 10.0,
+      "raw": 0.4736328125,
+      "ema": 0.48046875
+    },
+    {
+      "step": 20000,
+      "negative_log_likelihood": 0.8885955214500427,
+      "cdf_loss": 0.0022577953059226274,
+      "cdf_weight": 10.0,
+      "raw": 0.486328125,
+      "ema": 0.4990234375
+    }
+  ],
+  "objective": "negative_log_likelihood_plus_cdf",
+  "best_validation_worst": 0.4267578125,
+  "new_environment_steps": 0,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

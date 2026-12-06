@@ -1,0 +1,11 @@
+["/Volumes/T7/projects/PGOFP/.venv/bin/python", "-m", "rlharness", "evaluate", "checkpoint=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__gaussian_flame_m/runs/ToyReach-v0__gaussian_flame_m__none-gauss__s7__5878a0a0__a3a728/checkpoints/final.pt", "episodes=2", "eval_seeds_base=21000", "representative_action=false", "device=cpu", "output_dir=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__gaussian_flame_m/evals"]
+{
+  "eval/return_mean": -20.265894006937742,
+  "eval/return_std": 0.5001783929765224,
+  "eval/length_mean": 20.0,
+  "eval/failure_rate": 0.0,
+  "eval/episodes": 2.0,
+  "eval/action_saturation": 0.0,
+  "eval/action_smoothness": 0.7954083771297806
+}
+episode table: /Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__gaussian_flame_m/evals/ToyReach-v0__gaussian_flame_m__none-gauss__s7__5878a0a0__a3a728__ee271bd1/evaluation/episodes.csv

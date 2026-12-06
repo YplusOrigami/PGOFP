@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "case": "toy_scalar_ot",
+      "environment": "toy",
+      "checkpoint": "outputs/validation/kappa_transport/cli/toy_scalar_ot/runs/ToyReach-v0__best_of_kappa__meanflow__s0__63985079__e44bb9/checkpoints/final.pt",
+      "outcome": "completed",
+      "env_transitions": 64,
+      "gradient_steps": 32,
+      "collection_steps": 64,
+      "selection_steps": 0,
+      "test_eval_steps": 16,
+      "rounds": 2,
+      "deploy_kappa": 2.0,
+      "reference_version": 2,
+      "wall_time_sec": 0.2159731388092041,
+      "final_eval": {
+        "eval/return_mean": -3.9685186047572643,
+        "eval/return_std": 0.07412296370603144,
+        "eval/length_mean": 8.0,
+        "eval/failure_rate": 0.0,
+        "eval/episodes": 2.0
+      }
+    },
+    {
+      "case": "mujoco_fm_ot",
+      "environment": "inverted_pendulum",
+      "checkpoint": "outputs/validation/kappa_transport/cli/mujoco_fm_ot/runs/InvertedPendulum-v5__best_of_kappa__flow_matching__s0__57fa18e1__f59b55/checkpoints/final.pt",
+      "outcome": "completed",
+      "env_transitions": 64,
+      "gradient_steps": 32,
+      "collection_steps": 64,
+      "selection_steps": 0,
+      "test_eval_steps": 8,
+      "rounds": 2,
+      "deploy_kappa": 2.0,
+      "reference_version": 2,
+      "wall_time_sec": 0.31026506423950195,
+      "final_eval": {
+        "eval/return_mean": 3.0,
+        "eval/return_std": 1.0,
+        "eval/length_mean": 4.0,
+        "eval/failure_rate": 1.0,
+        "eval/episodes": 2.0
+      }
+    }
+  ]
+}

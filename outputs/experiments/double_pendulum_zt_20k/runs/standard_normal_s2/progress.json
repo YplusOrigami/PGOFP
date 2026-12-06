@@ -1,0 +1,9 @@
+{
+  "stage": "training",
+  "current": 17656,
+  "total": 20000,
+  "unit": "steps",
+  "message": "non-finite values in critic loss",
+  "status": "failed",
+  "updated_at": 1796398642.6038558
+}

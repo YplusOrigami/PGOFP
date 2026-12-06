@@ -1,0 +1,30 @@
+{
+  "checkpoint": "outputs/validation/best_of_kappa_workflow_final/toy_meanflow_online/runs/ToyReach-v0__best_of_kappa__meanflow__s0__e875ab8e__698db0/checkpoints/final.pt",
+  "algorithm": "best_of_kappa",
+  "env_transitions": 64,
+  "frozen_source_spec": {
+    "kind": "gaussian",
+    "beta": 0.0,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": -6.073120636865497,
+    "eval/return_std": 2.6537413466721773,
+    "eval/length_mean": 8.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0
+  },
+  "kappa": null,
+  "teacher_kappa": 4.0
+}

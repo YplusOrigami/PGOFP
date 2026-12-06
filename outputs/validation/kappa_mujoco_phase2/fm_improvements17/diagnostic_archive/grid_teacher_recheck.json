@@ -1,0 +1,8 @@
+{
+  "motivation": "source formatting provenance repair; original numerical result preserved",
+  "previous_result_sha256": "e84af31ffd52812c4df6ea049985500a604874de361adadc1b4ff2d6edb85894",
+  "current_source_sha256": "151dfc44864c45ba4da526e283f889c67027a35d549e8605823dbf9292a0cacc",
+  "current_result_sha256": "7a447dd71fb961a14ea19a3101e3caf401da257afe79420ee195bb62fa1ab134",
+  "all_distribution_rows_identical": true,
+  "new_environment_steps": 0
+}

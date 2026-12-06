@@ -1,0 +1,17 @@
+{"stage": "initializing", "current": 0, "total": 1, "unit": "tasks", "message": "WandB=disabled", "status": "running", "updated_at": 1796389038.8591309}
+{"stage": "prior_evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "native_stochastic", "status": "running", "updated_at": 1796389039.9041762}
+{"stage": "prior_evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "episode_step=1000/1000", "status": "running", "updated_at": 1796389041.03232}
+{"stage": "prior_evaluation_deterministic", "current": 0, "total": 10, "unit": "episodes", "message": "native_stochastic", "status": "running", "updated_at": 1796389041.04119}
+{"stage": "prior_evaluation_deterministic", "current": 10, "total": 10, "unit": "episodes", "message": "episode_step=1000/1000", "status": "running", "updated_at": 1796389041.9862669}
+{"stage": "prior_evaluation_result", "current": 10, "total": 10, "unit": "episodes", "message": "mean_return=8433.0727, std=2780.4945; native_stochastic", "status": "running", "updated_at": 1796389042.010633}
+{"stage": "warmup", "current": 0, "total": 5000, "unit": "steps", "message": "gradient_steps=0", "status": "running", "updated_at": 1796389042.015688}
+{"stage": "warmup", "current": 5000, "total": 5000, "unit": "steps", "message": "gradient_steps=1", "status": "running", "updated_at": 1796389043.471637}
+{"stage": "training", "current": 5000, "total": 20000, "unit": "steps", "message": "gradient_steps=1", "status": "running", "updated_at": 1796389043.537802}
+{"stage": "evaluation", "current": 0, "total": 10, "unit": "episodes", "message": "", "status": "running", "updated_at": 1796389927.579799}
+{"stage": "evaluation", "current": 10, "total": 10, "unit": "episodes", "message": "env_steps=10000; episode_step=9/1000", "status": "running", "updated_at": 1796389927.6121259}
+{"stage": "evaluation", "current": 5, "total": 5, "unit": "episodes", "message": "env_steps=10000; episode_step=8/1000", "status": "running", "updated_at": 1796389927.636847}
+{"stage": "checkpoint", "current": 0, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796389927.645965}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "best", "status": "running", "updated_at": 1796389927.6846411}
+{"stage": "checkpoint", "current": 1, "total": 1, "unit": "files", "message": "last", "status": "running", "updated_at": 1796389927.732325}
+{"stage": "training", "current": 10000, "total": 20000, "unit": "steps", "message": "gradient_steps=5001", "status": "running", "updated_at": 1796389927.737221}
+{"stage": "training", "current": 17380, "total": 20000, "unit": "steps", "message": "non-finite values in critic loss", "status": "failed", "updated_at": 1796391461.851774}

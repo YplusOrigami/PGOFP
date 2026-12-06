@@ -1,0 +1,60 @@
+{
+  "states": 4,
+  "rows": [
+    {
+      "index": 2045,
+      "reliable_pairs": 0,
+      "correct_pairs": 0,
+      "spearman": null,
+      "selected_action_mc_regret": 0.0,
+      "score_span": 0.021336078643798828,
+      "mc_value_span": 0.0,
+      "critic_disagreement": 0.04316890239715576
+    },
+    {
+      "index": 2001,
+      "reliable_pairs": 0,
+      "correct_pairs": 0,
+      "spearman": null,
+      "selected_action_mc_regret": 0.0,
+      "score_span": 0.028787851333618164,
+      "mc_value_span": 0.0,
+      "critic_disagreement": 0.03117060661315918
+    },
+    {
+      "index": 2066,
+      "reliable_pairs": 0,
+      "correct_pairs": 0,
+      "spearman": null,
+      "selected_action_mc_regret": 0.0,
+      "score_span": 0.017549514770507812,
+      "mc_value_span": 0.0,
+      "critic_disagreement": 0.012018382549285889
+    },
+    {
+      "index": 2028,
+      "reliable_pairs": 0,
+      "correct_pairs": 0,
+      "spearman": null,
+      "selected_action_mc_regret": 0.0,
+      "score_span": 0.0026230812072753906,
+      "mc_value_span": 0.0,
+      "critic_disagreement": 0.0024917125701904297
+    }
+  ],
+  "reliable_pairs": 0,
+  "all_pairs": 24,
+  "reliable_pair_coverage": 0.0,
+  "reliable_pair_accuracy": null,
+  "value_rmse": 42.22840809652216,
+  "predicted_q_mean": 3.055964231491089,
+  "mc_q_mean": 45.284335760923845,
+  "mc_method": "paired common-random-number rollouts; two-sided 95% Student-t intervals; near-ties excluded with coverage reported",
+  "passed": false,
+  "scientific_acceptance": false,
+  "critic_checkpoint_sha256": "5b5dc54a673fb89edc477df84c94e3ce2dc08782339c0d70a64e7c389da7a5a5",
+  "best_step": 500,
+  "mc_environment_steps": 2880,
+  "ranking_gate": 0.7,
+  "coverage_gate": 0.1
+}

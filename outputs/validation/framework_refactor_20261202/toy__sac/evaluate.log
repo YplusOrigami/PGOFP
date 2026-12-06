@@ -1,0 +1,11 @@
+["/Volumes/T7/projects/PGOFP/.venv/bin/python", "-m", "rlharness", "evaluate", "checkpoint=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__sac/runs/ToyReach-v0__sac__none-gauss__s7__c1853504__371089/checkpoints/final.pt", "episodes=2", "eval_seeds_base=21000", "representative_action=false", "device=cpu", "output_dir=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__sac/evals"]
+{
+  "eval/return_mean": -22.551233120262623,
+  "eval/return_std": 1.123696081340313,
+  "eval/length_mean": 20.0,
+  "eval/failure_rate": 0.0,
+  "eval/episodes": 2.0,
+  "eval/action_saturation": 0.0,
+  "eval/action_smoothness": 0.8366128484669484
+}
+episode table: /Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__sac/evals/ToyReach-v0__sac__none-gauss__s7__c1853504__371089__6780a9be/evaluation/episodes.csv

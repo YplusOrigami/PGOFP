@@ -1,0 +1,33 @@
+{
+  "steps": 20000,
+  "best_validation_worst": 0.349609375,
+  "history": [
+    {
+      "step": 5000,
+      "loss": 0.0014360027406858137,
+      "raw": 0.3740234375,
+      "ema": 0.3720703125
+    },
+    {
+      "step": 10000,
+      "loss": 0.0005876810846007501,
+      "raw": 0.3984375,
+      "ema": 0.349609375
+    },
+    {
+      "step": 15000,
+      "loss": 0.0003493267436454124,
+      "raw": 0.380859375,
+      "ema": 0.3935546875
+    },
+    {
+      "step": 20000,
+      "loss": 0.00024239701053123107,
+      "raw": 0.3544921875,
+      "ema": 0.3720703125
+    }
+  ],
+  "new_environment_steps": 0,
+  "family": "conditional_monotone_quantile_flow",
+  "time_jvp_meanflow": false
+}

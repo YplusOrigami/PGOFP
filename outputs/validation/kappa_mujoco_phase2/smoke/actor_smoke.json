@@ -1,0 +1,97 @@
+{
+  "models": {
+    "fm": {
+      "rows": [
+        {
+          "seed": 1750000,
+          "return": 25.0,
+          "discounted_return": 22.217864060085315,
+          "length": 26,
+          "terminated": true,
+          "truncated": false,
+          "externally_capped": false
+        },
+        {
+          "seed": 1750001,
+          "return": 28.0,
+          "discounted_return": 24.52807127963672,
+          "length": 29,
+          "terminated": true,
+          "truncated": false,
+          "externally_capped": false
+        }
+      ],
+      "return_mean": 26.5,
+      "return_std": 2.1213203435596424,
+      "length_mean": 27.5,
+      "failure_rate": 1.0,
+      "steps": 55,
+      "episodes": 2,
+      "cap": 50,
+      "gamma": 0.99
+    },
+    "student_endpoint": {
+      "rows": [
+        {
+          "seed": 1750000,
+          "return": 13.0,
+          "discounted_return": 12.247897700103202,
+          "length": 14,
+          "terminated": true,
+          "truncated": false,
+          "externally_capped": false
+        },
+        {
+          "seed": 1750001,
+          "return": 14.0,
+          "discounted_return": 13.12541872310217,
+          "length": 15,
+          "terminated": true,
+          "truncated": false,
+          "externally_capped": false
+        }
+      ],
+      "return_mean": 13.5,
+      "return_std": 0.7071067811865476,
+      "length_mean": 14.5,
+      "failure_rate": 1.0,
+      "steps": 29,
+      "episodes": 2,
+      "cap": 50,
+      "gamma": 0.99
+    },
+    "student_sobolev": {
+      "rows": [
+        {
+          "seed": 1750000,
+          "return": 14.0,
+          "discounted_return": 13.12541872310217,
+          "length": 15,
+          "terminated": true,
+          "truncated": false,
+          "externally_capped": false
+        },
+        {
+          "seed": 1750001,
+          "return": 15.0,
+          "discounted_return": 13.994164535871148,
+          "length": 16,
+          "terminated": true,
+          "truncated": false,
+          "externally_capped": false
+        }
+      ],
+      "return_mean": 14.5,
+      "return_std": 0.7071067811865476,
+      "length_mean": 15.5,
+      "failure_rate": 1.0,
+      "steps": 31,
+      "episodes": 2,
+      "cap": 50,
+      "gamma": 0.99
+    }
+  },
+  "smoke_only": true,
+  "scientific_claim": false,
+  "training_environment_steps": 0
+}

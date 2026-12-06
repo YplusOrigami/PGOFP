@@ -4,10 +4,10 @@ import numpy as np
 import pytest
 import torch
 
-from pgofp.core.specs import SourceSpec
-from pgofp.priors.base import GaussianMixtureSource
-from pgofp.priors.gaussian import gaussian_source
-from pgofp.priors.mixture import build_source
+from rlharness.core.specs import SourceSpec
+from rlharness.priors.base import GaussianMixtureSource
+from rlharness.priors.gaussian import gaussian_source
+from rlharness.priors.mixture import build_source
 
 
 def _mix_spec(beta, **kw):

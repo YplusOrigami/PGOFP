@@ -1,0 +1,170 @@
+{
+  "baseline": {
+    "accuracy": 0.646875,
+    "max_selected_action_mc_regret": 13.877035944144481,
+    "groups": {
+      "preterminal_probes": {
+        "pairs": 148,
+        "correct": 105,
+        "accuracy": 0.7094594594594594,
+        "mean_selected_action_mc_regret": 2.525742264945867
+      },
+      "uniform_probes": {
+        "pairs": 172,
+        "correct": 102,
+        "accuracy": 0.5930232558139535,
+        "mean_selected_action_mc_regret": 0.0016059028153563304
+      }
+    },
+    "effect_size_bins_posthoc": [
+      {
+        "lower_inclusive": 0.0,
+        "upper_exclusive": 0.0001,
+        "reliable_pairs": 89,
+        "correct_pairs": 86
+      },
+      {
+        "lower_inclusive": 0.0001,
+        "upper_exclusive": 0.001,
+        "reliable_pairs": 61,
+        "correct_pairs": 30
+      },
+      {
+        "lower_inclusive": 0.001,
+        "upper_exclusive": 0.01,
+        "reliable_pairs": 122,
+        "correct_pairs": 74
+      },
+      {
+        "lower_inclusive": 0.01,
+        "upper_exclusive": 0.1,
+        "reliable_pairs": 35,
+        "correct_pairs": 17
+      },
+      {
+        "lower_inclusive": 0.1,
+        "upper_exclusive": 1.0,
+        "reliable_pairs": 0,
+        "correct_pairs": 0
+      },
+      {
+        "lower_inclusive": 1.0,
+        "upper_exclusive": null,
+        "reliable_pairs": 13,
+        "correct_pairs": 0
+      }
+    ]
+  },
+  "uniform": {
+    "accuracy": 0.61875,
+    "max_selected_action_mc_regret": 13.877035944144481,
+    "groups": {
+      "preterminal_probes": {
+        "pairs": 148,
+        "correct": 114,
+        "accuracy": 0.7702702702702703,
+        "mean_selected_action_mc_regret": 2.3938234631019935
+      },
+      "uniform_probes": {
+        "pairs": 172,
+        "correct": 84,
+        "accuracy": 0.4883720930232558,
+        "mean_selected_action_mc_regret": 0.0011205848086461856
+      }
+    },
+    "effect_size_bins_posthoc": [
+      {
+        "lower_inclusive": 0.0,
+        "upper_exclusive": 0.0001,
+        "reliable_pairs": 89,
+        "correct_pairs": 85
+      },
+      {
+        "lower_inclusive": 0.0001,
+        "upper_exclusive": 0.001,
+        "reliable_pairs": 61,
+        "correct_pairs": 20
+      },
+      {
+        "lower_inclusive": 0.001,
+        "upper_exclusive": 0.01,
+        "reliable_pairs": 122,
+        "correct_pairs": 79
+      },
+      {
+        "lower_inclusive": 0.01,
+        "upper_exclusive": 0.1,
+        "reliable_pairs": 35,
+        "correct_pairs": 14
+      },
+      {
+        "lower_inclusive": 0.1,
+        "upper_exclusive": 1.0,
+        "reliable_pairs": 0,
+        "correct_pairs": 0
+      },
+      {
+        "lower_inclusive": 1.0,
+        "upper_exclusive": null,
+        "reliable_pairs": 13,
+        "correct_pairs": 0
+      }
+    ]
+  },
+  "failure": {
+    "accuracy": 0.634375,
+    "max_selected_action_mc_regret": 3.276987160286218,
+    "groups": {
+      "preterminal_probes": {
+        "pairs": 148,
+        "correct": 85,
+        "accuracy": 0.5743243243243243,
+        "mean_selected_action_mc_regret": 0.40963740009236194
+      },
+      "uniform_probes": {
+        "pairs": 172,
+        "correct": 118,
+        "accuracy": 0.686046511627907,
+        "mean_selected_action_mc_regret": 0.0031081073869785314
+      }
+    },
+    "effect_size_bins_posthoc": [
+      {
+        "lower_inclusive": 0.0,
+        "upper_exclusive": 0.0001,
+        "reliable_pairs": 89,
+        "correct_pairs": 43
+      },
+      {
+        "lower_inclusive": 0.0001,
+        "upper_exclusive": 0.001,
+        "reliable_pairs": 61,
+        "correct_pairs": 35
+      },
+      {
+        "lower_inclusive": 0.001,
+        "upper_exclusive": 0.01,
+        "reliable_pairs": 122,
+        "correct_pairs": 92
+      },
+      {
+        "lower_inclusive": 0.01,
+        "upper_exclusive": 0.1,
+        "reliable_pairs": 35,
+        "correct_pairs": 20
+      },
+      {
+        "lower_inclusive": 0.1,
+        "upper_exclusive": 1.0,
+        "reliable_pairs": 0,
+        "correct_pairs": 0
+      },
+      {
+        "lower_inclusive": 1.0,
+        "upper_exclusive": null,
+        "reliable_pairs": 13,
+        "correct_pairs": 13
+      }
+    ]
+  }
+}

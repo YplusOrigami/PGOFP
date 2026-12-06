@@ -1,0 +1,43 @@
+{
+  "status": "experiments_complete",
+  "fit_passed": false,
+  "default_recipe_changed": false,
+  "threshold": 0.05,
+  "trials": 23,
+  "total_optimizer_updates": 370000,
+  "total_training_pairs": 118400000,
+  "paired_comparison": [
+    {
+      "seed": 17,
+      "baseline_error": 0.18229687213897705,
+      "adaptive_error": 0.2780068516731262,
+      "error_change": 0.09570997953414917
+    },
+    {
+      "seed": 29,
+      "baseline_error": 0.17667156457901,
+      "adaptive_error": 0.195689857006073,
+      "error_change": 0.01901829242706299
+    },
+    {
+      "seed": 43,
+      "baseline_error": 0.3394641876220703,
+      "adaptive_error": 0.22809767723083496,
+      "error_change": -0.11136651039123535
+    }
+  ],
+  "baseline_mean": 0.23281087478001913,
+  "adaptive_mean": 0.23393146197001138,
+  "teacher_gate": {
+    "ready_for_distillation": false,
+    "validation_error": 0.11257171630859375,
+    "test_error": 0.13271957635879517,
+    "threshold": 0.05
+  },
+  "regression": {
+    "passed": 240,
+    "slow_deselected": 2
+  },
+  "focused_tests": 29,
+  "sampling_source_sha256": "2771e80b2901f3c356121d3ef57d1348c0fe86e3007adc75b9bb07cf72ab472d"
+}

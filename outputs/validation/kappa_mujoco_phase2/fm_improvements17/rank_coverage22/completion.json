@@ -1,0 +1,53 @@
+{
+  "time": "2026-12-04T14:26:34.120967+08:00",
+  "trials": [
+    {
+      "time": "2026-12-04T14:24:05.684364+08:00",
+      "regression_passed": 368,
+      "slow_deselected": 2,
+      "input_source_teacher_cache_normalizer_encoder_verified": true,
+      "same_source_rng_as_response_baseline": true,
+      "kappa1_exact": true,
+      "updates": 20000,
+      "generator_parameters": 271356,
+      "checkpoint_sha256": "9e9fa756f2f0cf1cd6c6364fd56b3ca41bb04549c262d19dab600638364cb927",
+      "cache_sha256": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd",
+      "new_environment_steps": 0,
+      "scientific_stage_passed": false,
+      "formal_independent_runs": 0,
+      "final_test_used": false
+    },
+    {
+      "time": "2026-12-04T14:24:11.309356+08:00",
+      "regression_passed": 368,
+      "slow_deselected": 2,
+      "input_source_teacher_cache_normalizer_encoder_verified": true,
+      "same_source_rng_as_response_baseline": true,
+      "kappa1_exact": true,
+      "updates": 20000,
+      "generator_parameters": 271356,
+      "checkpoint_sha256": "7273e28e626e61ef6d11d6f84fe91f5d4266268f72c9089aacdba0c59e931f4c",
+      "cache_sha256": "ef4c8ff012081c019161f16f075f389fb83378bea4a00da0716316172ba5eee6",
+      "new_environment_steps": 0,
+      "scientific_stage_passed": false,
+      "formal_independent_runs": 0,
+      "final_test_used": false,
+      "all4096_states_train_only": true,
+      "old512_noise_targets_features_unchanged": true,
+      "original_whitening_unchanged": true,
+      "same_source_rng_as_step21": true,
+      "original_target_formula_bit_exact": true,
+      "failed_attempt_sources_archived": true
+    }
+  ],
+  "extra_gradient_updates": 40000,
+  "new_environment_steps": 0,
+  "cumulative_environment_steps": 1014098,
+  "report_sha256": "bf79a0025c42648973ba0dfd3944ef76e515af4d4072663b84d36fa59ec1de49",
+  "figure_sha256": "3b540271faa98c3561a6d854b572d87d650140b6e9ce5cc0943493f023a528dc",
+  "aggregate_results_sha256": "d2f53924181ca73d622bc707bbcd780f63a25657bcdec79c23b9f09d1f1904a2",
+  "report_code_sha256": "ba93a82c7f7c76e91429b40bcb567f4f1acd8168949fb2c6191e6268e35edb40",
+  "scientific_stage_passed": false,
+  "formal_independent_runs": 0,
+  "final_test_used": false
+}

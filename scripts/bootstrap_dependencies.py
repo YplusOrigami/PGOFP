@@ -59,7 +59,7 @@ def verify_tensorboard() -> None:
     project_src = str(ROOT / "src")
     if project_src not in sys.path:
         sys.path.insert(0, project_src)
-    from pgofp.logging.tensorboard import TensorBoardWriter, use_tensorboard_stub
+    from rlharness.logging.tensorboard import TensorBoardWriter, use_tensorboard_stub
 
     use_tensorboard_stub()
 

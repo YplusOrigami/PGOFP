@@ -1,0 +1,24 @@
+{"time": "2026-12-04T01:09:24.779640+08:00", "step": "step01_rich", "stage": "registered", "change": "增加κ尺度和κ×状态条件项", "motivation": "原模型高κ训练状态也拟合不佳；先降低条件交互的学习负担。"}
+{"time": "2026-12-04T01:11:40.068251+08:00", "step": "step01_rich", "stage": "failed", "worst_ks": 0.7872314453125}
+{"time": "2026-12-04T01:11:40.203819+08:00", "step": "step02_anchor", "stage": "registered", "change": "加入κ=1恒等的结构约束", "motivation": "Best-of-1就是原PPO；在速度场上乘1-1/κ，严格保留该已知边界并避免不同κ互相干扰。"}
+{"time": "2026-12-04T01:13:43.280685+08:00", "step": "step02_anchor", "stage": "failed", "worst_ks": 0.7266845703125}
+{"time": "2026-12-04T01:13:43.375841+08:00", "step": "step03_endpoint", "stage": "registered", "change": "增加同一经验量化标签的端点监督", "motivation": "速度场MSE下降没有转为CDF准确度；直接约束32步积分终点，使用训练标签密度权重对齐CDF误差。"}
+{"time": "2026-12-04T01:16:13.534700+08:00", "step": "step03_endpoint", "stage": "failed", "worst_ks": 0.8221435546875}
+{"time": "2026-12-04T01:16:13.630021+08:00", "step": "step04_qcurve", "stage": "registered", "change": "用冻结Q的动作评分形状作为教师条件", "motivation": "原始状态到动作排名变化复杂；让教师直接看到标准化残差网格上的评分曲线，免去重新学习评分器几何。"}
+{"time": "2026-12-04T01:19:17.241613+08:00", "step": "step04_qcurve", "stage": "failed", "worst_ks": 0.4627685546875}
+{"time": "2026-12-04T01:31:54.011883+08:00", "step": "step05_soft_rank", "stage": "registered", "change": "把Q曲线改为高斯概率加权软排名", "motivation": "Q的数值尾部范围可能掩盖高概率区域的细小顺序；软排名强调决定Best-of-κ的相对顺序，同时保留连续状态导数。"}
+{"time": "2026-12-04T01:34:53.470378+08:00", "step": "step05_soft_rank", "stage": "failed", "worst_ks": 0.2276611328125}
+{"time": "2026-12-04T01:42:35.223275+08:00", "step": "step06_rank_resolution", "stage": "registered", "change": "加密软排名积分并减小平滑温度", "motivation": "独立诊断发现129/513网格数值教师的最坏KS仍为0.185/0.085；改用2049个积分节点和0.003相对温度，129维查询特征与网络大小不变。"}
+{"time": "2026-12-04T01:45:45.899922+08:00", "step": "step06_rank_resolution", "stage": "failed", "worst_ks": 0.2139892578125}
+{"time": "2026-12-04T01:46:52.318287+08:00", "step": "step07_density_fm", "stage": "registered", "change": "用冻结标签密度加权FM速度场损失", "motivation": "加密后最坏KS仅降到0.214；原速度场MSE与验收CDF不一致，把同一密度权重用于每个FM样本，集中学习高概率区域的细小位移。"}
+{"time": "2026-12-04T01:50:03.661283+08:00", "step": "step07_density_fm", "stage": "failed", "worst_ks": 0.248779296875}
+{"time": "2026-12-04T01:51:14.143983+08:00", "step": "step08_affine", "stage": "registered", "change": "用Q排名估计的均值尺度预处理FM速度场", "motivation": "密度加权未改善最坏KS（0.249）；回到step06目标，加入可微的Q排名矩估计与精确仿射位移场，让网络只学习标准化残差形状。原FM标签、积分和门槛不变。"}
+{"time": "2026-12-04T01:55:58.815325+08:00", "step": "step08_affine", "stage": "failed", "worst_ks": 0.22802734375}
+{"time": "2026-12-04T01:56:59.254319+08:00", "step": "step09_capacity", "stage": "registered", "change": "增加多条件FM网络容量", "motivation": "单一训练状态/κ8的新教师样本动作KS=0.0176、评分KS=0.0244，说明基本FM目标可学；step08仍为0.228，回到最佳step06，只把隐藏层128³增至256³，检查条件拟合容量。"}
+{"time": "2026-12-04T02:03:07.549674+08:00", "step": "step09_capacity", "stage": "failed", "worst_ks": 0.1749267578125}
+{"time": "2026-12-04T02:05:30.789346+08:00", "step": "step10_capacity_longer", "stage": "registered", "change": "延续256³模型，增加40k更新至累计60k", "motivation": "step09最坏KS降至0.1749，容量增加有收益；继续原模型以区分训练预算不足与表示限制，保留失败和最优历史检查点。"}
+{"time": "2026-12-04T02:16:29.083190+08:00", "step": "step10_capacity_longer", "stage": "failed", "worst_ks": 0.22265625}
+{"time": "2026-12-04T11:44:58.807623+08:00", "step": "step11_film", "stage": "registered", "change": "分离条件编码与噪声时间主干", "motivation": "延长训练未优于step09；条件轴诊断更支持跨状态拟合问题。用FiLM调制128³噪声/时间主干，以164宽条件编码器匹配step09参数量至0.1%内，检查条件组织方式而不是继续增加容量。"}
+{"time": "2026-12-04T11:56:51.732485+08:00", "step": "step11_film", "stage": "failed", "worst_ks": 0.196533203125}
+{"time": "2026-12-04T12:04:35.571302+08:00", "step": "step13_rank_debias", "stage": "registered", "change": "降低Q软排名的平滑偏差", "motivation": "无训练网络的数值解码诊断中，129查询点的最坏KS从0.0527降至0.0322；回到最佳step09，仅把相对温度.003降至.0003，检验更准确的条件信息能否改善神经FM。"}
+{"time": "2026-12-04T12:10:20.758370+08:00", "step": "step13_rank_debias", "stage": "failed", "worst_ks": 0.3026123046875}

@@ -1,0 +1,3 @@
+action_saturation,action_smoothness,length,prior/atanh_clamp_ratio,prior/controller_latency_ms,prior/fallback_rate,return,seed,terminated,truncated
+0.0,0.47628932297229765,16,0.0,0.033429687391617335,0.0,16.0,20000,False,True
+0.0,0.428440273553133,16,0.0,0.029348995667533018,0.0,16.0,20001,False,True

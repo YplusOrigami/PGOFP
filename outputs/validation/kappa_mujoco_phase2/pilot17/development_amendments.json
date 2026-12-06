@@ -1,0 +1,36 @@
+[
+  {
+    "reason": "Default FQE failed ranking gate and Bellman residual increased by 50k updates. Final test split and seeds remain unused.",
+    "trial": "fqe_lr1e4",
+    "changes": {
+      "learning_rate": 0.0001
+    },
+    "steps": 50000,
+    "fixed": "same reference, dataset, normalization, validation trajectories and cached MC probes",
+    "selection": "same offline Bellman residual criterion followed by same simulator validation gates"
+  },
+  {
+    "reason": "Lower learning rate alone still failed the ranking gate. Native PPO action noise has small scale.",
+    "trial": "fqe_residual",
+    "changes": {
+      "action_features": "standardized pre-tanh residual under the frozen PPO"
+    },
+    "learning_rate": 0.0001,
+    "steps": 50000,
+    "comparison": "against fqe_lr1e4; same network widths, data, reference, Bellman target and cached validation MC",
+    "no_new_training_targets": true,
+    "final_test_unseen": true
+  },
+  {
+    "reason": "Residual action inputs improved ranking to .6375 but did not qualify; late critic extrapolation still diverged.",
+    "trial": "fqe_residual_ln",
+    "changes": {
+      "layer_norm": true
+    },
+    "comparison": "against fqe_residual with same residual inputs, learning rate, data, reference and targets",
+    "steps": 50000,
+    "learning_rate": 0.0001,
+    "bounded_last_stabilization_trial": true,
+    "final_test_unseen": true
+  }
+]

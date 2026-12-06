@@ -1,0 +1,32 @@
+[
+  {
+    "proposal": "standard_normal",
+    "seed": 0,
+    "exit_code": 1
+  },
+  {
+    "proposal": "replay_action",
+    "seed": 0,
+    "exit_code": 0
+  },
+  {
+    "proposal": "standard_normal",
+    "seed": 1,
+    "exit_code": 1
+  },
+  {
+    "proposal": "replay_action",
+    "seed": 1,
+    "exit_code": 0
+  },
+  {
+    "proposal": "standard_normal",
+    "seed": 2,
+    "exit_code": 1
+  },
+  {
+    "proposal": "replay_action",
+    "seed": 2,
+    "exit_code": 0
+  }
+]

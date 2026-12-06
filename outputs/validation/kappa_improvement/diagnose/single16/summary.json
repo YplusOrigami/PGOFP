@@ -1,0 +1,148 @@
+{
+  "recipe": {
+    "loss_power": 1.0,
+    "time_sampling": "uniform",
+    "diagonal_ratio": 0.5
+  },
+  "method": "meanflow",
+  "seed": 11,
+  "steps": 20000,
+  "lr": 0.001,
+  "train_strengths": [
+    16.0
+  ],
+  "eval_strengths": [
+    16.0
+  ],
+  "pairs_per_step": 320,
+  "training_pairs": 6400000,
+  "samples_per_level": 4096,
+  "label_seed": 3011,
+  "validation_seed": 100011,
+  "test_seed": 200011,
+  "best_step": 4000,
+  "best_variant": "ema",
+  "validation": {
+    "metrics": {
+      "16.0": {
+        "score_ks": 0.07954584993422031,
+        "action_ks": 0.19901104271411896,
+        "right_mass": 0.482666015625,
+        "mode_mass_error": 0.017333984375,
+        "score_mean": 0.9053255319595337,
+        "score_mean_theory": 0.9411764705882353,
+        "score_mean_error": 0.03585094213485718
+      }
+    },
+    "worst_error": 0.19901104271411896,
+    "fit_passed": false
+  },
+  "test": {
+    "metrics": {
+      "16.0": {
+        "score_ks": 0.08481078781187534,
+        "action_ks": 0.19901143014431,
+        "right_mass": 0.476318359375,
+        "mode_mass_error": 0.023681640625,
+        "score_mean": 0.9036391973495483,
+        "score_mean_theory": 0.9411764705882353,
+        "score_mean_error": 0.03753727674484253
+      }
+    },
+    "worst_error": 0.19901143014431,
+    "fit_passed": false
+  },
+  "history": [
+    {
+      "step": 2000,
+      "loss": 0.73638516664505,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 3.068753957748413,
+      "actor/raw_mse": 1.4114973545074463,
+      "raw": 0.49115318059921265,
+      "ema": 0.6190738826990128
+    },
+    {
+      "step": 4000,
+      "loss": 0.7337996363639832,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 2.4082858562469482,
+      "actor/raw_mse": 1.4405412673950195,
+      "raw": 0.4868849813938141,
+      "ema": 0.19901104271411896
+    },
+    {
+      "step": 6000,
+      "loss": 0.6876985430717468,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 1.9449867010116577,
+      "actor/raw_mse": 1.3933162689208984,
+      "raw": 0.33053600788116455,
+      "ema": 0.22903752326965332
+    },
+    {
+      "step": 8000,
+      "loss": 0.6580350995063782,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 2.2325985431671143,
+      "actor/raw_mse": 1.8818871974945068,
+      "raw": 0.223335862159729,
+      "ema": 0.27587395906448364
+    },
+    {
+      "step": 10000,
+      "loss": 0.6552916765213013,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 2.493565320968628,
+      "actor/raw_mse": 2.5096848011016846,
+      "raw": 0.32704151421785355,
+      "ema": 0.2733178585767746
+    },
+    {
+      "step": 12000,
+      "loss": 0.6872097849845886,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 1.8065853118896484,
+      "actor/raw_mse": 0.774894118309021,
+      "raw": 0.40092721581459045,
+      "ema": 0.2781554013490677
+    },
+    {
+      "step": 14000,
+      "loss": 0.5996695756912231,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 2.3476994037628174,
+      "actor/raw_mse": 2.8704962730407715,
+      "raw": 0.20022672414779663,
+      "ema": 0.351942241191864
+    },
+    {
+      "step": 16000,
+      "loss": 0.6228634119033813,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 2.395817279815674,
+      "actor/raw_mse": 6.071598529815674,
+      "raw": 0.31683001667261124,
+      "ema": 0.23095741868019104
+    },
+    {
+      "step": 18000,
+      "loss": 0.6025756001472473,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 2.069436550140381,
+      "actor/raw_mse": 2.7653632164001465,
+      "raw": 0.2287779152393341,
+      "ema": 0.22912642359733582
+    },
+    {
+      "step": 20000,
+      "loss": 0.5582737922668457,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 1.4197232723236084,
+      "actor/raw_mse": 2.6697797775268555,
+      "raw": 0.2559521198272705,
+      "ema": 0.2512049674987793
+    }
+  ],
+  "seconds": 65.65827720801462
+}

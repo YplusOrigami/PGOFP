@@ -1,0 +1,15 @@
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 32,
+  "collection_steps": 64,
+  "selection_steps": 0,
+  "test_eval_steps": 8,
+  "rounds": 2,
+  "deploy_kappa": 2.0,
+  "reference_version": 2,
+  "wall_time_sec": 0.20522093772888184
+}
+run dir: outputs/validation/kappa_improvement/cli/mujoco_paper_recipe/runs/InvertedPendulum-v5__best_of_kappa__meanflow__s0__4c51ca77__4026a6

@@ -1,0 +1,11 @@
+{
+  "attempt": 1,
+  "stage": "cache preparation before all gradient updates",
+  "error": "legacy label-bank indices are numpy.ndarray, not always Tensor",
+  "fix": "normalize index representation with torch.as_tensor, then operate on values; same states/seeds/labels/architecture/budgets",
+  "source_archive": "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/attempts/attempt01/source_snapshot",
+  "original_protocol": "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/attempts/attempt01/preregistered.json",
+  "failure_record": "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/attempts/attempt01/failure.json",
+  "gradient_updates": 0,
+  "new_environment_steps": 0
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "training",
+  "current": 14672,
+  "total": 20000,
+  "unit": "steps",
+  "message": "gradient_steps=9673",
+  "status": "running",
+  "updated_at": 1796392090.7036989
+}

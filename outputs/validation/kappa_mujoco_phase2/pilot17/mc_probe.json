@@ -1,0 +1,40 @@
+{
+  "steps": 258856,
+  "horizon": 500,
+  "gamma": 0.99,
+  "tail_checks": [
+    {
+      "index": 39330,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    },
+    {
+      "index": 39333,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    },
+    {
+      "index": 22105,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    },
+    {
+      "index": 39336,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    }
+  ],
+  "policy": "first forced action, then frozen reference; no TimeLimit termination",
+  "reference_snapshot_sha256": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+  "dataset_sha256": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+  "split": "validation_only",
+  "privileged_simulator_diagnostic": true
+}

@@ -2,7 +2,7 @@ import pytest
 import torch
 from torch import nn
 
-from pgofp.math.meanflow_target import meanflow_jvp, meanflow_target
+from rlharness.math.meanflow_target import meanflow_jvp, meanflow_target
 
 
 class PolyNet(nn.Module):

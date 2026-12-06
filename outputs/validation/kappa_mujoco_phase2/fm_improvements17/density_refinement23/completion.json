@@ -1,0 +1,75 @@
+{
+  "time": "2026-12-04T19:05:45.098021+08:00",
+  "rows": [
+    {
+      "variant": "budget",
+      "total_updates": 60000,
+      "extra_gradient_updates": 40000,
+      "selected_step": 15000,
+      "selected_variant": "ema",
+      "selected_actor_equals_parent": true,
+      "checkpoint_sha256": "8a05325b7071659264747dec9b9ff12cb3c72a562172be14f12486c2171ba62c",
+      "direct_ks": 0.38720703125,
+      "teacher_ks": 0.3563232421875,
+      "passed": false,
+      "new_environment_steps": 0
+    },
+    {
+      "variant": "cdf",
+      "total_updates": 20000,
+      "extra_gradient_updates": 20000,
+      "selected_step": 10000,
+      "selected_variant": "ema",
+      "selected_actor_equals_parent": false,
+      "checkpoint_sha256": "eeb4cfc957bc55159db5bd5ab551605a4c15bf86b0efebbb83729e7cecf3d491",
+      "direct_ks": 0.3975830078125,
+      "teacher_ks": 0.388427734375,
+      "passed": false,
+      "new_environment_steps": 0
+    },
+    {
+      "variant": "source_cdf",
+      "total_updates": 20000,
+      "extra_gradient_updates": 20000,
+      "selected_step": 10000,
+      "selected_variant": "ema",
+      "selected_actor_equals_parent": false,
+      "checkpoint_sha256": "896ff5f18192ba7a257c76396ce9fc942e61aa4955500a3714660560f08b5633",
+      "direct_ks": 0.408447265625,
+      "teacher_ks": 0.395263671875,
+      "passed": false,
+      "new_environment_steps": 0
+    }
+  ],
+  "regression_passed": 375,
+  "slow_deselected": 2,
+  "all_input_and_source_hashes_verified": true,
+  "all_states_train_only": true,
+  "cache_sha256": "ef4c8ff012081c019161f16f075f389fb83378bea4a00da0716316172ba5eee6",
+  "teacher_sha256": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+  "cdf_references": {
+    "shape": [
+      4096,
+      4,
+      256
+    ],
+    "identical_thresholds_and_mask": true,
+    "source_noise_monotonicity_verified": true,
+    "clipped_threshold_fraction": 4.696846008300781e-05,
+    "max_probability_label_difference": 0.13751983642578125,
+    "mean_probability_label_difference": 0.01951933279633522,
+    "extra_teacher_queries": 0,
+    "new_environment_steps": 0
+  },
+  "extra_gradient_updates": 80000,
+  "new_environment_steps": 0,
+  "formal_independent_runs": 0,
+  "scientific_stage_passed": false,
+  "final_test_used": false,
+  "cumulative_environment_steps": 1014098,
+  "report_sha256": "7e44c2b8c1dbdd16a0c1133d7490ecf61e67803b0d52b5c487061205d435a1a0",
+  "figure_sha256": "dca3a3e43f75fbedb39db759843e3933a14defe70030695b664bb1ca25178c42",
+  "aggregate_results_sha256": "58bbe3e6a917074f99a899828f5671792f4b178e72c038cc72eb570b5ac52e75",
+  "report_code_sha256": "f7889396e691d045a105c802c32b367e6908494c61a599e594e1859583fc2178",
+  "audit_code_sha256": "20e83e0dda59270b0efae0b30555d9c6c891fb9882dc54e64b3d1ca78157dfab"
+}

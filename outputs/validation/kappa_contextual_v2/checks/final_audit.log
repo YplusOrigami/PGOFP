@@ -1,0 +1,3 @@
+Selected teacher: outputs/validation/kappa_contextual_v2/teacher_dense
+Final audit: 63 / 64 worst: 0.05532103177206649
+Phase passed: False skipped: no qualified teacher

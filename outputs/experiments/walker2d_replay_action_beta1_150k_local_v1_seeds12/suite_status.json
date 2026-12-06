@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "stage": 6,
+  "counts": {
+    "planned": 0,
+    "running": 0,
+    "completed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "interrupted": 0
+  },
+  "verification": "/Volumes/T7/projects/PGOFP/outputs/experiments/walker2d_replay_action_beta1_150k_local_v1_seeds12/verification.json",
+  "updated_utc": "2026-12-05T13:45:07Z"
+}

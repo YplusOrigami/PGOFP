@@ -1,0 +1,8 @@
+{
+  "eval/return_mean": -7.0413209944963455,
+  "eval/return_std": 1.1916436403989792,
+  "eval/length_mean": 8.0,
+  "eval/failure_rate": 0.0,
+  "eval/episodes": 2.0
+}
+episode table: outputs/validation/kappa_improvement/cli/toy_adaptive_loss/conditioned_evals/ToyReach-v0__best_of_kappa__meanflow__s0__7b052963__a609fa__bc83d7e7/evaluation/episodes.csv

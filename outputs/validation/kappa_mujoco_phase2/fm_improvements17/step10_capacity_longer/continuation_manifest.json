@@ -1,0 +1,12 @@
+{
+  "parent_last_sha256": "b61a4eea930104f11ab0238b22532daae49d5069467b4c05b153ba16050e6206",
+  "initial_child_last_sha256": "1a067cbbd6562c02e416e659245a76154981a282be58482068567e8a6aa66192",
+  "initial_best_sha256": "278f85af46ec7596c8f44a08dd9c42db1c75ab98170e20f31b9791ee2d74198e",
+  "tensor_state_unchanged": true,
+  "metadata_changed": [
+    "name",
+    "steps",
+    "starting_step",
+    "comparison_parent"
+  ]
+}

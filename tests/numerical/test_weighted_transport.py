@@ -5,11 +5,11 @@ import numpy as np
 import pytest
 import torch
 
-from pgofp.algorithms.objectives import FlowSettings, actor_loss_endpoint_is, actor_loss_reverse
-from pgofp.math.reverse_sampling import mixture_reverse_candidates, reverse_candidates
-from pgofp.networks.mean_flow import MeanFlowNet
-from pgofp.priors.gaussian import gaussian_source
-from pgofp.utils.seed import RngStreams
+from rlharness.algorithms.objectives import FlowSettings, actor_loss_endpoint_is, actor_loss_reverse
+from rlharness.math.reverse_sampling import mixture_reverse_candidates, reverse_candidates
+from rlharness.networks.mean_flow import MeanFlowNet
+from rlharness.priors.gaussian import gaussian_source
+from rlharness.utils.seed import RngStreams
 
 D64 = torch.float64
 

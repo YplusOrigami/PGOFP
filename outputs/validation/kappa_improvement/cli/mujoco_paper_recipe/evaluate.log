@@ -1,0 +1,8 @@
+{
+  "eval/return_mean": 4.0,
+  "eval/return_std": 0.0,
+  "eval/length_mean": 5.0,
+  "eval/failure_rate": 1.0,
+  "eval/episodes": 2.0
+}
+episode table: outputs/validation/kappa_improvement/cli/mujoco_paper_recipe/evals/InvertedPendulum-v5__best_of_kappa__meanflow__s0__4c51ca77__4026a6__5e2056cd/evaluation/episodes.csv

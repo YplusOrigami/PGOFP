@@ -1,0 +1,9 @@
+{
+  "parameter_counts": {
+    "step09_capacity": 207361,
+    "step11_film": 207193
+  },
+  "relative_ratio": 0.999189818721939,
+  "changes": "separate condition modulation with 128x3 noise/time trunk; same feature/label/loss/sampler protocol",
+  "matching": "parameter count within .1%; not a wall-clock or FLOP guarantee"
+}

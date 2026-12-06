@@ -1,0 +1,26 @@
+{
+  "states": [
+    {
+      "index": 11206,
+      "position": 8,
+      "prefix_max_abs_replay_error": 0.0,
+      "extra_discounted_return_mean": 6.108672892187338,
+      "extra_discounted_return_span_across_actions": 1.4582184348910232e-09,
+      "action_order_pairs": 28,
+      "action_order_sign_changes": 0
+    },
+    {
+      "index": 3030,
+      "position": 15,
+      "prefix_max_abs_replay_error": 0.0,
+      "extra_discounted_return_mean": 6.108603836046981,
+      "extra_discounted_return_span_across_actions": 1.8089565401169239e-09,
+      "action_order_pairs": 28,
+      "action_order_sign_changes": 0
+    }
+  ],
+  "steps": 128000,
+  "horizon": 500,
+  "extended_horizon": 1000,
+  "purpose": "post-hoc validation diagnostic; original qualification and model selection unchanged"
+}

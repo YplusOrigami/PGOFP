@@ -1,0 +1,11 @@
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[ OK ] python/platform: 3.12.11 on macOS-15.4.1-arm64-arm-64bit
+[ OK ] torch: 2.14.1, cuda=False
+[ OK ] jvp: torch.func.jvp matches analytic derivative (cpu)
+[ OK ] mujoco: gymnasium 1.4.0, mujoco 3.16.0, reset/step ok
+[ OK ] tensorboard writer: 2.21.0
+[ OK ] omegaconf: 2.4.0
+[ OK ] wandb (optional): wandb 0.31.0 (network NOT required: use logging=wandb_offline)
+
+Overall: OK

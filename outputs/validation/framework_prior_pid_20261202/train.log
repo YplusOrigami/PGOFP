@@ -1,0 +1,10 @@
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 14,
+  "wall_time_sec": 0.17446208000183105,
+  "best_eval_return": 16.0
+}
+run dir: outputs/validation/framework_prior_pid_20261202/runs/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0

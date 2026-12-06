@@ -1,0 +1,13 @@
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 0,
+  "collection_steps": 64,
+  "selection_steps": 0,
+  "test_eval_steps": 16,
+  "rounds": 0,
+  "deploy_kappa": 1.0,
+  "reference_version": 0,
+  "wall_time_sec": 0.026669740676879883
+}
+run dir: outputs/validation/best_of_kappa_workflow_final/toy_collect/runs/ToyReach-v0__best_of_kappa__meanflow__s0__39aa0a00__2c4b79

@@ -1,0 +1,11 @@
+# A controlled reference recipe, not a claimed improvement on this action task.
+algorithm:
+  params:
+    loss_power: 1.0
+    loss_epsilon: 0.01
+    time_sampling: logit_normal
+    time_mean: -0.4
+    time_std: 1.0
+    diagonal_ratio: 0.75       # 25% NON-diagonal samples
+    time_condition: t_dt
+    ema_decay: 0.999

@@ -5,9 +5,9 @@ from types import SimpleNamespace
 
 import pytest
 
-from pgofp.config.compose import compose
-from pgofp.core.exceptions import ConfigError
-from pgofp.experiments.benchmark_suite import (
+from rlharness.config.compose import compose
+from rlharness.core.exceptions import ConfigError
+from rlharness.experiments.benchmark_suite import (
     artifact_for,
     build_plans,
     check_artifact,
@@ -16,8 +16,8 @@ from pgofp.experiments.benchmark_suite import (
     recover_manifest,
     suite_lock,
 )
-from pgofp.experiments.launcher import Launcher
-from pgofp.experiments.manifest import MatrixManifest
+from rlharness.experiments.launcher import Launcher
+from rlharness.experiments.manifest import MatrixManifest
 
 
 def test_exact_requested_150_run_matrix_and_uniform_flow_budget(tmp_path):
@@ -75,7 +75,7 @@ def test_validation_runs_cover_sources_and_endpoints_without_changing_model(tmp_
 
 
 def test_reject_low_budget_or_smoke_priors_for_formal_experiments(monkeypatch, tmp_path):
-    import pgofp.experiments.benchmark_suite as suite
+    import rlharness.experiments.benchmark_suite as suite
 
     art = SimpleNamespace(manifest={"distribution": "tanh_gaussian", "prior_seed": 100, "smoke": True},
                           budget={"prior_pretrain_env_steps": 64})
@@ -110,7 +110,7 @@ def test_duplicate_suite_launcher_is_rejected(tmp_path):
 
 
 def test_summary_uses_last_duplicate_eval_without_altering_raw_log(tmp_path):
-    from pgofp.experiments.aggregate import _eval_curve
+    from rlharness.experiments.aggregate import _eval_curve
 
     rows = [{"step": 24, "eval/return_mean": 1}, {"step": 24, "eval/return_mean": 2}]
     path = tmp_path / "metrics.jsonl"
@@ -122,7 +122,7 @@ def test_summary_uses_last_duplicate_eval_without_altering_raw_log(tmp_path):
 def test_cloud_readback_checks_sparse_eval_separately_from_training(monkeypatch):
     import sys
 
-    from pgofp.experiments.benchmark_suite import verify_cloud
+    from rlharness.experiments.benchmark_suite import verify_cloud
 
     requested = []
 
@@ -143,7 +143,7 @@ def test_cloud_readback_checks_sparse_eval_separately_from_training(monkeypatch)
     (["--validate"], False), (["--run", "--wandb-online"], True),
 ])
 def test_cli_defaults_to_local_even_with_online_environment(monkeypatch, tmp_path, args, expected):
-    import pgofp.experiments.benchmark_suite as suite
+    import rlharness.experiments.benchmark_suite as suite
 
     calls = []
     monkeypatch.setenv("WANDB_MODE", "online")
@@ -189,7 +189,7 @@ def test_only_zero_data_wandb_startup_failures_are_requeued(tmp_path):
 
 
 def test_logging_migration_rejects_live_children(monkeypatch, tmp_path):
-    import pgofp.experiments.benchmark_suite as module
+    import rlharness.experiments.benchmark_suite as module
 
     suite = load_suite()
     paths = default_prior_paths(suite, tmp_path)

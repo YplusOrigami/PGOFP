@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-04T13:13:34.293100+08:00",
+  "motivation": "student training loss decreases but selection KS stays high; audit the qualified teacher on exactly the 8 selection states rather than the different 16 qualification states",
+  "states": 8,
+  "samples": 8192,
+  "original_qualification_unchanged": true,
+  "no_model_or_training_budget_change": true,
+  "new_environment_steps": 0,
+  "diagnostic_only": true,
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualified_teacher.pt": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualification.json": "4eb6d5da32c625440611a0d1b03773992ae6803ad358bf5a39942eb08bbf2b6c",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/protocol.json": "ce19e91f809d456fa3c8bc70966cd2bdf59aec2f28fe9c2bd801f8879ce22295"
+  },
+  "sources": {
+    "scripts/diagnose_kappa_rank_teacher_selection.py": "d1a5ceeb8087eab2d4a62acb4d1ff6f6599dbc7d6aad838eb69474d92df90995",
+    "src/rlharness/experiments/kappa_rank_transport.py": "2637ed962c6f6d5a3a1fb7e28ae2effc546e97af5825afbcb24cf52f3dd3315c",
+    "src/rlharness/experiments/kappa_rank_distillation.py": "5edfe280e11e8dc88144e08bfef7f7627348c8061424c36237d4473e6743e0a7",
+    "src/rlharness/experiments/kappa_mujoco_actor.py": "a8420519ed0ae228cb2195a350e0f9a3b99a79e892c0b49bca90fd687fa9be21"
+  }
+}

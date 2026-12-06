@@ -1,0 +1,4 @@
+flow_matching 5000 validation 0.79296875 0.833984375
+flow_matching 10000 validation 0.7587890625 0.7158203125
+flow_matching 15000 validation 0.791015625 0.80859375
+flow_matching 20000 validation 0.7880859375 0.802734375

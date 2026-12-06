@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-03T14:53:05.701397+00:00",
+  "registered_inputs_and_sources_unchanged": true,
+  "historical_min_critic_target_optimizer_history_and_rng_exactly_reproduced": true,
+  "matched_min_mean_batch_and_reference_action_rng": true,
+  "both_arms_completed_50000_updates": true,
+  "normalization_unchanged": true,
+  "qualified_mean_restores_mean_scoring_exactly": true,
+  "qualified_legacy_min_filenames_absent": true,
+  "formal_actor_artifacts_absent": true,
+  "final_test_unused": true,
+  "new_environment_steps": 0,
+  "full_regression_passed": 321,
+  "results_sha256": "a480109f810a305233d59dd1261a761b1650614ffef1e37805094ee177e7ca3f",
+  "qualified_mean_sha256": "d3e7b8220df5dce6a410ff15dfd111a44ecbc6cae348b25d87eca90d772b1593",
+  "action_difference_diagnostics_sha256": "9456b165a662ca5fa3d095a157d453f47296ba942730691c4ee095cbf794f6ca",
+  "documentation_sha256": "cd4d7adb1023ccc535bc1df4adf51c17c865c5302f88e2c10eff0625611c3cf3"
+}

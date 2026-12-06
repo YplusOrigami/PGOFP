@@ -1,0 +1,42 @@
+Evaluating the frozen PPO baseline
+Evaluating seed 1 at 20000 steps
+Evaluating seed 2 at 20000 steps
+Evaluating seed 0 at 20000 steps
+Evaluating seed 1 at 150000 steps
+Evaluating seed 0 at 150000 steps
+Evaluating seed 2 at 150000 steps
+[
+  {
+    "seed": 0,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 544.8024141675506,
+    "return_150k": 2515.9608804896175,
+    "holdout_frozen_ppo": 1789.6865294736672,
+    "holdout_20k": 524.5090246118242,
+    "holdout_150k": 2433.601705959805,
+    "holdout_gain_150k_vs_20k": 1909.0926813479805
+  },
+  {
+    "seed": 1,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 530.417798159262,
+    "return_150k": 3255.584548762713,
+    "holdout_frozen_ppo": 1789.6865294736672,
+    "holdout_20k": 521.6338068758816,
+    "holdout_150k": 3057.6638306841132,
+    "holdout_gain_150k_vs_20k": 2536.030023808232
+  },
+  {
+    "seed": 2,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 370.9779899157553,
+    "return_150k": 3385.2302357990425,
+    "holdout_frozen_ppo": 1789.6865294736672,
+    "holdout_20k": 354.19853229584714,
+    "holdout_150k": 3511.8136877221104,
+    "holdout_gain_150k_vs_20k": 3157.6151554262633
+  }
+]

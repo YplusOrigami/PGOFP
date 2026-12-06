@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-04T14:24:05.706229+08:00",
+  "diagnostic_only": true,
+  "plan": "follow the step21 preregistered fit and timing protocol after all training/tests finish",
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_mixture21/preregistered.json": "7bcc434a5035ed613e04a600d724f92c0fc3a014c1e8b7e982b2445e0fea321b",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_mixture21/best.pt": "9e9fa756f2f0cf1cd6c6364fd56b3ca41bb04549c262d19dab600638364cb927",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_mixture21/last.pt": "35c0b52ad738298e40c4651aba3c18e6b5803204cb5bc59ce5149d5630cddf7f",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_mixture21/qualification.json": "6a1a0047e043c36e2b1a37bd67e9e545da039be24f9bf3f9c7a3eaa221c10efe",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_students15/round_audit/results.json": "8f565a2089babd64777ac4689a06a7db6622ed8203f6812e128629ff208928f1",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_students15/round_audit/completion.json": "5f85468e657087d7310d690f641500df16b3d37c966319684e79ca748e17a4f5",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_response20_sobolev/best.pt": "0efcbefd39995071e845ce0b1e2f8af3f825332d887e1ce3058698395366057c"
+  },
+  "sources": {
+    "scripts/audit_kappa_mixture_student.py": "bcdb9f34c6588158af36c619e3aa6a8a2063917f72456c2090952e0f5cb998a3",
+    "scripts/audit_kappa_rank_student_round.py": "2755a10358fecafb0fbccd16dfd356ba0db23563da11b1e981ae70cb0468dbab"
+  }
+}

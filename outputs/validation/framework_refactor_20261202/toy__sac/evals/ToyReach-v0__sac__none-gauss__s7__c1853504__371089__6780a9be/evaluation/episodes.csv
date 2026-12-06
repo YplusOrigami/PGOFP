@@ -1,0 +1,3 @@
+action_saturation,action_smoothness,length,prior/controller_latency_ms,prior/fallback_rate,return,seed,terminated,truncated
+0.0,0.8457123919537193,20,0.004498928319662809,0.0,-23.674929201602936,21000,False,True
+0.0,0.8275133049801776,20,0.004039960913360119,0.0,-21.42753703892231,21001,False,True

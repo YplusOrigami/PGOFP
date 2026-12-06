@@ -3,9 +3,9 @@ import math
 import numpy as np
 import torch
 
-from pgofp.core.specs import SourceSpec
-from pgofp.math.reverse_sampling import reconstruct_zt, reverse_candidates
-from pgofp.priors.mixture import build_source
+from rlharness.core.specs import SourceSpec
+from rlharness.math.reverse_sampling import reconstruct_zt, reverse_candidates
+from rlharness.priors.mixture import build_source
 
 
 def _phi_density_1d(za, zt, t, src):
@@ -44,7 +44,7 @@ def test_kernel_normalizes_and_matches_samples_shifted_hetero(ctx_factory, gen):
 
 
 def test_standard_normal_closed_form(gen):
-    from pgofp.priors.gaussian import gaussian_source
+    from rlharness.priors.gaussian import gaussian_source
 
     src = gaussian_source(1, 1, 1.0)
     t = torch.tensor([[0.3]])
@@ -57,7 +57,7 @@ def test_standard_normal_closed_form(gen):
 def test_shape_validation():
     import pytest
 
-    from pgofp.priors.gaussian import gaussian_source
+    from rlharness.priors.gaussian import gaussian_source
 
     src = gaussian_source(3, 2, 1.0)
     with pytest.raises(ValueError):

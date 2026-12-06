@@ -1,0 +1,30 @@
+{
+  "checkpoint": "outputs/experiments/validation_small/runs/validation_small__gaussian_flame__s0__bf8df0/checkpoints/final.pt",
+  "algorithm": "gaussian_flame_m",
+  "env_transitions": 15000,
+  "frozen_source_spec": {
+    "kind": "gaussian",
+    "beta": 0.0,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": 4.0,
+    "eval/return_std": 0.0,
+    "eval/length_mean": 4.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 1.0,
+    "eval/action_saturation": 0.0,
+    "eval/action_smoothness": 0.38544480005900067
+  }
+}

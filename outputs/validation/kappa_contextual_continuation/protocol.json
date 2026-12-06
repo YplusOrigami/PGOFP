@@ -1,0 +1,107 @@
+{
+  "benchmark": "contextual_half_uniform_v2",
+  "revision": "global_quantile_coupling_1",
+  "train_states": [
+    -1.0,
+    -0.75,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "validation_states": [
+    -0.875,
+    -0.375,
+    0.125,
+    0.625
+  ],
+  "development_states": [
+    -0.625,
+    -0.125,
+    0.375,
+    0.875
+  ],
+  "train_kappas": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0
+  ],
+  "test_kappas": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    3.5,
+    6.0,
+    12.0
+  ],
+  "threshold": 0.05,
+  "teacher_comparison": {
+    "arms": [
+      "minibatch_ot",
+      "quantile_bank"
+    ],
+    "seed": 11,
+    "steps": 10000,
+    "lr": 0.0003,
+    "labels_per_state": 256,
+    "bank_per_case": 65536,
+    "check_every": 2500,
+    "initial_checkpoint": "outputs/validation/kappa_contextual_v2/teacher_dense/best.pt",
+    "initial_sha256": "e5042e592b12a05c6ca4f835e72097a8f797dbc3ca70ac3997694a3f0a2991c3"
+  },
+  "selection": "Only minimum worst validation error chooses arm/checkpoint/solver. No training or selection on final audit.",
+  "final_audit_states": [
+    -0.984375,
+    -0.734375,
+    -0.484375,
+    -0.234375,
+    0.015625,
+    0.265625,
+    0.515625,
+    0.765625
+  ],
+  "final_audit_samples_per_case": 16384,
+  "final_audit_seed": 1910011,
+  "old_audit_disclosure": "All v2 test and final audit states are development evidence now; none are called new in this continuation.",
+  "student_seeds": [
+    17,
+    29,
+    43
+  ],
+  "student_steps": 20000,
+  "student_refinement_steps": 20000,
+  "student_gate": "Teacher must pass qualification and new audit. All students use the same teacher. Validation-only checkpoint selection.",
+  "final_noise_policy": "Teacher final seed=1910011; student fresh final seed=2910000+training seed, same locked states; no tuning on final audit.",
+  "amendments": [
+    {
+      "reason": "Comparison completed: bank validation passed but one development cell remained at .05133. Final audit has not been evaluated.",
+      "next_run": {
+        "folder": "teacher_quantile_refine",
+        "initial": "teacher_quantile_bank/best.pt",
+        "pairing": "quantile_bank",
+        "steps": 10000,
+        "lr": 0.0002,
+        "labels_per_state": 256,
+        "same_bank_seed": 3011
+      },
+      "selection": "validation only across all recorded teacher runs; final audit states/seed/threshold unchanged"
+    }
+  ],
+  "training_scope": "Scalar empirical OT improvement for this one-dimensional benchmark; multidimensional target coupling and JVP MeanFlow unchanged.",
+  "bank_details": {
+    "labels_per_state_kappa": 65536,
+    "conditions": 45,
+    "reference_candidates": 9437184,
+    "label_count": 2949120,
+    "interpolation": "linear between midpoint empirical quantiles of normalized actions",
+    "seed": 3011,
+    "targets_from_analytic_cdf": false
+  }
+}

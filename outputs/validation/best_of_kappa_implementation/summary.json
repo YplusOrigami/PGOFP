@@ -1,0 +1,34 @@
+{
+  "algorithm": "best_of_kappa",
+  "implementation_status": "workflow_verified",
+  "distribution_acceptance": "not_met",
+  "main_regression": {
+    "passed": 229,
+    "slow_deselected": 2,
+    "log": "outputs/validation/best_of_kappa_implementation/regression.log"
+  },
+  "final_focused_tests": {
+    "passed": 22,
+    "log": "outputs/validation/best_of_kappa_implementation/final_focused.log"
+  },
+  "workflow_cases": 11,
+  "workflow_report": "outputs/validation/best_of_kappa_workflow_final/summary.json",
+  "analytic_report": "outputs/validation/best_of_kappa_analytic_shared/summary.json",
+  "sampler_fit_passed": true,
+  "source_sha256": {
+    "src/rlharness/algorithms/best_of_kappa/__init__.py": "69a97dcb7d8cf571e15fb3960edf84b18066c48829dbb5be484776c1011daf71",
+    "src/rlharness/algorithms/best_of_kappa/sampling.py": "2771e80b2901f3c356121d3ef57d1348c0fe86e3007adc75b9bb07cf72ab472d",
+    "src/rlharness/algorithms/best_of_kappa/policy.py": "c470ec995b5abb7e6792448efb25d6427d8298b87b9468046b55e423d64d34e0",
+    "src/rlharness/algorithms/best_of_kappa/diagnostics.py": "17c3fad8df1450f367f5fdc834aa3ce182b37dfb8f6ca6c4c8d8f18e3ced1ba9",
+    "src/rlharness/algorithms/best_of_kappa/data.py": "4baa2150cae3c958911645dafb6903fac61325734dd1dd576d3319c8567e744c",
+    "src/rlharness/algorithms/best_of_kappa/learner.py": "b0945e5f2e1e7de7cc4c69f358abdcdbcff10d9d63c429591ee8209bf1ac1e97",
+    "src/rlharness/algorithms/best_of_kappa/config.py": "79d59947e8aaa573eccc6ae92eb29d8b8322cdff59f5217df7ef243557a800e7",
+    "src/rlharness/algorithms/best_of_kappa/selection.py": "0a17a6b93f3affc5cbe26ca609a8f7cd9ad54e6f0fe50f1e3193d4f14bff2c55",
+    "src/rlharness/training/kappa_runner.py": "bbbabf636197f9ce2136d1e35d604baa24d8892167c8271b9f30e1a9d1e69753",
+    "src/rlharness/algorithms/registry.py": "75c0719c3ce9890e3ae40d8e556abad919d2db55b6df4fa94469f0c07095e67e",
+    "src/rlharness/cli.py": "9e87727a349831c8362abd0c0b1687c22dfac5cca6300d50b36711f26276f196",
+    "configs/algorithm/best_of_kappa.yaml": "e71aecaee8f378f43c8afbc03f50d08f8a51f89c9017e0422eccbc9a27f59038",
+    "scripts/validate_best_of_kappa.py": "364aece7dd9b266050488e4d18265fd69d25739d581e6fd326dd42a3cf8a42f8",
+    "scripts/verify_best_of_kappa.py": "597e71b39950b69e7c8b63c9e955f9ddff27562a86d9586472edf62d04bc4362"
+  }
+}

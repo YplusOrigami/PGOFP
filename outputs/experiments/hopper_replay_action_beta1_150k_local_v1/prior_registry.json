@@ -1,0 +1,11 @@
+{
+  "hopper": {
+    "path": "/Volumes/T7/projects/PGOFP/artifacts/priors/mujoco_prior_beta_30k_v1/hopper_ppo_seed100/stage_1000000",
+    "status": "ready",
+    "content_hash": "b029416d931b9a00861afbadd21d5fa552d7b5b1f4885fcf72601b5fdc0fe1ad",
+    "actual_env_steps": 1001472,
+    "prior_seed": 100,
+    "validation_only": false,
+    "updated_utc": "2026-12-05T19:28:22Z"
+  }
+}

@@ -1,0 +1,7 @@
+..................                                                       [100%]
+=============================== warnings summary ===============================
+tests/integration/test_prior_artifact.py::test_best_of_kappa_ppo_reference_checkpoint_survives_missing_artifact
+  /Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

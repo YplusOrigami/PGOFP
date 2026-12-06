@@ -1,0 +1,62 @@
+{
+  "stage": "phase2_development",
+  "scientific_passed": false,
+  "smoke_complete": true,
+  "formal_independent_runs": 0,
+  "runs": {
+    "smoke": {
+      "status": "smoke_complete",
+      "results_sha256": "ec493853e77ba505424aec337396357e1da8c757d4ba096503e6087da4cc3d47",
+      "ledger": {
+        "collection_steps": 5000,
+        "calibration_steps": 0,
+        "mc_validation_steps": 2880,
+        "mc_tail_validation_steps": 0,
+        "direct_policy_validation_steps": 0,
+        "smoke_policy_evaluation_steps": 115,
+        "actor_policy_validation_steps": 0,
+        "fm_teacher_validation_steps": 0,
+        "offline_gradient_training_environment_steps": 0,
+        "final_test_steps": 0
+      }
+    },
+    "pilot17": {
+      "status": "fqe_not_qualified",
+      "results_sha256": "9e4875a43ebd99731da754cbd3cfd29ede94560458bcb006db26cc542578a62c",
+      "ledger": {
+        "collection_steps": 50343,
+        "calibration_steps": 53633,
+        "mc_validation_steps": 258856,
+        "mc_tail_validation_steps": 128000,
+        "direct_policy_validation_steps": 84644,
+        "smoke_policy_evaluation_steps": 0,
+        "actor_policy_validation_steps": 0,
+        "fm_teacher_validation_steps": 0,
+        "offline_gradient_training_environment_steps": 0,
+        "final_test_steps": 0
+      }
+    }
+  },
+  "current_gate": "FQE reliable-pair accuracy .646875 < .7",
+  "latest_followup": {
+    "experiment": "failure_coverage17",
+    "results_sha256": "653262dad62c083a4a1ec17247262feb817deda6541580e821d68b1cfce73b6c",
+    "status": "complete_gates_failed",
+    "uniform_pair_accuracy": 0.61875,
+    "failure_pair_accuracy": 0.634375,
+    "new_collection_steps": 20000,
+    "scientific_stage_passed": false,
+    "verification": "failure_coverage17/checks/verification.json"
+  },
+  "followups": {
+    "failure_coverage17": {
+      "results_sha256": "653262dad62c083a4a1ec17247262feb817deda6541580e821d68b1cfce73b6c",
+      "status": "complete_gates_failed",
+      "uniform_pair_accuracy": 0.61875,
+      "failure_pair_accuracy": 0.634375,
+      "new_collection_steps": 20000,
+      "scientific_stage_passed": false,
+      "verification": "failure_coverage17/checks/verification.json"
+    }
+  }
+}

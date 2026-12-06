@@ -1,0 +1,45 @@
+{
+  "change": "32\u4e2a\u8bad\u7ec3\u72b6\u6001\u00d7\u03ba[8]",
+  "motivation": "\u5355\u6761\u4ef6\u53ef\u5b66\u540e\u5206\u62c6\u72b6\u6001\u4e0e\u03ba\u53d8\u5316\uff1b\u56fa\u5b9a5k\u66f4\u65b0\u4e0ebatch2048\uff0c\u8bca\u65ad\u6761\u4ef6\u590d\u6742\u5ea6\u53ca\u6bcf\u6761\u4ef6\u66dd\u5149\u7684\u5171\u540c\u5f71\u54cd",
+  "states": 32,
+  "kappas": [
+    8
+  ],
+  "rows": [
+    {
+      "train_index": 1251,
+      "kappa": 8,
+      "trained_kappa": true,
+      "action_ks": 0.0245361328125,
+      "score_ks": 0.0325927734375
+    },
+    {
+      "train_index": 113,
+      "kappa": 8,
+      "trained_kappa": true,
+      "action_ks": 0.0191650390625,
+      "score_ks": 0.0255126953125
+    },
+    {
+      "train_index": 6002,
+      "kappa": 8,
+      "trained_kappa": true,
+      "action_ks": 0.0501708984375,
+      "score_ks": 0.1195068359375
+    },
+    {
+      "train_index": 29829,
+      "kappa": 8,
+      "trained_kappa": true,
+      "action_ks": 0.0736083984375,
+      "score_ks": 0.12939453125
+    }
+  ],
+  "new_environment_steps": 0,
+  "diagnostic_only": true,
+  "worst_seen_kappa_ks": 0.12939453125,
+  "worst_all_kappa_ks": 0.12939453125,
+  "teacher_qualified": false,
+  "steps": 5000,
+  "final_test_used": false
+}

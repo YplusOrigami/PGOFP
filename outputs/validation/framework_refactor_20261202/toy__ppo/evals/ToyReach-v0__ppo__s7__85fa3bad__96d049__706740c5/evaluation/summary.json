@@ -1,0 +1,28 @@
+{
+  "checkpoint": "/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__ppo/runs/ToyReach-v0__ppo__s7__85fa3bad__96d049/checkpoints/final.pt",
+  "algorithm": "ppo",
+  "env_transitions": 64,
+  "frozen_source_spec": {
+    "kind": "gaussian",
+    "beta": 0.0,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": -11.889558909460902,
+    "eval/return_std": 0.4658728148788214,
+    "eval/length_mean": 20.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0
+  }
+}

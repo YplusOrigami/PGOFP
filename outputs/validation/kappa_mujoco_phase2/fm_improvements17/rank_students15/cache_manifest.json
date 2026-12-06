@@ -1,0 +1,41 @@
+{
+  "cache_sha256": "64c9cd350aa78f5e8a1cb808dcc8e38bf8af8525867537a52308644684881c38",
+  "bindings": {
+    "teacher_sha256": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+    "qualification_sha256": "4eb6d5da32c625440611a0d1b03773992ae6803ad358bf5a39942eb08bbf2b6c",
+    "label_bank_sha256": "8e43a98b1b0a650926fc54d7f7b276bc79649fef030b89cea6c50cc6ff3850c4",
+    "data_metadata_sha256": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "noise_count": 256,
+    "noise_seed": 53017,
+    "student_feature_mode": "q_state",
+    "feature_scale_floor": 0.1,
+    "cache_code_sha256": "5edfe280e11e8dc88144e08bfef7f7627348c8061424c36237d4473e6743e0a7",
+    "feature_code_sha256": "d2bce76da4a3a96fcdb48c0b20666a05dea90af57f96c14ddbc767aacdd08b6a",
+    "teacher_code_sha256": "2637ed962c6f6d5a3a1fb7e28ae2effc546e97af5825afbcb24cf52f3dd3315c"
+  },
+  "target_shape": [
+    512,
+    4,
+    256,
+    1
+  ],
+  "jacobian_shape": [
+    512,
+    4,
+    256,
+    11
+  ],
+  "feature_shape": [
+    512,
+    521
+  ],
+  "feature_jacobian_shape": [
+    512,
+    521,
+    9
+  ],
+  "max_abs_teacher_jacobian": 15404.6142578125,
+  "kappa1_state_jacobian_max": 0.0,
+  "new_environment_steps": 0,
+  "train_states_only": true
+}

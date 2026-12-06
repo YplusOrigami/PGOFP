@@ -1,0 +1,10 @@
+context student s43 5000/20000: val=0.0621/0.0620
+context student s43 10000/20000: val=0.0458/0.0475
+context student s43 15000/20000: val=0.0403/0.0409
+context student s43 20000/20000: val=0.0384/0.0388
+context student result 43 True 104 / 104 0.04433125636066169
+context student s43 5000/20000: val=0.0378/0.0379
+context student s43 10000/20000: val=0.0372/0.0374
+context student s43 15000/20000: val=0.0381/0.0367
+context student s43 20000/20000: val=0.0360/0.0361
+context student result 43 True 104 / 104 0.043003246445662224

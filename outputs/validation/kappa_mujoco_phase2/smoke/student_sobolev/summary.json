@@ -1,0 +1,28 @@
+{
+  "steps": 200,
+  "warmup_steps": 50,
+  "best_validation_worst": 0.59375,
+  "history": [
+    {
+      "step": 100,
+      "loss": 0.06441821157932281,
+      "derivative_loss": 0.40856173634529114,
+      "validation": 0.6328125
+    },
+    {
+      "step": 200,
+      "loss": 0.0020419913344085217,
+      "derivative_loss": 0.014788471162319183,
+      "validation": 0.6015625
+    },
+    {
+      "step": 250,
+      "loss": 0.0010871832491829991,
+      "derivative_loss": 0.005908707622438669,
+      "validation": 0.59375
+    }
+  ],
+  "training_environment_steps": 0,
+  "smoke_only": true,
+  "scientific_qualified": false
+}

@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-05T04:39:37Z",
+  "device_requested": "cpu",
+  "device_selected": "cpu",
+  "validation_only": false,
+  "wandb_online_required": false,
+  "max_parallel": 2,
+  "flow_steps_each": 150000,
+  "suite_name": "walker2d_replay_action_beta1_150k_local_v1_seeds12"
+}

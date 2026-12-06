@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlharness"
+version = "0.2.0"
+description = "Extensible reinforcement learning training and evaluation harness with reusable simulation environments"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.3",
+    "omegaconf>=2.3",
+    "pyyaml>=6.0",
+    "tensorboard>=2.18",
+]
+
+[project.optional-dependencies]
+mujoco = ["gymnasium[mujoco]>=1.0", "mujoco>=3.1"]
+wandb = ["wandb>=0.16"]
+analysis = ["pandas", "matplotlib", "scipy"]
+dev = ["pytest>=8", "ruff"]
+
+[project.scripts]
+rlharness = "rlharness.cli:main"
+pgofp = "rlharness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "mujoco: requires gymnasium[mujoco]",
+    "slow: longer-running numerical / training tests",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

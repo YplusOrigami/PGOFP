@@ -3,7 +3,7 @@ import math
 import pytest
 import torch
 
-from pgofp.algorithms.temperature import Temperature
+from rlharness.algorithms.temperature import Temperature
 
 
 def _t(mode="auto", alpha=0.2, d=3):

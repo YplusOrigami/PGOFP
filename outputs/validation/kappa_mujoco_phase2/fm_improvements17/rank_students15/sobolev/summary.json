@@ -1,0 +1,40 @@
+{
+  "objective": "sobolev",
+  "steps": 20000,
+  "warmup_steps": 0,
+  "history": [
+    {
+      "step": 5000,
+      "loss": 0.0401684045791626,
+      "derivative_loss": 0.3778414726257324,
+      "raw": 0.8916015625,
+      "ema": 0.8564453125
+    },
+    {
+      "step": 10000,
+      "loss": 0.01247741561383009,
+      "derivative_loss": 0.16451555490493774,
+      "raw": 0.78515625,
+      "ema": 0.7900390625
+    },
+    {
+      "step": 15000,
+      "loss": 0.008418815210461617,
+      "derivative_loss": 0.11447662860155106,
+      "raw": 0.80859375,
+      "ema": 0.796875
+    },
+    {
+      "step": 20000,
+      "loss": 0.008061591535806656,
+      "derivative_loss": 0.10050026327371597,
+      "raw": 0.7587890625,
+      "ema": 0.7861328125
+    }
+  ],
+  "best_validation_worst": 0.7587890625,
+  "new_environment_steps": 0,
+  "original_time_jvp": false,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

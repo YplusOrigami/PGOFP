@@ -1,6 +1,6 @@
 import pytest
 
-from pgofp.training.update_scheduler import UpdateScheduler
+from rlharness.training.update_scheduler import UpdateScheduler
 
 
 def _run(utd, n_envs, steps, learning_starts=0):

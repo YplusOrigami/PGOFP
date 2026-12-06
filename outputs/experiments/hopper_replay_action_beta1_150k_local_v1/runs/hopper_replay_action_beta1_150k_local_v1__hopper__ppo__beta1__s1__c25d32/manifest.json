@@ -1,0 +1,57 @@
+{
+  "run_id": "hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s1__c25d32",
+  "parent_run_id": null,
+  "outcome": "completed",
+  "config_hash": "f29620887b720882",
+  "provenance": {
+    "utc_time": "2026-12-06T03:58:55Z",
+    "python": "3.12.11",
+    "platform": "macOS-15.4.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "versions": {
+      "torch": "2.14.1",
+      "numpy": "2.5.4",
+      "gymnasium": "1.4.0",
+      "mujoco": "3.16.0",
+      "omegaconf": "2.4.0",
+      "tensorboard": "2.21.0",
+      "wandb": "0.31.0"
+    },
+    "cuda_available": false,
+    "cuda_device": null,
+    "torch_threads": 1,
+    "git": {
+      "commit": "8535a44c775acc55de088b4459442359e761cf66",
+      "dirty": true
+    }
+  },
+  "env_spec_hash": "ae9b847b50d14722",
+  "controller_versions": [
+    "ppo:b029416d931b:native"
+  ],
+  "smoke": false,
+  "updated_utc": "2026-12-06T03:58:56Z",
+  "summary": {
+    "outcome": "completed",
+    "env_transitions": 150000,
+    "gradient_steps": 145001,
+    "wall_time_sec": 30624.814683914185,
+    "best_eval_return": 3468.420931987913,
+    "final_eval": {
+      "eval/return_mean": 3255.584548762713,
+      "eval/return_std": 395.01919485713813,
+      "eval/length_mean": 931.7,
+      "eval/failure_rate": 0.3,
+      "eval/episodes": 10.0,
+      "eval/action_saturation": 0.02453037235926981,
+      "eval/action_smoothness": 0.46087888463578724,
+      "eval_representative/return_mean": 2663.5664526772753,
+      "eval_representative/return_std": 644.8642098636968,
+      "eval_representative/length_mean": 748.4,
+      "eval_representative/failure_rate": 0.8,
+      "eval_representative/episodes": 5.0,
+      "eval_representative/action_saturation": 0.019318943670198915,
+      "eval_representative/action_smoothness": 0.09694504653202837
+    }
+  }
+}

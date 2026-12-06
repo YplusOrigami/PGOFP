@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "stage": 6,
+  "counts": {
+    "planned": 0,
+    "running": 0,
+    "completed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "interrupted": 0
+  },
+  "verification": "/Volumes/T7/projects/PGOFP/outputs/experiments/hopper_replay_action_beta1_150k_local_v1/verification.json",
+  "updated_utc": "2026-12-06T04:00:06Z"
+}

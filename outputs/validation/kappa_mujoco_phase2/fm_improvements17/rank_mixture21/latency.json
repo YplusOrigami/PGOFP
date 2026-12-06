@@ -1,0 +1,92 @@
+{
+  "hardware": "arm64",
+  "processor": "arm",
+  "torch": "2.14.1",
+  "threads": 1,
+  "batch": 1,
+  "warmup": 20,
+  "repeats": 7,
+  "calls_per_repeat": 50,
+  "rows": [
+    {
+      "policy": "ppo",
+      "batch1_ms_by_repeat": [
+        0.043015,
+        0.040361659999999994,
+        0.039915,
+        0.0396025,
+        0.03935082,
+        0.04079416,
+        0.0396375
+      ],
+      "median_ms": 0.039915,
+      "min_ms": 0.03935082,
+      "max_ms": 0.043015
+    },
+    {
+      "policy": "direct_best4",
+      "batch1_ms_by_repeat": [
+        0.14449083999999998,
+        0.150025,
+        0.14683334,
+        0.14147918,
+        0.14512166,
+        0.14306916,
+        0.15104166
+      ],
+      "median_ms": 0.14512166,
+      "min_ms": 0.14147918,
+      "max_ms": 0.15104166
+    },
+    {
+      "policy": "numerical_teacher",
+      "batch1_ms_by_repeat": [
+        8.46573082,
+        6.9119316600000005,
+        6.78988834,
+        6.63290666,
+        6.6693275000000005,
+        6.68436916,
+        6.87400666
+      ],
+      "median_ms": 6.78988834,
+      "min_ms": 6.63290666,
+      "max_ms": 8.46573082
+    },
+    {
+      "policy": "response_sobolev",
+      "batch1_ms_by_repeat": [
+        0.32547082000000005,
+        0.31880832000000003,
+        0.31772084,
+        0.3134425,
+        0.31703665999999997,
+        0.31609918,
+        0.31839
+      ],
+      "median_ms": 0.31772084,
+      "min_ms": 0.3134425,
+      "max_ms": 0.32547082000000005
+    },
+    {
+      "policy": "mixture",
+      "batch1_ms_by_repeat": [
+        0.3386175,
+        0.34387749999999995,
+        0.33930082,
+        0.33682,
+        0.34509915999999996,
+        0.33508583999999997,
+        0.34541249999999996
+      ],
+      "median_ms": 0.33930082,
+      "min_ms": 0.33508583999999997,
+      "max_ms": 0.34541249999999996
+    }
+  ],
+  "includes_frozen_feature_cost": true,
+  "includes_ppo_decoding": true,
+  "other_training_finished": true,
+  "scope": "CPU Python\u8c03\u7528\u7aef\u5230\u7aef\u7b56\u7565\u65f6\u95f4\uff0c\u4e0d\u5305\u542b\u73af\u5883step\uff1b\u4e0d\u662fGPU/\u7f16\u8bd1\u90e8\u7f72\u57fa\u51c6",
+  "new_environment_steps": 0
+}

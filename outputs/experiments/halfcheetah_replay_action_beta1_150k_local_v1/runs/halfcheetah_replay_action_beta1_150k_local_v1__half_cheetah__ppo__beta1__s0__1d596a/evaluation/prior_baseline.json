@@ -1,0 +1,315 @@
+{
+  "env_id": "HalfCheetah-v5",
+  "prior_type": "ppo",
+  "beta": 1.0,
+  "flow_seed": 0,
+  "checkpoint_step": 0,
+  "eval_seed_base": 10000,
+  "policy_rng_seed": 2884281698,
+  "episodes": 10,
+  "max_steps": null,
+  "smoke": false,
+  "prior_config": {
+    "type": "ppo",
+    "controller_config": null,
+    "controller": {},
+    "artifact_path": "/Volumes/T7/projects/PGOFP/artifacts/priors/half_cheetah_ppo_seed100/stage_1000000",
+    "distribution": "native",
+    "components": [],
+    "fallback": "gaussian",
+    "model_access": "observation_model",
+    "cache_in_replay": true
+  },
+  "primary_policy": "native_stochastic",
+  "controller_versions": [
+    "ppo:a27496680c58:native"
+  ],
+  "prior_eval": {
+    "summary": {
+      "prior_eval/return_mean": 5280.448859501736,
+      "prior_eval/return_std": 111.58363079167285,
+      "prior_eval/length_mean": 1000.0,
+      "prior_eval/failure_rate": 0.0,
+      "prior_eval/episodes": 10.0,
+      "prior_eval/action_saturation": 0.0010999999999999998,
+      "prior_eval/action_smoothness": 0.6649562432959274
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 5269.006122467616,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0018333333333333333,
+          "action_smoothness": 0.6681918904140547,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.045994407089892775
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 5372.180002408319,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0006666666666666666,
+          "action_smoothness": 0.6697359051670995,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0333791243028827
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 4987.304098532162,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0016666666666666668,
+          "action_smoothness": 0.6591878734879546,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03171088529052213
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 5354.618861090885,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0005,
+          "action_smoothness": 0.6661020552849507,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.031982253247406334
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 5275.435104148296,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0015,
+          "action_smoothness": 0.6662947565197825,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03170990006765351
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 5267.881330335974,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0008333333333333333,
+          "action_smoothness": 0.6625784716836445,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03160700743319467
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 5216.897687507726,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0009999999999999998,
+          "action_smoothness": 0.6659073475394044,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03173319122288376
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 5392.277210433714,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0009999999999999998,
+          "action_smoothness": 0.666169099308349,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03169794724090025
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 5303.058534376243,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0008333333333333333,
+          "action_smoothness": 0.6591797437932756,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.031617297732736915
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 5365.829643716427,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0011666666666666665,
+          "action_smoothness": 0.6662152897607576,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0318151040119119
+        }
+      }
+    ]
+  },
+  "prior_eval_deterministic": {
+    "summary": {
+      "prior_eval_deterministic/return_mean": 5009.165078320246,
+      "prior_eval_deterministic/return_std": 1730.5695802887572,
+      "prior_eval_deterministic/length_mean": 1000.0,
+      "prior_eval_deterministic/failure_rate": 0.0,
+      "prior_eval_deterministic/episodes": 10.0,
+      "prior_eval_deterministic/action_saturation": 6.666666666666667e-05,
+      "prior_eval_deterministic/action_smoothness": 0.604155053831416
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": -180.3452715040944,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0005,
+          "action_smoothness": 0.02365397068155493,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03303254133788869
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 5644.874798217977,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6689684517510064,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03271477948874235
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 5578.4947862878835,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6668149889022619,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.033806566963903606
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 5648.966711292744,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6698271461405434,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.031726825109217316
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 5479.228597779171,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6691430267897455,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.035648881923407316
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 5531.438447356526,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6672355447475378,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04088261746801436
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 5622.049862908822,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6678480888988163,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0413832786725834
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 5550.97066031597,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.6676890950452339,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0435778372338973
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 5607.595909472739,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.00016666666666666666,
+          "action_smoothness": 0.6700521279890854,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.045255752571392804
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 5608.376281074721,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.670318097368375,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.041849780653137714
+        }
+      }
+    ]
+  },
+  "wall_time_sec": 1.7148212079773657,
+  "attempt_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/halfcheetah_replay_action_beta1_150k_local_v1/runs/halfcheetah_replay_action_beta1_150k_local_v1__half_cheetah__ppo__beta1__s0__1d596a/evaluation/prior_baseline/attempt_2d4cc4fa"
+}

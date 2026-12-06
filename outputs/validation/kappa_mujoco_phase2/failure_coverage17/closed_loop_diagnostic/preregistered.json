@@ -1,0 +1,85 @@
+{
+  "registered_at_utc": "2026-12-03T10:42:33.130323+00:00",
+  "kind": "coverage_closed_loop_development_diagnostic",
+  "diagnostic_only": true,
+  "env_id": "InvertedDoublePendulum-v5",
+  "episode_seeds": [
+    1800000,
+    1800001,
+    1800002,
+    1800003,
+    1800004,
+    1800005,
+    1800006,
+    1800007,
+    1800008,
+    1800009,
+    1800010,
+    1800011,
+    1800012,
+    1800013,
+    1800014,
+    1800015,
+    1800016,
+    1800017,
+    1800018,
+    1800019
+  ],
+  "episodes_per_policy": 20,
+  "kappa": 4,
+  "gamma": 0.99,
+  "max_episode_steps": 1000,
+  "primary_contrast": "failure minus uniform, mean raw episodic return",
+  "secondary_contrasts": [
+    "failure minus baseline",
+    "failure minus reference"
+  ],
+  "secondary_metrics": [
+    "discounted return",
+    "episode length",
+    "true termination rate"
+  ],
+  "bootstrap_seed": 22017,
+  "bootstrap_repeats": 5000,
+  "evaluation": "same per-step action RNG convention as original evaluation; paired environment seeds",
+  "inherited_policies": [
+    "reference",
+    "baseline same residual-LayerNorm architecture"
+  ],
+  "new_policies": [
+    "uniform",
+    "failure"
+  ],
+  "max_new_environment_steps": 40000,
+  "no_redraw": "reuse completed evaluations after hash and protocol checks; no adaptive seed extension",
+  "scope": "diagnosis only; no optimizer updates, model selection, gate changes or scientific actor training",
+  "final_test_used": false,
+  "uncertainty": "single development training seed; unadjusted episode bootstrap, not across training seeds",
+  "input_sha256": {
+    "outputs/validation/kappa_mujoco_phase2/pilot17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "outputs/validation/kappa_mujoco_phase2/pilot17/fqe_residual_ln/best.pt": "7d2b846d5132c76be17b4962902299e8d54afd1a89ebc1a016804d35310671f5",
+    "outputs/validation/kappa_mujoco_phase2/pilot17/direct_validation/reference.json": "aff72989415d5533511a95aa93a2f0e575c007b6879d3cabec11f2e4551e75e8",
+    "outputs/validation/kappa_mujoco_phase2/pilot17/direct_validation/fqe_residual_ln.json": "786d4b486b0ae88f612395b02d83585dd5df4ede1311b459f999c0211b40db16",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/uniform/sealed_inputs.json": "6a6dffd73b8d15cb510527cc07afefbb13206503670d7591c6d7553f6f24b535",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/uniform/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/uniform/protocol.json": "e4add530c9e27caf0d98436765777468bc9cb0de20ed5d81215e2e8e483676d8",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/uniform/fqe_residual_ln/best.pt": "0719c8c536a58d94e8339dd0864a3a67175fd882c4af8dd48d89b39ed8657ad2",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/uniform/fqe_residual_ln/qualification.json": "bd2161d2c496a291de4fc3322ee60afb004dc93de8ea9aa46e08620e2f9d51aa",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/failure/sealed_inputs.json": "a0e02ee6da6fe11858838ebe61c2a6bc8ea702c26668185f0d2511ef20f2ce6e",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/failure/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/failure/protocol.json": "8cac77d27cc5b51fda63f8089691f2fd6111fb140c8dac134b8935e64a0b217c",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/failure/fqe_residual_ln/best.pt": "18ac57bb9534932a40214150a0cc866de4d53bd04810b98c085e18eb6092cd86",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/failure/fqe_residual_ln/qualification.json": "bcc5b4b52157b8033f635d74926a2e95907b44e25dfaa13402b1eacacf5babbe",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/results.json": "653262dad62c083a4a1ec17247262feb817deda6541580e821d68b1cfce73b6c",
+    "outputs/validation/kappa_mujoco_phase2/failure_coverage17/preregistered.json": "ab90c6b4d11f2dae8851c934855db258aae148fbf2f8d6231c814f3d6b7fe92b"
+  },
+  "source_sha256": {
+    "scripts/evaluate_kappa_coverage_closed_loop.py": "a79d8e084d81bc92f31a806bf5b8c79ff737d9455f1778ea9cb706b79021a773",
+    "src/rlharness/experiments/kappa_paired_evaluation.py": "e5ea2bdb50e7d38bb0674990ce109acbb03b7514f2db9bae9f14fde860951942",
+    "tests/unit/test_kappa_paired_evaluation.py": "2ffa2d2566a355d76521b7deab7ff4f20fc81bf7ef968bbf164dd38cbdd69416",
+    "scripts/run_kappa_mujoco_phase2.py": "90f20342963f3490c47a2afc0734d6f623d7896a207db8b3f9f884aa40f931d7",
+    "src/rlharness/experiments/kappa_mujoco_data.py": "e5ea77676293d0efde4a71eeba12c919ee416055b6ec7da7de2eb432e9496089",
+    "src/rlharness/experiments/kappa_residual_q.py": "dc06c2dac18eb63f0af27147ace3fe6c7e954c3fc5e9792a0722a100c3bcad63",
+    "src/rlharness/algorithms/best_of_kappa/__init__.py": "69a97dcb7d8cf571e15fb3960edf84b18066c48829dbb5be484776c1011daf71"
+  }
+}

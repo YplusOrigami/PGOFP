@@ -1,0 +1,3 @@
+{"utc": "2026-12-02T08:13:30Z", "kind": "config_warning", "message": "smoke=true: this run must not enter formal statistics"}
+{"utc": "2026-12-02T08:13:30Z", "kind": "checkpoint", "name": "last", "env_transitions": 32, "path": "outputs/validation/framework_plugin_example/ToyReach-v0__random_policy__none-gauss__s0__3f84e76e__40afbc/checkpoints/last.pt"}
+{"utc": "2026-12-02T08:13:30Z", "kind": "checkpoint", "name": "final", "env_transitions": 32, "path": "outputs/validation/framework_plugin_example/ToyReach-v0__random_policy__none-gauss__s0__3f84e76e__40afbc/checkpoints/final.pt"}

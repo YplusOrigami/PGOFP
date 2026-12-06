@@ -1,0 +1,15 @@
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 16,
+  "collection_steps": 32,
+  "selection_steps": 32,
+  "test_eval_steps": 16,
+  "rounds": 1,
+  "deploy_kappa": 4.0,
+  "reference_version": 1,
+  "wall_time_sec": 0.15332293510437012
+}
+run dir: outputs/validation/best_of_kappa_workflow/toy_adaptive/runs/ToyReach-v0__best_of_kappa__meanflow__s0__671ac8f8__7c692b

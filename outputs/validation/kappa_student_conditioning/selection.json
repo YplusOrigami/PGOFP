@@ -1,0 +1,59 @@
+{
+  "chosen": {
+    "arm": "sobolev",
+    "recipe": {
+      "kappa_features": "log_scale",
+      "transport_loss": "density_sobolev"
+    },
+    "validation_worst": 0.052088749248290656,
+    "checkpoint_sha256": "35252d27f659a4d83f445519ea12a20ca7e8040fefcbeabf4d352cffc8f5ef2d"
+  },
+  "comparison": [
+    {
+      "arm": "baseline",
+      "recipe": {
+        "kappa_features": "log",
+        "transport_loss": "mse"
+      },
+      "validation_worst": 0.1713045191613486,
+      "checkpoint_sha256": "4af3331ab24c82423c3d50f72a59d71b2cee9bb714ff7fbca5fe9cf845db15e6"
+    },
+    {
+      "arm": "features",
+      "recipe": {
+        "kappa_features": "log_scale",
+        "transport_loss": "mse"
+      },
+      "validation_worst": 0.1713045191613486,
+      "checkpoint_sha256": "c24eeab7fcae4869f404236d762f736d5c55623478d892d17144ba3c1d24b7c1"
+    },
+    {
+      "arm": "density",
+      "recipe": {
+        "kappa_features": "log",
+        "transport_loss": "density_scaled"
+      },
+      "validation_worst": 0.1713045191613486,
+      "checkpoint_sha256": "006de4474c9ebfee085abf1e6f5f9887c9f909a530915ac7739283d527cb4ef1"
+    },
+    {
+      "arm": "combined",
+      "recipe": {
+        "kappa_features": "log_scale",
+        "transport_loss": "density_scaled"
+      },
+      "validation_worst": 0.169212466093358,
+      "checkpoint_sha256": "e27ee26add1ed4a30dfbf6b21a56d1d952f35850476783c426c4be9d09735f77"
+    },
+    {
+      "arm": "sobolev",
+      "recipe": {
+        "kappa_features": "log_scale",
+        "transport_loss": "density_sobolev"
+      },
+      "validation_worst": 0.052088749248290656,
+      "checkpoint_sha256": "35252d27f659a4d83f445519ea12a20ca7e8040fefcbeabf4d352cffc8f5ef2d"
+    }
+  ],
+  "criterion": "validation_worst_only"
+}

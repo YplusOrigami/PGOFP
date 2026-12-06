@@ -1,0 +1,898 @@
+{
+  "protocol": {
+    "time": "2026-12-04T11:57:29.526264+08:00",
+    "change": "\u5355\u6b65\u5355\u8c03\u91cf\u5316\u6d41\u5bf9\u7167\uff1a\u76f4\u63a5\u9884\u6d4b129\u4e2a\u6709\u5e8f\u7aef\u70b9\uff0c\u7528\u6b63\u589e\u91cf\u4fdd\u8bc1\u566a\u58f0\u6620\u5c04\u5355\u8c03",
+    "motivation": "\u524d\u5341\u8f6eFM\u672a\u901a\u8fc7\u95e8\u69db\uff1b\u72ec\u7acb\u7aef\u70b9\u5bf9\u7167\u76f4\u63a5\u5b66\u4e60\u7ecf\u9a8cOT\u6620\u5c04\uff0c\u68c0\u67e5\u65f6\u95f4\u901f\u5ea6\u573a\u5b66\u4e60\u8d1f\u62c5\u4e0e\u6761\u4ef6\u8868\u793a\u9650\u5236\uff1b\u4e0d\u4f9d\u636e\u5c1a\u672a\u5b8c\u6210\u7684FiLM\u5b8c\u6574\u5ba1\u8ba1\u9009\u914d\u7f6e\u3002",
+    "family": "conditional_monotone_quantile_flow",
+    "not_fm_or_time_jvp_meanflow": true,
+    "spec": {
+      "name": "alternative_quantile12",
+      "obs_dim": 9,
+      "hidden": [
+        256,
+        256,
+        193
+      ],
+      "feature_mode": "q_curve",
+      "kappa_features": "log_scale",
+      "anchor": true,
+      "steps": 20000,
+      "lr": 0.0003,
+      "check_every": 5000,
+      "initialization_seed": 17017,
+      "endpoint_weight": 1.0,
+      "curve_points": 129,
+      "curve_transform": "soft_rank",
+      "rank_temperature": 0.003,
+      "rank_points": 2049,
+      "points": 129
+    },
+    "parameters": 207491,
+    "comparison_parameters": 207361,
+    "fixed": "\u539f512\u72b6\u6001/4096\u6807\u7b7e\u3001PPO\u3001\u5747\u503c\u8bc4\u5206\u5668\u3001Q\u8f6f\u6392\u540d\u7279\u5f81\u3001LR\u300120k\u66f4\u65b0\u548c\u539f\u5f00\u53d1\u5ba1\u8ba1\u95e8\u69db",
+    "differences": "\u5bc6\u5ea6\u52a0\u6743\u7aef\u70b9\u635f\u5931\uff1b\u6bcf\u6b6532\u72b6\u6001\u00d74\u03ba\u00d7129\u56fa\u5b9a\u5206\u4f4d\u70b9\uff0c\u975eFM\u968f\u673a16\u566a\u58f0\uff1b\u53c2\u6570\u8fd1\u4f3c\u5339\u914d\uff0c\u76d1\u7763\u70b9\u6570\u53ca\u7b97\u529b\u4e0d\u5339\u914d",
+    "selection": "\u539f8\u72b6\u6001/1024\u6837\u672c\u6700\u574fKS\uff0c\u6bcf5k\u66f4\u65b0\uff0craw/EMA",
+    "audit": "\u539f16\u9a8c\u8bc1\u72b6\u6001\u00d7\u03ba[1,2,3,4,6,8]\u00d78192\uff1b\u6240\u6709\u52a8\u4f5c/\u8bc4\u5206KS<.05\uff0c\u4e4b\u540e100\u4e2a\u9a8c\u8bc1\u79cd\u5b50\u95ed\u73af",
+    "original_fm_student_gate_unchanged": true,
+    "final_test_used": false,
+    "inputs": {
+      "outputs/validation/kappa_mujoco_phase2/mean_distillation17/label_bank.pt": "8e43a98b1b0a650926fc54d7f7b276bc79649fef030b89cea6c50cc6ff3850c4",
+      "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+      "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+      "outputs/validation/kappa_mujoco_phase2/mean_distillation17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+      "outputs/validation/kappa_mujoco_phase2/mean_distillation17/protocol.json": "ce19e91f809d456fa3c8bc70966cd2bdf59aec2f28fe9c2bd801f8879ce22295",
+      "outputs/validation/kappa_mujoco_phase2/mean_distillation17/calibration.json": "bd93ad113527d7f00cb66ed5a8459a787057db5c7bebaebd65112312728d6806",
+      "outputs/validation/kappa_mujoco_phase2/fm_improvements17/step09_capacity/qualification.json": "9d824c7006992ae01ffc3e40ce0e3247fccd480126a95ff6fe4c5741d0c079cb",
+      "outputs/validation/kappa_mujoco_phase2/fm_improvements17/step10_capacity_longer/qualification.json": "73454cd44b1a86246dfd5f828d5ed17bbe0b963934e05bdcf54be3557c1c6f17",
+      "outputs/validation/kappa_mujoco_phase2/fm_improvements17/condition_axes_diagnostic/results.json": "38f2fb73623aa96cb01725f3ef1a20839b48a701a92ee8f682d107ade176f7a6",
+      "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/mean.json": "b7d4fdda3b31ae4a71e671d1224c9127d8ee72b273baa2b75cf86f92892beed3",
+      "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/results.json": "3099c6d8a17191389a09d6e38853546c9e0dba9c725623b974c390dd1e86febc",
+      "/Volumes/T7/projects/PGOFP/outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/mean/qualified_ensemble.pt": "d3e7b8220df5dce6a410ff15dfd111a44ecbc6cae348b25d87eca90d772b1593"
+    },
+    "sources": {
+      "scripts/improve_kappa_fm.py": "85d4a9cb6848cf669d62c4c8de97cf86d05ce8f09dcb84b1eb4eb3763aa05360",
+      "src/rlharness/experiments/kappa_fm_improvements.py": "d2bce76da4a3a96fcdb48c0b20666a05dea90af57f96c14ddbc767aacdd08b6a",
+      "src/rlharness/experiments/kappa_mujoco_actor.py": "a8420519ed0ae228cb2195a350e0f9a3b99a79e892c0b49bca90fd687fa9be21",
+      "src/rlharness/experiments/kappa_reference_coordinates.py": "da959e3c0764e4307097e705cc61bbbff15615514ec599634c03d5d5e390c47e",
+      "src/rlharness/algorithms/best_of_kappa/policy.py": "89fc4f9770f91e36965710183729dcb6cec69893cd29aaefcad09d61a599c6a7",
+      "src/rlharness/experiments/kappa_affine_fm.py": "543de8c1c2d6e481f4db09df8ef37408517e4fbe5cd36b528a94732a017ae4c7",
+      "tests/unit/test_kappa_affine_fm.py": "8c1d9909168df02888b72979b46e78d4c7bf4e8c8fb7659da2767f989074580e",
+      "src/rlharness/experiments/kappa_film_net.py": "f160681f52cc62c41e5cbcaf867e71aad5a90758e498570425e414f995e96a82",
+      "tests/unit/test_kappa_film_net.py": "f79a16e068cf259a6e9ba2b9ec60ea61ebf93e8b5197fa1caaf14bc509523deb",
+      "tests/unit/test_kappa_fm_resume.py": "f9d2c392e43392247379658056de7815bb9ab5637ab5630c312450e0602317ac",
+      "tests/unit/test_kappa_fm_improvements.py": "7c7aefdd9ee1128856023ca15a021a6e60ef89b34a105dd356ef10656e238b2a",
+      "scripts/run_kappa_quantile_control.py": "60ab300b859ad61548b60354a965c096316c944be54ee28de09e1e86ec0a6f26",
+      "src/rlharness/experiments/kappa_quantile_flow.py": "282be617b97c2dcc29793775aa9a2620b492cb49b19f5e83b1ff21e1f4f86c58",
+      "tests/unit/test_kappa_quantile_flow.py": "e307e6591c97be1965ab773cac14995f8e149c40f84b5297568cad1732bfe46a"
+    }
+  },
+  "summary": {
+    "steps": 20000,
+    "best_validation_worst": 0.349609375,
+    "history": [
+      {
+        "step": 5000,
+        "loss": 0.0014360027406858137,
+        "raw": 0.3740234375,
+        "ema": 0.3720703125
+      },
+      {
+        "step": 10000,
+        "loss": 0.0005876810846007501,
+        "raw": 0.3984375,
+        "ema": 0.349609375
+      },
+      {
+        "step": 15000,
+        "loss": 0.0003493267436454124,
+        "raw": 0.380859375,
+        "ema": 0.3935546875
+      },
+      {
+        "step": 20000,
+        "loss": 0.00024239701053123107,
+        "raw": 0.3544921875,
+        "ema": 0.3720703125
+      }
+    ],
+    "new_environment_steps": 0,
+    "family": "conditional_monotone_quantile_flow",
+    "time_jvp_meanflow": false
+  },
+  "qualification": {
+    "passed": false,
+    "distribution": {
+      "rows": [
+        {
+          "index": 11745,
+          "kappa": 1,
+          "score_ks": 0.016357421875,
+          "action_ks": 0.009765625,
+          "action_w1": 0.0007067270344123244,
+          "worst_error": 0.016357421875
+        },
+        {
+          "index": 11745,
+          "kappa": 2,
+          "score_ks": 0.025390625,
+          "action_ks": 0.015380859375,
+          "action_w1": 0.0008837562636472285,
+          "worst_error": 0.025390625
+        },
+        {
+          "index": 11745,
+          "kappa": 3,
+          "score_ks": 0.0430908203125,
+          "action_ks": 0.0267333984375,
+          "action_w1": 0.0012177638709545135,
+          "worst_error": 0.0430908203125
+        },
+        {
+          "index": 11745,
+          "kappa": 4,
+          "score_ks": 0.0751953125,
+          "action_ks": 0.039794921875,
+          "action_w1": 0.0010897088795900345,
+          "worst_error": 0.0751953125
+        },
+        {
+          "index": 11745,
+          "kappa": 6,
+          "score_ks": 0.1431884765625,
+          "action_ks": 0.072021484375,
+          "action_w1": 0.0016871675616130233,
+          "worst_error": 0.1431884765625
+        },
+        {
+          "index": 11745,
+          "kappa": 8,
+          "score_ks": 0.1669921875,
+          "action_ks": 0.0885009765625,
+          "action_w1": 0.0017035274067893624,
+          "worst_error": 0.1669921875
+        },
+        {
+          "index": 3431,
+          "kappa": 1,
+          "score_ks": 0.0113525390625,
+          "action_ks": 0.0130615234375,
+          "action_w1": 0.0009053716785274446,
+          "worst_error": 0.0130615234375
+        },
+        {
+          "index": 3431,
+          "kappa": 2,
+          "score_ks": 0.0224609375,
+          "action_ks": 0.0142822265625,
+          "action_w1": 0.0007529404829256237,
+          "worst_error": 0.0224609375
+        },
+        {
+          "index": 3431,
+          "kappa": 3,
+          "score_ks": 0.0340576171875,
+          "action_ks": 0.016357421875,
+          "action_w1": 0.0008604059694334865,
+          "worst_error": 0.0340576171875
+        },
+        {
+          "index": 3431,
+          "kappa": 4,
+          "score_ks": 0.0440673828125,
+          "action_ks": 0.0277099609375,
+          "action_w1": 0.0009624663507565856,
+          "worst_error": 0.0440673828125
+        },
+        {
+          "index": 3431,
+          "kappa": 6,
+          "score_ks": 0.0389404296875,
+          "action_ks": 0.0435791015625,
+          "action_w1": 0.0009510421077720821,
+          "worst_error": 0.0435791015625
+        },
+        {
+          "index": 3431,
+          "kappa": 8,
+          "score_ks": 0.0406494140625,
+          "action_ks": 0.0452880859375,
+          "action_w1": 0.0008272338891401887,
+          "worst_error": 0.0452880859375
+        },
+        {
+          "index": 4998,
+          "kappa": 1,
+          "score_ks": 0.011962890625,
+          "action_ks": 0.009521484375,
+          "action_w1": 0.0008814063621684909,
+          "worst_error": 0.011962890625
+        },
+        {
+          "index": 4998,
+          "kappa": 2,
+          "score_ks": 0.0302734375,
+          "action_ks": 0.0279541015625,
+          "action_w1": 0.0015053974930197,
+          "worst_error": 0.0302734375
+        },
+        {
+          "index": 4998,
+          "kappa": 3,
+          "score_ks": 0.0498046875,
+          "action_ks": 0.0362548828125,
+          "action_w1": 0.001498380210250616,
+          "worst_error": 0.0498046875
+        },
+        {
+          "index": 4998,
+          "kappa": 4,
+          "score_ks": 0.0577392578125,
+          "action_ks": 0.0501708984375,
+          "action_w1": 0.001820882665924728,
+          "worst_error": 0.0577392578125
+        },
+        {
+          "index": 4998,
+          "kappa": 6,
+          "score_ks": 0.0621337890625,
+          "action_ks": 0.081298828125,
+          "action_w1": 0.0018424197332933545,
+          "worst_error": 0.081298828125
+        },
+        {
+          "index": 4998,
+          "kappa": 8,
+          "score_ks": 0.0771484375,
+          "action_ks": 0.1324462890625,
+          "action_w1": 0.0023197843693196774,
+          "worst_error": 0.1324462890625
+        },
+        {
+          "index": 4376,
+          "kappa": 1,
+          "score_ks": 0.0072021484375,
+          "action_ks": 0.0137939453125,
+          "action_w1": 0.0010968922870233655,
+          "worst_error": 0.0137939453125
+        },
+        {
+          "index": 4376,
+          "kappa": 2,
+          "score_ks": 0.0465087890625,
+          "action_ks": 0.0311279296875,
+          "action_w1": 0.0019894479773938656,
+          "worst_error": 0.0465087890625
+        },
+        {
+          "index": 4376,
+          "kappa": 3,
+          "score_ks": 0.0648193359375,
+          "action_ks": 0.043212890625,
+          "action_w1": 0.0018425008747726679,
+          "worst_error": 0.0648193359375
+        },
+        {
+          "index": 4376,
+          "kappa": 4,
+          "score_ks": 0.080322265625,
+          "action_ks": 0.040283203125,
+          "action_w1": 0.001730837393552065,
+          "worst_error": 0.080322265625
+        },
+        {
+          "index": 4376,
+          "kappa": 6,
+          "score_ks": 0.0594482421875,
+          "action_ks": 0.0372314453125,
+          "action_w1": 0.0013816158752888441,
+          "worst_error": 0.0594482421875
+        },
+        {
+          "index": 4376,
+          "kappa": 8,
+          "score_ks": 0.0552978515625,
+          "action_ks": 0.034423828125,
+          "action_w1": 0.0011991397477686405,
+          "worst_error": 0.0552978515625
+        },
+        {
+          "index": 3514,
+          "kappa": 1,
+          "score_ks": 0.0146484375,
+          "action_ks": 0.01123046875,
+          "action_w1": 0.0008192210225388408,
+          "worst_error": 0.0146484375
+        },
+        {
+          "index": 3514,
+          "kappa": 2,
+          "score_ks": 0.0511474609375,
+          "action_ks": 0.03173828125,
+          "action_w1": 0.0021691378206014633,
+          "worst_error": 0.0511474609375
+        },
+        {
+          "index": 3514,
+          "kappa": 3,
+          "score_ks": 0.0732421875,
+          "action_ks": 0.041748046875,
+          "action_w1": 0.0020784817170351744,
+          "worst_error": 0.0732421875
+        },
+        {
+          "index": 3514,
+          "kappa": 4,
+          "score_ks": 0.097412109375,
+          "action_ks": 0.052978515625,
+          "action_w1": 0.0029557175002992153,
+          "worst_error": 0.097412109375
+        },
+        {
+          "index": 3514,
+          "kappa": 6,
+          "score_ks": 0.1051025390625,
+          "action_ks": 0.0928955078125,
+          "action_w1": 0.004265838768333197,
+          "worst_error": 0.1051025390625
+        },
+        {
+          "index": 3514,
+          "kappa": 8,
+          "score_ks": 0.093994140625,
+          "action_ks": 0.1102294921875,
+          "action_w1": 0.00346136256121099,
+          "worst_error": 0.1102294921875
+        },
+        {
+          "index": 35968,
+          "kappa": 1,
+          "score_ks": 0.0089111328125,
+          "action_ks": 0.01171875,
+          "action_w1": 0.0008974128286354244,
+          "worst_error": 0.01171875
+        },
+        {
+          "index": 35968,
+          "kappa": 2,
+          "score_ks": 0.02783203125,
+          "action_ks": 0.034423828125,
+          "action_w1": 0.00154865940567106,
+          "worst_error": 0.034423828125
+        },
+        {
+          "index": 35968,
+          "kappa": 3,
+          "score_ks": 0.0648193359375,
+          "action_ks": 0.029541015625,
+          "action_w1": 0.0017882415559142828,
+          "worst_error": 0.0648193359375
+        },
+        {
+          "index": 35968,
+          "kappa": 4,
+          "score_ks": 0.0736083984375,
+          "action_ks": 0.039306640625,
+          "action_w1": 0.0022492504213005304,
+          "worst_error": 0.0736083984375
+        },
+        {
+          "index": 35968,
+          "kappa": 6,
+          "score_ks": 0.1102294921875,
+          "action_ks": 0.0745849609375,
+          "action_w1": 0.0038661654107272625,
+          "worst_error": 0.1102294921875
+        },
+        {
+          "index": 35968,
+          "kappa": 8,
+          "score_ks": 0.179443359375,
+          "action_ks": 0.1219482421875,
+          "action_w1": 0.006183772347867489,
+          "worst_error": 0.179443359375
+        },
+        {
+          "index": 11760,
+          "kappa": 1,
+          "score_ks": 0.00732421875,
+          "action_ks": 0.01025390625,
+          "action_w1": 0.0007302562007680535,
+          "worst_error": 0.01025390625
+        },
+        {
+          "index": 11760,
+          "kappa": 2,
+          "score_ks": 0.016845703125,
+          "action_ks": 0.0167236328125,
+          "action_w1": 0.0009490388911217451,
+          "worst_error": 0.016845703125
+        },
+        {
+          "index": 11760,
+          "kappa": 3,
+          "score_ks": 0.025634765625,
+          "action_ks": 0.033935546875,
+          "action_w1": 0.0013375735143199563,
+          "worst_error": 0.033935546875
+        },
+        {
+          "index": 11760,
+          "kappa": 4,
+          "score_ks": 0.0316162109375,
+          "action_ks": 0.0408935546875,
+          "action_w1": 0.0011417983332648873,
+          "worst_error": 0.0408935546875
+        },
+        {
+          "index": 11760,
+          "kappa": 6,
+          "score_ks": 0.0408935546875,
+          "action_ks": 0.0235595703125,
+          "action_w1": 0.0006558035383932292,
+          "worst_error": 0.0408935546875
+        },
+        {
+          "index": 11760,
+          "kappa": 8,
+          "score_ks": 0.0740966796875,
+          "action_ks": 0.0465087890625,
+          "action_w1": 0.0007163889240473509,
+          "worst_error": 0.0740966796875
+        },
+        {
+          "index": 3062,
+          "kappa": 1,
+          "score_ks": 0.010498046875,
+          "action_ks": 0.0245361328125,
+          "action_w1": 0.0017915479838848114,
+          "worst_error": 0.0245361328125
+        },
+        {
+          "index": 3062,
+          "kappa": 2,
+          "score_ks": 0.076171875,
+          "action_ks": 0.053955078125,
+          "action_w1": 0.005456858780235052,
+          "worst_error": 0.076171875
+        },
+        {
+          "index": 3062,
+          "kappa": 3,
+          "score_ks": 0.1083984375,
+          "action_ks": 0.0723876953125,
+          "action_w1": 0.007698812056332827,
+          "worst_error": 0.1083984375
+        },
+        {
+          "index": 3062,
+          "kappa": 4,
+          "score_ks": 0.1343994140625,
+          "action_ks": 0.097900390625,
+          "action_w1": 0.009412581101059914,
+          "worst_error": 0.1343994140625
+        },
+        {
+          "index": 3062,
+          "kappa": 6,
+          "score_ks": 0.1571044921875,
+          "action_ks": 0.1229248046875,
+          "action_w1": 0.01194033119827509,
+          "worst_error": 0.1571044921875
+        },
+        {
+          "index": 3062,
+          "kappa": 8,
+          "score_ks": 0.1656494140625,
+          "action_ks": 0.1258544921875,
+          "action_w1": 0.01291724480688572,
+          "worst_error": 0.1656494140625
+        },
+        {
+          "index": 4892,
+          "kappa": 1,
+          "score_ks": 0.0126953125,
+          "action_ks": 0.01611328125,
+          "action_w1": 0.0012334194034337997,
+          "worst_error": 0.01611328125
+        },
+        {
+          "index": 4892,
+          "kappa": 2,
+          "score_ks": 0.015869140625,
+          "action_ks": 0.01318359375,
+          "action_w1": 0.0008188420906662941,
+          "worst_error": 0.015869140625
+        },
+        {
+          "index": 4892,
+          "kappa": 3,
+          "score_ks": 0.0269775390625,
+          "action_ks": 0.0234375,
+          "action_w1": 0.0010591365862637758,
+          "worst_error": 0.0269775390625
+        },
+        {
+          "index": 4892,
+          "kappa": 4,
+          "score_ks": 0.0316162109375,
+          "action_ks": 0.02099609375,
+          "action_w1": 0.0008144457824528217,
+          "worst_error": 0.0316162109375
+        },
+        {
+          "index": 4892,
+          "kappa": 6,
+          "score_ks": 0.039306640625,
+          "action_ks": 0.0416259765625,
+          "action_w1": 0.000563352252356708,
+          "worst_error": 0.0416259765625
+        },
+        {
+          "index": 4892,
+          "kappa": 8,
+          "score_ks": 0.0538330078125,
+          "action_ks": 0.042724609375,
+          "action_w1": 0.0005777245387434959,
+          "worst_error": 0.0538330078125
+        },
+        {
+          "index": 35958,
+          "kappa": 1,
+          "score_ks": 0.01123046875,
+          "action_ks": 0.0220947265625,
+          "action_w1": 0.0024962082970887423,
+          "worst_error": 0.0220947265625
+        },
+        {
+          "index": 35958,
+          "kappa": 2,
+          "score_ks": 0.013671875,
+          "action_ks": 0.0181884765625,
+          "action_w1": 0.0010979324579238892,
+          "worst_error": 0.0181884765625
+        },
+        {
+          "index": 35958,
+          "kappa": 3,
+          "score_ks": 0.02197265625,
+          "action_ks": 0.022216796875,
+          "action_w1": 0.0010486453538760543,
+          "worst_error": 0.022216796875
+        },
+        {
+          "index": 35958,
+          "kappa": 4,
+          "score_ks": 0.0318603515625,
+          "action_ks": 0.0247802734375,
+          "action_w1": 0.0008807727717794478,
+          "worst_error": 0.0318603515625
+        },
+        {
+          "index": 35958,
+          "kappa": 6,
+          "score_ks": 0.0281982421875,
+          "action_ks": 0.05322265625,
+          "action_w1": 0.001135237980633974,
+          "worst_error": 0.05322265625
+        },
+        {
+          "index": 35958,
+          "kappa": 8,
+          "score_ks": 0.052978515625,
+          "action_ks": 0.0836181640625,
+          "action_w1": 0.0011850385926663876,
+          "worst_error": 0.0836181640625
+        },
+        {
+          "index": 4864,
+          "kappa": 1,
+          "score_ks": 0.009521484375,
+          "action_ks": 0.0123291015625,
+          "action_w1": 0.0009518379811197519,
+          "worst_error": 0.0123291015625
+        },
+        {
+          "index": 4864,
+          "kappa": 2,
+          "score_ks": 0.0421142578125,
+          "action_ks": 0.026611328125,
+          "action_w1": 0.0014562170254066586,
+          "worst_error": 0.0421142578125
+        },
+        {
+          "index": 4864,
+          "kappa": 3,
+          "score_ks": 0.0650634765625,
+          "action_ks": 0.050537109375,
+          "action_w1": 0.0024236005265265703,
+          "worst_error": 0.0650634765625
+        },
+        {
+          "index": 4864,
+          "kappa": 4,
+          "score_ks": 0.0723876953125,
+          "action_ks": 0.05419921875,
+          "action_w1": 0.0026057979557663202,
+          "worst_error": 0.0723876953125
+        },
+        {
+          "index": 4864,
+          "kappa": 6,
+          "score_ks": 0.075439453125,
+          "action_ks": 0.0560302734375,
+          "action_w1": 0.0029403555672615767,
+          "worst_error": 0.075439453125
+        },
+        {
+          "index": 4864,
+          "kappa": 8,
+          "score_ks": 0.055419921875,
+          "action_ks": 0.092529296875,
+          "action_w1": 0.0031927223317325115,
+          "worst_error": 0.092529296875
+        },
+        {
+          "index": 3941,
+          "kappa": 1,
+          "score_ks": 0.0146484375,
+          "action_ks": 0.014892578125,
+          "action_w1": 0.001442864304408431,
+          "worst_error": 0.014892578125
+        },
+        {
+          "index": 3941,
+          "kappa": 2,
+          "score_ks": 0.015869140625,
+          "action_ks": 0.02392578125,
+          "action_w1": 0.0011741867056116462,
+          "worst_error": 0.02392578125
+        },
+        {
+          "index": 3941,
+          "kappa": 3,
+          "score_ks": 0.0166015625,
+          "action_ks": 0.043212890625,
+          "action_w1": 0.0019489189144223928,
+          "worst_error": 0.043212890625
+        },
+        {
+          "index": 3941,
+          "kappa": 4,
+          "score_ks": 0.0245361328125,
+          "action_ks": 0.0357666015625,
+          "action_w1": 0.0011361861834302545,
+          "worst_error": 0.0357666015625
+        },
+        {
+          "index": 3941,
+          "kappa": 6,
+          "score_ks": 0.031005859375,
+          "action_ks": 0.02734375,
+          "action_w1": 0.0008259208407253027,
+          "worst_error": 0.031005859375
+        },
+        {
+          "index": 3941,
+          "kappa": 8,
+          "score_ks": 0.0478515625,
+          "action_ks": 0.047607421875,
+          "action_w1": 0.000967465981375426,
+          "worst_error": 0.0478515625
+        },
+        {
+          "index": 4736,
+          "kappa": 1,
+          "score_ks": 0.0111083984375,
+          "action_ks": 0.01416015625,
+          "action_w1": 0.001016315072774887,
+          "worst_error": 0.01416015625
+        },
+        {
+          "index": 4736,
+          "kappa": 2,
+          "score_ks": 0.0301513671875,
+          "action_ks": 0.02880859375,
+          "action_w1": 0.002326466143131256,
+          "worst_error": 0.0301513671875
+        },
+        {
+          "index": 4736,
+          "kappa": 3,
+          "score_ks": 0.0445556640625,
+          "action_ks": 0.0333251953125,
+          "action_w1": 0.0022072051651775837,
+          "worst_error": 0.0445556640625
+        },
+        {
+          "index": 4736,
+          "kappa": 4,
+          "score_ks": 0.0458984375,
+          "action_ks": 0.0380859375,
+          "action_w1": 0.00235749501734972,
+          "worst_error": 0.0458984375
+        },
+        {
+          "index": 4736,
+          "kappa": 6,
+          "score_ks": 0.052978515625,
+          "action_ks": 0.055419921875,
+          "action_w1": 0.0019817701540887356,
+          "worst_error": 0.055419921875
+        },
+        {
+          "index": 4736,
+          "kappa": 8,
+          "score_ks": 0.0692138671875,
+          "action_ks": 0.053466796875,
+          "action_w1": 0.001849887426942587,
+          "worst_error": 0.0692138671875
+        },
+        {
+          "index": 4973,
+          "kappa": 1,
+          "score_ks": 0.013671875,
+          "action_ks": 0.012939453125,
+          "action_w1": 0.0010487455874681473,
+          "worst_error": 0.013671875
+        },
+        {
+          "index": 4973,
+          "kappa": 2,
+          "score_ks": 0.0728759765625,
+          "action_ks": 0.064208984375,
+          "action_w1": 0.003043215721845627,
+          "worst_error": 0.0728759765625
+        },
+        {
+          "index": 4973,
+          "kappa": 3,
+          "score_ks": 0.0924072265625,
+          "action_ks": 0.080078125,
+          "action_w1": 0.0035301572643220425,
+          "worst_error": 0.0924072265625
+        },
+        {
+          "index": 4973,
+          "kappa": 4,
+          "score_ks": 0.1181640625,
+          "action_ks": 0.1197509765625,
+          "action_w1": 0.004288707859814167,
+          "worst_error": 0.1197509765625
+        },
+        {
+          "index": 4973,
+          "kappa": 6,
+          "score_ks": 0.16259765625,
+          "action_ks": 0.1209716796875,
+          "action_w1": 0.005927559453994036,
+          "worst_error": 0.16259765625
+        },
+        {
+          "index": 4973,
+          "kappa": 8,
+          "score_ks": 0.24951171875,
+          "action_ks": 0.29833984375,
+          "action_w1": 0.01025802455842495,
+          "worst_error": 0.29833984375
+        },
+        {
+          "index": 11064,
+          "kappa": 1,
+          "score_ks": 0.0091552734375,
+          "action_ks": 0.01318359375,
+          "action_w1": 0.0009050298249348998,
+          "worst_error": 0.01318359375
+        },
+        {
+          "index": 11064,
+          "kappa": 2,
+          "score_ks": 0.0296630859375,
+          "action_ks": 0.0252685546875,
+          "action_w1": 0.0012639437336474657,
+          "worst_error": 0.0296630859375
+        },
+        {
+          "index": 11064,
+          "kappa": 3,
+          "score_ks": 0.03662109375,
+          "action_ks": 0.0267333984375,
+          "action_w1": 0.0011849300935864449,
+          "worst_error": 0.03662109375
+        },
+        {
+          "index": 11064,
+          "kappa": 4,
+          "score_ks": 0.0264892578125,
+          "action_ks": 0.0264892578125,
+          "action_w1": 0.0010001553455367684,
+          "worst_error": 0.0264892578125
+        },
+        {
+          "index": 11064,
+          "kappa": 6,
+          "score_ks": 0.014892578125,
+          "action_ks": 0.021728515625,
+          "action_w1": 0.0008700387552380562,
+          "worst_error": 0.021728515625
+        },
+        {
+          "index": 11064,
+          "kappa": 8,
+          "score_ks": 0.032958984375,
+          "action_ks": 0.033203125,
+          "action_w1": 0.000873522600159049,
+          "worst_error": 0.033203125
+        },
+        {
+          "index": 4273,
+          "kappa": 1,
+          "score_ks": 0.0133056640625,
+          "action_ks": 0.0145263671875,
+          "action_w1": 0.001114011276513338,
+          "worst_error": 0.0145263671875
+        },
+        {
+          "index": 4273,
+          "kappa": 2,
+          "score_ks": 0.080322265625,
+          "action_ks": 0.0487060546875,
+          "action_w1": 0.0036843311972916126,
+          "worst_error": 0.080322265625
+        },
+        {
+          "index": 4273,
+          "kappa": 3,
+          "score_ks": 0.0858154296875,
+          "action_ks": 0.04833984375,
+          "action_w1": 0.002719196956604719,
+          "worst_error": 0.0858154296875
+        },
+        {
+          "index": 4273,
+          "kappa": 4,
+          "score_ks": 0.073974609375,
+          "action_ks": 0.0484619140625,
+          "action_w1": 0.0044480483047664165,
+          "worst_error": 0.073974609375
+        },
+        {
+          "index": 4273,
+          "kappa": 6,
+          "score_ks": 0.106201171875,
+          "action_ks": 0.0604248046875,
+          "action_w1": 0.0038302531465888023,
+          "worst_error": 0.106201171875
+        },
+        {
+          "index": 4273,
+          "kappa": 8,
+          "score_ks": 0.09423828125,
+          "action_ks": 0.0748291015625,
+          "action_w1": 0.007784582674503326,
+          "worst_error": 0.09423828125
+        }
+      ],
+      "worst_error": 0.29833984375,
+      "passed": false,
+      "samples_per_case": 8192,
+      "split": "validation",
+      "analytic_truth_used": false,
+      "target": "independent exact integer Best-of-kappa from frozen PPO and scorer",
+      "checkpoint_sha256": "cc8cfc4df1a765d25cb1e8ef207f5ae4fc7961c9410375b8ae8facd27fb58c37"
+    },
+    "performance": null,
+    "margin": 405.66064065909063,
+    "direct_return": 8636.641061270208,
+    "selected_step": 10000,
+    "selected_variant": "ema",
+    "checkpoint_sha256": "cc8cfc4df1a765d25cb1e8ef207f5ae4fc7961c9410375b8ae8facd27fb58c37",
+    "family": "conditional_monotone_quantile_flow",
+    "not_fm_or_time_jvp_meanflow": true,
+    "scientific_stage_passed": false,
+    "original_fm_student_gate_unchanged": true,
+    "final_test_used": false,
+    "new_environment_steps": 0
+  },
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

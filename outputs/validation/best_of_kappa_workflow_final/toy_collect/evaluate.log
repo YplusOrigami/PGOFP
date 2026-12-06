@@ -1,0 +1,8 @@
+{
+  "eval/return_mean": -5.901215460151434,
+  "eval/return_std": 0.7396754957735538,
+  "eval/length_mean": 8.0,
+  "eval/failure_rate": 0.0,
+  "eval/episodes": 2.0
+}
+episode table: outputs/validation/best_of_kappa_workflow_final/toy_collect/evals/ToyReach-v0__best_of_kappa__meanflow__s0__39aa0a00__2c4b79__64d139e7/evaluation/episodes.csv

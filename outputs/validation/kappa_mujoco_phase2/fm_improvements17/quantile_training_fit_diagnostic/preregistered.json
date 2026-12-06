@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-04T12:07:54.936949+08:00",
+  "motivation": "check all 512x4 training conditions to distinguish training underfit from unseen-state generalization",
+  "method": "invert the monotone knot table; compare Gaussian source CDF against empirical label CDF on both sides of ties, including clipping atoms",
+  "limitation": "reconstructed real-arithmetic spline; floating-point sampling can differ by roundoff; no extra source sampling",
+  "diagnostic_only": true,
+  "new_environment_steps": 0,
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/alternative_quantile12/best.pt": "cc8cfc4df1a765d25cb1e8ef207f5ae4fc7961c9410375b8ae8facd27fb58c37",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/label_bank.pt": "8e43a98b1b0a650926fc54d7f7b276bc79649fef030b89cea6c50cc6ff3850c4"
+  },
+  "sources": {
+    "scripts/diagnose_kappa_quantile_training_fit.py": "ad9fddd69d7b69ef417fe2f11ace0b74f039c2cb353b7f5ad0b475617db98965",
+    "src/rlharness/experiments/kappa_quantile_flow.py": "282be617b97c2dcc29793775aa9a2620b492cb49b19f5e83b1ff21e1f4f86c58",
+    "src/rlharness/experiments/kappa_fm_improvements.py": "d2bce76da4a3a96fcdb48c0b20666a05dea90af57f96c14ddbc767aacdd08b6a"
+  }
+}

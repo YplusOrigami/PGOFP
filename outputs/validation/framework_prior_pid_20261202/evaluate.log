@@ -1,0 +1,10 @@
+{
+  "eval/return_mean": 16.0,
+  "eval/return_std": 0.0,
+  "eval/length_mean": 16.0,
+  "eval/failure_rate": 0.0,
+  "eval/episodes": 2.0,
+  "eval/action_saturation": 0.0,
+  "eval/action_smoothness": 0.45236479826271536
+}
+episode table: outputs/validation/framework_prior_pid_20261202/evals/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0__3573be2d/evaluation/episodes.csv

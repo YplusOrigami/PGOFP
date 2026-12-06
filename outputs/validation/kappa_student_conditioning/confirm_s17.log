@@ -1,0 +1,5 @@
+context student s17 5000/20000: val=0.0583/0.0553
+context student s17 10000/20000: val=0.0481/0.0508
+context student s17 15000/20000: val=0.0445/0.0482
+context student s17 20000/20000: val=0.0453/0.0474
+context student result 17 True 104 / 104 0.04949724103313913

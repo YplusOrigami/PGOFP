@@ -1,0 +1,17 @@
+........................................................................ [ 23%]
+........................................................................ [ 46%]
+........................................................................ [ 69%]
+........................................................................ [ 92%]
+......................                                                   [100%]
+=============================== warnings summary ===============================
+tests/integration/test_best_of_kappa_workflow.py::test_training_and_new_checkpoint_policy_restore[meanflow]
+  /Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+tests/integration/test_session_lifecycle.py::test_session_reconstructs_original_replay_in_a_new_output_directory
+  /Volumes/T7/projects/PGOFP/src/rlharness/algorithms/baselines.py:64: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+    m = {"critic/loss": float(c_loss), "critic/q1_mean": float(q1.mean()), "critic/target_mean": float(y.mean())}
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+310 passed, 2 deselected, 2 warnings in 178.11s (0:02:58)

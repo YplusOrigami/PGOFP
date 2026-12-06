@@ -5,10 +5,10 @@ import numpy as np
 import pytest
 import torch
 
-from pgofp.config.compose import compose
-from pgofp.core.exceptions import ResumeIncompatibleError
-from pgofp.training.checkpoint import CheckpointManager
-from pgofp.training.runner import Runner
+from rlharness.config.compose import compose
+from rlharness.core.exceptions import ResumeIncompatibleError
+from rlharness.training.checkpoint import CheckpointManager
+from rlharness.training.runner import Runner
 
 BASE = ["env=toy", "prior=gaussian", "algorithm=gaussian_flame_m", "experiment=smoke", "train.learning_starts=100", "train.log_interval=100",
         "eval.interval=100000", "checkpoint.interval=300", "algorithm.K_train=4", "network.actor_hidden=[32,32]", "network.critic_hidden=[32,32]",

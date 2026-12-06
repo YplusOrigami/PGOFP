@@ -1,0 +1,54 @@
+{
+  "registered_at_utc": "2026-12-03T08:56:42.505573+00:00",
+  "parent": "/Volumes/T7/projects/PGOFP/outputs/validation/kappa_mujoco_phase2/pilot17",
+  "kind": "matched_failure_coverage_development",
+  "arms": [
+    "uniform",
+    "failure"
+  ],
+  "additional_transitions_per_arm": 10000,
+  "branch_horizon": 64,
+  "failure_window": 32,
+  "failure_source_states": 202,
+  "failure_source_parent_trajectories": 7,
+  "start_seed": 27017,
+  "action_seed": 28017,
+  "training_seed": 17,
+  "fqe_steps_per_arm": 50000,
+  "learning_rate": 0.0001,
+  "action_features": "ppo_residual",
+  "layer_norm": true,
+  "critic_observation_clip": "dataset",
+  "normalization": "freeze original training-only mean, std and clip; PPO normalization unchanged",
+  "single_intervention": "distribution of training-only simulator branch starts",
+  "matched_control": "same number of extra transitions from uniformly sampled training states",
+  "policy": "unchanged frozen PPO for every collected action and FQE continuation",
+  "validation": "unchanged original validation trajectories and MC cache; no new diagnostic rollouts",
+  "checkpoint_selection": "original validation online-critic Bellman residual every 5000 updates",
+  "gates": {
+    "reliable_pair_accuracy": 0.7,
+    "reliable_pair_coverage": 0.1
+  },
+  "scope": "one two-arm development experiment, no tuning of mixture/window/learning rate",
+  "if_failed": "report failed gate without scientific actor training or test evaluation",
+  "limitation": "branches share training failure parents; not independent new policy training seeds",
+  "parent_sha256": {
+    "protocol.json": "93e6b1f561233e7c182e395fcd6f34cf65fad72192e730211723ae96c244a4d5",
+    "reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "reference_manifest.json": "70fa85db56ef028c4b8a2ff0304132e1f6c37e5923e91617ea1a8a0f5e85f84d",
+    "data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "mc_probe.npz": "dae606a6e8315b6fb867eb1fcbb11db60a00a669259a162053b99804b167e81a",
+    "mc_probe.json": "d5d01d805b5303ed3d747ca00d78887b9e9b355e9e053a88dcef9791f43fabdb",
+    "fqe_residual_ln/best.pt": "7d2b846d5132c76be17b4962902299e8d54afd1a89ebc1a016804d35310671f5",
+    "fqe_residual_ln/qualification.json": "3a03ee1ae14c3bfb005e93037e73c7e40c1c6d3442650d407e3dc321e4e1a9df"
+  },
+  "source_sha256": {
+    "src/rlharness/experiments/kappa_failure_coverage.py": "879f6971649de7253f80c0214dfe5386198b4ef4c2bddcb49d876a57e10096aa",
+    "scripts/run_kappa_failure_coverage.py": "33177c581f1b1e289939a3010a28e33168bf197725ad1a84cfd264cab29d5922",
+    "src/rlharness/experiments/kappa_mujoco_data.py": "e5ea77676293d0efde4a71eeba12c919ee416055b6ec7da7de2eb432e9496089",
+    "src/rlharness/experiments/kappa_mujoco_fqe.py": "42c121e95850863530c465e622b83af8d6715d1ac94625adb60c55ef3d251ded",
+    "src/rlharness/experiments/kappa_residual_q.py": "dc06c2dac18eb63f0af27147ace3fe6c7e954c3fc5e9792a0722a100c3bcad63",
+    "tests/integration/test_kappa_failure_coverage.py": "8fcb0c793e718d53e1cfdd4d02706f82a3d54fd83a37d34a34380b0f0ab3732e"
+  }
+}

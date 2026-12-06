@@ -1,0 +1,314 @@
+{
+  "seed": 320011,
+  "physical_scale": 2,
+  "cases": [
+    {
+      "state": -0.25,
+      "kappa": 8,
+      "empirical_labels": {
+        "score_ks": 0.00248357861220061,
+        "action_ks": 0.002192770758706386,
+        "mode_mass_error": 0.0014987161810325889,
+        "right_mass": 0.3734283447265625,
+        "expected_right_mass": 0.3719296285455299,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8928189183761202,
+        "reference_right_mass": 0.4625,
+        "score_mean_theory": 0.8931000557681292,
+        "score_mean_error": 0.0002811373920090787
+      },
+      "global_coupled_samples": {
+        "score_ks": 0.007552605360611919,
+        "action_ks": 0.006448309758857018,
+        "mode_mass_error": 0.002154844110720089,
+        "right_mass": 0.37408447265625,
+        "expected_right_mass": 0.3719296285455299,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8936707746500442,
+        "reference_right_mass": 0.4625,
+        "score_mean_theory": 0.8931000557681292,
+        "score_mean_error": 0.0005707188819149556
+      },
+      "warm_teacher": {
+        "score_ks": 0.019394414246619363,
+        "action_ks": 0.012077168329440169,
+        "mode_mass_error": 0.0011410543267799111,
+        "right_mass": 0.37078857421875,
+        "expected_right_mass": 0.3719296285455299,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8862038162079896,
+        "reference_right_mass": 0.4625,
+        "score_mean_theory": 0.8931000557681292,
+        "score_mean_error": 0.006896239560139628
+      }
+    },
+    {
+      "state": -0.25,
+      "kappa": 16,
+      "empirical_labels": {
+        "score_ks": 0.0032950757769920624,
+        "action_ks": 0.005044733210037067,
+        "mode_mass_error": 0.0010296656595379372,
+        "right_mass": 0.3001251220703125,
+        "expected_right_mass": 0.29909545641077456,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9474024888850905,
+        "reference_right_mass": 0.4625,
+        "score_mean_theory": 0.9474139278817767,
+        "score_mean_error": 1.1438996686208291e-05
+      },
+      "global_coupled_samples": {
+        "score_ks": 0.009268983684980192,
+        "action_ks": 0.007057959174587292,
+        "mode_mass_error": 0.002113039682975437,
+        "right_mass": 0.30120849609375,
+        "expected_right_mass": 0.29909545641077456,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.948131604457092,
+        "reference_right_mass": 0.4625,
+        "score_mean_theory": 0.9474139278817767,
+        "score_mean_error": 0.0007176765753152958
+      },
+      "warm_teacher": {
+        "score_ks": 0.026567882468413795,
+        "action_ks": 0.017877967915921333,
+        "mode_mass_error": 0.008338625620475437,
+        "right_mass": 0.30743408203125,
+        "expected_right_mass": 0.29909545641077456,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9389862028222272,
+        "reference_right_mass": 0.4625,
+        "score_mean_theory": 0.9474139278817767,
+        "score_mean_error": 0.008427725059549473
+      }
+    },
+    {
+      "state": 0,
+      "kappa": 8,
+      "empirical_labels": {
+        "score_ks": 0.002656957408051497,
+        "action_ks": 0.002506087378906341,
+        "mode_mass_error": 0.000640869140625,
+        "right_mass": 0.500640869140625,
+        "expected_right_mass": 0.5,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8888400519317656,
+        "reference_right_mass": 0.5,
+        "score_mean_theory": 0.8888888888888888,
+        "score_mean_error": 4.883695712321057e-05
+      },
+      "global_coupled_samples": {
+        "score_ks": 0.00559464483070915,
+        "action_ks": 0.00766995522660141,
+        "mode_mass_error": 0.00042724609375,
+        "right_mass": 0.49957275390625,
+        "expected_right_mass": 0.5,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8889495665644063,
+        "reference_right_mass": 0.5,
+        "score_mean_theory": 0.8888888888888888,
+        "score_mean_error": 6.067767551742875e-05
+      },
+      "warm_teacher": {
+        "score_ks": 0.034682770855891665,
+        "action_ks": 0.012841242940636599,
+        "mode_mass_error": 0.00469970703125,
+        "right_mass": 0.49530029296875,
+        "expected_right_mass": 0.5,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8787161788845168,
+        "reference_right_mass": 0.5,
+        "score_mean_theory": 0.8888888888888888,
+        "score_mean_error": 0.010172710004372032
+      }
+    },
+    {
+      "state": 0,
+      "kappa": 16,
+      "empirical_labels": {
+        "score_ks": 0.004294683527702348,
+        "action_ks": 0.002774123096741049,
+        "mode_mass_error": 0.0008544921875,
+        "right_mass": 0.5008544921875,
+        "expected_right_mass": 0.5,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9413967293367023,
+        "reference_right_mass": 0.5,
+        "score_mean_theory": 0.9411764705882353,
+        "score_mean_error": 0.0002202587484669838
+      },
+      "global_coupled_samples": {
+        "score_ks": 0.0073258517800751655,
+        "action_ks": 0.006471188066698552,
+        "mode_mass_error": 0.0001220703125,
+        "right_mass": 0.4998779296875,
+        "expected_right_mass": 0.5,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.94145315683636,
+        "reference_right_mass": 0.5,
+        "score_mean_theory": 0.9411764705882353,
+        "score_mean_error": 0.00027668624812471343
+      },
+      "warm_teacher": {
+        "score_ks": 0.060308209892506515,
+        "action_ks": 0.022859460148960287,
+        "mode_mass_error": 0.001953125,
+        "right_mass": 0.501953125,
+        "expected_right_mass": 0.5,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9273628783312517,
+        "reference_right_mass": 0.5,
+        "score_mean_theory": 0.9411764705882353,
+        "score_mean_error": 0.013813592256983531
+      }
+    },
+    {
+      "state": 0.25,
+      "kappa": 8,
+      "empirical_labels": {
+        "score_ks": 0.004144697788735052,
+        "action_ks": 0.0032649025598600057,
+        "mode_mass_error": 0.0010562112982196448,
+        "right_mass": 0.62701416015625,
+        "expected_right_mass": 0.6280703714544696,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8936482701157116,
+        "reference_right_mass": 0.5375,
+        "score_mean_theory": 0.8931000557681292,
+        "score_mean_error": 0.0005482143475823431
+      },
+      "global_coupled_samples": {
+        "score_ks": 0.0065263293521646976,
+        "action_ks": 0.007265719845022778,
+        "mode_mass_error": 0.0009341409857196448,
+        "right_mass": 0.62713623046875,
+        "expected_right_mass": 0.6280703714544696,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8940589680858193,
+        "reference_right_mass": 0.5375,
+        "score_mean_theory": 0.8931000557681292,
+        "score_mean_error": 0.0009589123176900749
+      },
+      "warm_teacher": {
+        "score_ks": 0.022606738581124164,
+        "action_ks": 0.010644670727335992,
+        "mode_mass_error": 0.0018496683294696448,
+        "right_mass": 0.626220703125,
+        "expected_right_mass": 0.6280703714544696,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.8848820179815029,
+        "reference_right_mass": 0.5375,
+        "score_mean_theory": 0.8931000557681292,
+        "score_mean_error": 0.008218037786626331
+      }
+    },
+    {
+      "state": 0.25,
+      "kappa": 16,
+      "empirical_labels": {
+        "score_ks": 0.002621009783476125,
+        "action_ks": 0.0026118225501313153,
+        "mode_mass_error": 0.0012585474954748266,
+        "right_mass": 0.69964599609375,
+        "expected_right_mass": 0.7009045435892248,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9474064446504322,
+        "reference_right_mass": 0.5375,
+        "score_mean_theory": 0.9474139278817767,
+        "score_mean_error": 7.4832313444739285e-06
+      },
+      "global_coupled_samples": {
+        "score_ks": 0.00787286281508326,
+        "action_ks": 0.005683609643304388,
+        "mode_mass_error": 0.00020629625452517342,
+        "right_mass": 0.70111083984375,
+        "expected_right_mass": 0.7009045435892248,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9473566644018379,
+        "reference_right_mass": 0.5375,
+        "score_mean_theory": 0.9474139278817767,
+        "score_mean_error": 5.726347993884051e-05
+      },
+      "warm_teacher": {
+        "score_ks": 0.025507960327186326,
+        "action_ks": 0.014376325919511157,
+        "mode_mass_error": 0.0028454615579748266,
+        "right_mass": 0.69805908203125,
+        "expected_right_mass": 0.7009045435892248,
+        "out_of_support_fraction": 0.0,
+        "score_mean": 0.9353299593973267,
+        "reference_right_mass": 0.5375,
+        "score_mean_theory": 0.9474139278817767,
+        "score_mean_error": 0.012083968484450036
+      }
+    }
+  ],
+  "source_quantiles": [
+    0.25,
+    0.49000000953674316,
+    0.5,
+    0.5099999904632568,
+    0.75
+  ],
+  "global_targets_normalized": [
+    -0.4997422695159912,
+    -0.4062841236591339,
+    0.3491244614124298,
+    0.41120919585227966,
+    0.4999721348285675
+  ],
+  "minibatch_variability": [
+    {
+      "batch_size": 256,
+      "conditional_target_std": [
+        0.005580709803367217,
+        0.42396036951692256,
+        0.4292378133883882,
+        0.41922983325262464,
+        0.005354348229945771
+      ],
+      "rmse_to_global_coupling": [
+        0.005614063814832266,
+        0.5533025229668044,
+        0.5387840787165322,
+        0.5263910062600056,
+        0.005354372993060749
+      ]
+    },
+    {
+      "batch_size": 1024,
+      "conditional_target_std": [
+        0.002287144438851065,
+        0.40323251211600425,
+        0.41537620726603997,
+        0.3907562194589929,
+        0.0024763123078525356
+      ],
+      "rmse_to_global_coupling": [
+        0.0023143533829584925,
+        0.5007837072803673,
+        0.5423394369527093,
+        0.4733524861232892,
+        0.0024771448395636197
+      ]
+    },
+    {
+      "batch_size": 4096,
+      "conditional_target_std": [
+        0.00126351341573402,
+        0.32708413550164533,
+        0.3949637714581296,
+        0.30670706525729446,
+        0.0013913254768049893
+      ],
+      "rmse_to_global_coupling": [
+        0.0012638682389188292,
+        0.3671931191254215,
+        0.5082332269220678,
+        0.33903540095175,
+        0.001396682484930908
+      ]
+    }
+  ],
+  "interpretation": "Pairing noise is a hypothesis about finite-model fitting, not a proof of FM marginal bias."
+}

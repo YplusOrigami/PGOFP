@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-04T19:03:46.411267+08:00",
+  "diagnostic_only": true,
+  "coverage_bank_states": 4096,
+  "selection": "32 bank rows sampled without replacement, seed55017; 4 train kappas; cached256 and new2048 source noises seed56017+position",
+  "no_model_selection": true,
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/transport_cache.pt": "ef4c8ff012081c019161f16f075f389fb83378bea4a00da0716316172ba5eee6",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualified_teacher.pt": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualification.json": "4eb6d5da32c625440611a0d1b03773992ae6803ad358bf5a39942eb08bbf2b6c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/best.pt": "7273e28e626e61ef6d11d6f84fe91f5d4266268f72c9089aacdba0c59e931f4c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_budget23/best.pt": "8a05325b7071659264747dec9b9ff12cb3c72a562172be14f12486c2171ba62c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_cdf24/best.pt": "eeb4cfc957bc55159db5bd5ab551605a4c15bf86b0efebbb83729e7cecf3d491",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_source_cdf25/best.pt": "896ff5f18192ba7a257c76396ce9fc942e61aa4955500a3714660560f08b5633"
+  },
+  "sources": {
+    "scripts/audit_kappa_density_refinement_bank.py": "746d2ec6a644a03637ff78525c5f10bb42f3198f1cc8065e1b69a4d82abf0a78",
+    "scripts/audit_kappa_mixture_student.py": "bcdb9f34c6588158af36c619e3aa6a8a2063917f72456c2090952e0f5cb998a3"
+  },
+  "new_environment_steps": 0
+}

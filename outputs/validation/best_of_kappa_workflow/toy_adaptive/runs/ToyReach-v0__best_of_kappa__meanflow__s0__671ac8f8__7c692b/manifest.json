@@ -1,0 +1,46 @@
+{
+  "outcome": "completed",
+  "algorithm": "best_of_kappa",
+  "smoke": true,
+  "summary": {
+    "outcome": "completed",
+    "env_transitions": 64,
+    "gradient_steps": 16,
+    "collection_steps": 32,
+    "selection_steps": 32,
+    "test_eval_steps": 16,
+    "rounds": 1,
+    "deploy_kappa": 4.0,
+    "reference_version": 1,
+    "wall_time_sec": 0.15332293510437012,
+    "final_eval": {
+      "eval/return_mean": -8.227452024817467,
+      "eval/return_std": 0.27026693522930145,
+      "eval/length_mean": 8.0,
+      "eval/failure_rate": 0.0,
+      "eval/episodes": 2.0
+    }
+  },
+  "provenance": {
+    "utc_time": "2026-12-02T08:58:20Z",
+    "python": "3.12.11",
+    "platform": "macOS-15.4.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "versions": {
+      "torch": "2.14.1",
+      "numpy": "2.5.4",
+      "gymnasium": "1.4.0",
+      "mujoco": "3.16.0",
+      "omegaconf": "2.4.0",
+      "tensorboard": "2.21.0",
+      "wandb": "0.31.0"
+    },
+    "cuda_available": false,
+    "cuda_device": null,
+    "torch_threads": 4,
+    "git": {
+      "commit": "8535a44c775acc55de088b4459442359e761cf66",
+      "dirty": true
+    }
+  }
+}

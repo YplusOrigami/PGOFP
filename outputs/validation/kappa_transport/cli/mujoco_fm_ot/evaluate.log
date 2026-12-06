@@ -1,0 +1,8 @@
+{
+  "eval/return_mean": 4.0,
+  "eval/return_std": 0.0,
+  "eval/length_mean": 5.0,
+  "eval/failure_rate": 1.0,
+  "eval/episodes": 2.0
+}
+episode table: outputs/validation/kappa_transport/cli/mujoco_fm_ot/evals/InvertedPendulum-v5__best_of_kappa__flow_matching__s0__57fa18e1__f59b55__823149c3/evaluation/episodes.csv

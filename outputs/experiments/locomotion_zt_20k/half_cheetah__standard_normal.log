@@ -1,0 +1,27 @@
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/Volumes/T7/projects/PGOFP/outputs/experiments/locomotion_zt_20k/run_pilot.py", line 89, in <module>
+    sys.exit(train(*sys.argv[1:]))
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/T7/projects/PGOFP/outputs/experiments/locomotion_zt_20k/run_pilot.py", line 65, in train
+    return int(runner.train()["outcome"] != "completed")
+               ^^^^^^^^^^^^^^
+  File "/Volumes/T7/projects/PGOFP/src/rlharness/training/runner.py", line 210, in train
+    self._loop()
+  File "/Volumes/T7/projects/PGOFP/src/rlharness/training/runner.py", line 281, in _loop
+    res = self.agent.update(batch, uctx)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/T7/projects/PGOFP/src/rlharness/algorithms/prior_flame.py", line 126, in update
+    assert_finite("critic loss", c_loss)
+  File "/Volumes/T7/projects/PGOFP/src/rlharness/utils/torch_utils.py", line 68, in assert_finite
+    raise NumericalError(f"non-finite values in {name}")
+rlharness.core.exceptions.NumericalError: non-finite values in critic loss

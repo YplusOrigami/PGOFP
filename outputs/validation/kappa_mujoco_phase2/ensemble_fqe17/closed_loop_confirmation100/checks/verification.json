@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-03T15:50:54.648415+00:00",
+  "registered_inputs_and_sources_unchanged": true,
+  "mean_checkpoint_and_scoring_rule_frozen": true,
+  "all_episodes_complete_and_seed_aligned": true,
+  "statistics_recomputed_exactly": true,
+  "exploratory_and_confirmation_seeds_disjoint_and_not_pooled": true,
+  "sealed_final_test_block_unused": true,
+  "teacher_gate_passed_in_this_block": true,
+  "new_environment_steps": 274975,
+  "new_optimizer_updates": 0,
+  "targeted_checks_passed": 11,
+  "previous_non_slow_regression_passed": 321,
+  "formal_actor_artifacts_absent": true,
+  "results_sha256": "3099c6d8a17191389a09d6e38853546c9e0dba9c725623b974c390dd1e86febc",
+  "preregistration_sha256": "e6d619e4ce192ec94123b1dd3f56ebe4b28210ccd7cbda30c68c7956ba6acfca",
+  "documentation_sha256": "c228f4373db26eedf94b50955eb420ca1e6c9574f6bbf478f1be6eb0b6cc78ad"
+}

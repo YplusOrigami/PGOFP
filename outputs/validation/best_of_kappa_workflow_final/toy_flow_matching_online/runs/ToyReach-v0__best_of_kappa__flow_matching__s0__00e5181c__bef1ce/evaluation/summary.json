@@ -1,0 +1,19 @@
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 32,
+  "collection_steps": 64,
+  "selection_steps": 0,
+  "test_eval_steps": 16,
+  "rounds": 2,
+  "deploy_kappa": 2.0,
+  "reference_version": 2,
+  "wall_time_sec": 0.2968780994415283,
+  "final_eval": {
+    "eval/return_mean": -8.233084060251713,
+    "eval/return_std": 0.2662118449807167,
+    "eval/length_mean": 8.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0
+  }
+}

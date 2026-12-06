@@ -1,8 +1,8 @@
 """Read-only density instrumentation for the beta=1 entropy ablation."""
 import sys
-from pgofp.algorithms.prior_flame import PriorFlameAgent
-from pgofp.density.continuous_proxy import ContinuousInverseProxy
-from pgofp.cli import COMMANDS
+from rlharness.algorithms.prior_flame import PriorFlameAgent
+from rlharness.density.continuous_proxy import ContinuousInverseProxy
+from rlharness.cli import COMMANDS
 import torch
 _stats = {}
 _estimate = ContinuousInverseProxy.estimate_at

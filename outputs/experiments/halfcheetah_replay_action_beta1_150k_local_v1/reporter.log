@@ -1,0 +1,65 @@
+Evaluating seed 0 at 20000 steps
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+Evaluating seed 1 at 20000 steps
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+Evaluating seed 2 at 20000 steps
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+Evaluating seed 1 at 150000 steps
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+Evaluating seed 0 at 150000 steps
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+Evaluating seed 2 at 150000 steps
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+[
+  {
+    "seed": 0,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 2935.7739869886736,
+    "return_150k": 7079.013186407459,
+    "holdout_frozen_ppo": 5245.582929012728,
+    "holdout_20k": 2685.756197160783,
+    "holdout_150k": 7228.596087431225,
+    "holdout_gain_150k_vs_20k": 4542.839890270442
+  },
+  {
+    "seed": 1,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 3332.2198530207743,
+    "return_150k": 6253.375486018213,
+    "holdout_frozen_ppo": 5245.582929012728,
+    "holdout_20k": 3304.295910895314,
+    "holdout_150k": 6325.101455762922,
+    "holdout_gain_150k_vs_20k": 3020.805544867608
+  },
+  {
+    "seed": 2,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 3875.0178616047515,
+    "return_150k": 7045.358589106652,
+    "holdout_frozen_ppo": 5245.582929012728,
+    "holdout_20k": 3752.9691622727714,
+    "holdout_150k": 7082.524062417524,
+    "holdout_gain_150k_vs_20k": 3329.5549001447525
+  }
+]

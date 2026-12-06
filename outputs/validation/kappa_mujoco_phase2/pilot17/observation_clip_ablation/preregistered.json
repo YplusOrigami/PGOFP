@@ -1,0 +1,39 @@
+{
+  "registered_at_utc": "2026-12-03T05:53:38.444728+00:00",
+  "trial": "fqe_residual_ln_unclipped",
+  "baseline": "fqe_residual_ln",
+  "purpose": "Controlled test of critic observation clipping; fixed dataset and PPO policy",
+  "single_change": "D-train standardization retained; critic clipping removed (10 to infinity); PPO clipping unchanged",
+  "steps": 50000,
+  "learning_rate": 0.0001,
+  "layer_norm": true,
+  "action_features": "ppo_residual",
+  "observation_clip": "none",
+  "seed": 17,
+  "initialization_seed": 3017,
+  "batch_seed": 4017,
+  "source_seed": 5017,
+  "checkpoint_selection": "minimum fixed validation online-critic Bellman residual, checked every 5000 updates",
+  "qualification": "same cached MC states, actions, repeats, pairing and 70% accuracy / 10% coverage gate",
+  "scope": "one development trial; no scan of clip magnitudes, new collection or sealed test evaluation",
+  "if_failed": "stop scientific actor training, report evidence without changing the gate",
+  "additional_training_environment_steps": 0,
+  "input_sha256": {
+    "protocol.json": "93e6b1f561233e7c182e395fcd6f34cf65fad72192e730211723ae96c244a4d5",
+    "reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "mc_probe.npz": "dae606a6e8315b6fb867eb1fcbb11db60a00a669259a162053b99804b167e81a",
+    "mc_probe.json": "d5d01d805b5303ed3d747ca00d78887b9e9b355e9e053a88dcef9791f43fabdb",
+    "fqe_residual_ln/best.pt": "7d2b846d5132c76be17b4962902299e8d54afd1a89ebc1a016804d35310671f5",
+    "fqe_residual_ln/last.pt": "f96926cde8fcfe9d70f1d16229a5f5568e686aa9b1f48ae015a978db1439bbd6",
+    "fqe_residual_ln/qualification.json": "3a03ee1ae14c3bfb005e93037e73c7e40c1c6d3442650d407e3dc321e4e1a9df"
+  },
+  "source_sha256": {
+    "src/rlharness/experiments/kappa_mujoco_fqe.py": "42c121e95850863530c465e622b83af8d6715d1ac94625adb60c55ef3d251ded",
+    "src/rlharness/experiments/kappa_residual_q.py": "dc06c2dac18eb63f0af27147ace3fe6c7e954c3fc5e9792a0722a100c3bcad63",
+    "scripts/run_kappa_mujoco_phase2.py": "90f20342963f3490c47a2afc0734d6f623d7896a207db8b3f9f884aa40f931d7",
+    "tests/unit/test_kappa_fqe_clipping.py": "c1912c05833e49a3c8e41d1dec280b92cc64576c978589bb7c20cfd880d905cd"
+  },
+  "baseline_results_sha256": "683e5c47cdff4d9069722bd44aebf30d795e2d2450f74f3e49065b423092d662"
+}

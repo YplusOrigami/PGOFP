@@ -1,0 +1,44 @@
+{
+  "steps": 500,
+  "best_step": 500,
+  "best_validation_bellman_mse": 0.9321548938751221,
+  "history": [
+    {
+      "step": 100,
+      "train_loss": 0.0076523274183273315,
+      "validation_bellman_mse": 0.967059850692749,
+      "q_mean": 1.3999618291854858,
+      "critic_disagreement": 0.011440575122833252
+    },
+    {
+      "step": 200,
+      "train_loss": 0.008960697799921036,
+      "validation_bellman_mse": 0.9581149816513062,
+      "q_mean": 1.8279472589492798,
+      "critic_disagreement": 0.010538389906287193
+    },
+    {
+      "step": 300,
+      "train_loss": 0.003742376109585166,
+      "validation_bellman_mse": 0.9473510980606079,
+      "q_mean": 2.2479350566864014,
+      "critic_disagreement": 0.01134614460170269
+    },
+    {
+      "step": 400,
+      "train_loss": 0.0023963244166225195,
+      "validation_bellman_mse": 0.9404242038726807,
+      "q_mean": 2.6552822589874268,
+      "critic_disagreement": 0.009427760727703571
+    },
+    {
+      "step": 500,
+      "train_loss": 0.00190075789578259,
+      "validation_bellman_mse": 0.9321548938751221,
+      "q_mean": 3.0759332180023193,
+      "critic_disagreement": 0.008802343159914017
+    }
+  ],
+  "training_environment_steps": 0,
+  "seconds_this_session": 3.9573027919977903
+}

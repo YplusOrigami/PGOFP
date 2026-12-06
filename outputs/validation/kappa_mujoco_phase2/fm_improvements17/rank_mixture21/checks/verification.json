@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-04T14:24:05.684364+08:00",
+  "regression_passed": 368,
+  "slow_deselected": 2,
+  "input_source_teacher_cache_normalizer_encoder_verified": true,
+  "same_source_rng_as_response_baseline": true,
+  "kappa1_exact": true,
+  "updates": 20000,
+  "generator_parameters": 271356,
+  "checkpoint_sha256": "9e9fa756f2f0cf1cd6c6364fd56b3ca41bb04549c262d19dab600638364cb927",
+  "cache_sha256": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd",
+  "new_environment_steps": 0,
+  "scientific_stage_passed": false,
+  "formal_independent_runs": 0,
+  "final_test_used": false
+}

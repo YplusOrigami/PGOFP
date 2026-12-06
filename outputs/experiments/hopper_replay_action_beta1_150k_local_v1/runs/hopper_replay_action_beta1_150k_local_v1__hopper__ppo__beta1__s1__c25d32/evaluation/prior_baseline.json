@@ -1,0 +1,315 @@
+{
+  "env_id": "Hopper-v5",
+  "prior_type": "ppo",
+  "beta": 1.0,
+  "flow_seed": 1,
+  "checkpoint_step": 0,
+  "eval_seed_base": 10000,
+  "policy_rng_seed": 2884281698,
+  "episodes": 10,
+  "max_steps": null,
+  "smoke": false,
+  "prior_config": {
+    "type": "ppo",
+    "controller_config": null,
+    "controller": {},
+    "artifact_path": "/Volumes/T7/projects/PGOFP/artifacts/priors/mujoco_prior_beta_30k_v1/hopper_ppo_seed100/stage_1000000",
+    "distribution": "native",
+    "components": [],
+    "fallback": "gaussian",
+    "model_access": "observation_model",
+    "cache_in_replay": true
+  },
+  "primary_policy": "native_stochastic",
+  "controller_versions": [
+    "ppo:b029416d931b:native"
+  ],
+  "prior_eval": {
+    "summary": {
+      "prior_eval/return_mean": 1646.7071229220498,
+      "prior_eval/return_std": 750.337564738417,
+      "prior_eval/length_mean": 491.2,
+      "prior_eval/failure_rate": 0.8,
+      "prior_eval/episodes": 10.0,
+      "prior_eval/action_saturation": 0.026663196308570048,
+      "prior_eval/action_smoothness": 0.36328737898608127
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 1884.7299973917638,
+        "length": 538,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.032837670384138797,
+          "action_smoothness": 0.36981723663783883,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.06556535149633635
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 942.7093846563322,
+        "length": 265,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.021383647798742134,
+          "action_smoothness": 0.38186621181243524,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.033169023841970936
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 3126.4223545851905,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.01666666666666667,
+          "action_smoothness": 0.34707742372716033,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03207589249359444
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 1375.5873948616022,
+        "length": 385,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03030303030303031,
+          "action_smoothness": 0.3562240109483052,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.032464199239847724
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 2984.1500384823485,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.013000000000000005,
+          "action_smoothness": 0.3416667748820615,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.032411792839411646
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 975.5792019290589,
+        "length": 274,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.024330900243308994,
+          "action_smoothness": 0.3991808011213611,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.032133843629097526
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 1410.9980138357053,
+        "length": 397,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03274559193954661,
+          "action_smoothness": 0.3755886191878505,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03281090527618074
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 1437.201879947368,
+        "length": 400,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.030833333333333345,
+          "action_smoothness": 0.35520782659208416,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03249239132856019
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 1088.2403204213488,
+        "length": 305,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03387978142076503,
+          "action_smoothness": 0.3538399367458432,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03220861850184251
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 1241.4526431097793,
+        "length": 348,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.030651340996168584,
+          "action_smoothness": 0.3524049482058723,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03213758447244978
+        }
+      }
+    ]
+  },
+  "prior_eval_deterministic": {
+    "summary": {
+      "prior_eval_deterministic/return_mean": 3091.633513133698,
+      "prior_eval_deterministic/return_std": 482.539534112646,
+      "prior_eval_deterministic/length_mean": 881.2,
+      "prior_eval_deterministic/failure_rate": 0.4,
+      "prior_eval_deterministic/episodes": 10.0,
+      "prior_eval_deterministic/action_saturation": 0.03652263454626887,
+      "prior_eval_deterministic/action_smoothness": 0.07810393522149091
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 2326.8841201343066,
+        "length": 649,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03441191576784795,
+          "action_smoothness": 0.07664454486371984,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03286949113134771
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 2548.42807601031,
+        "length": 711,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03656821378340362,
+          "action_smoothness": 0.07613233177657043,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03298939010534441
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 3478.03684526362,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.035999999999999976,
+          "action_smoothness": 0.0797493695943347,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03660483408020809
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 3466.050102223082,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.03799999999999999,
+          "action_smoothness": 0.07719288052882892,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03188743570353836
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 3488.719101432277,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.036333333333333315,
+          "action_smoothness": 0.08112623787100974,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03379571600817144
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 2414.445398389891,
+        "length": 677,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03545051698670603,
+          "action_smoothness": 0.07391295862051254,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03234879036352831
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 3476.51790448401,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.03666666666666665,
+          "action_smoothness": 0.07829442186720643,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03401417855639011
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 2770.4781364347577,
+        "length": 775,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.03612903225806448,
+          "action_smoothness": 0.07817462369428409,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.07715323241427541
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 3476.9154299899033,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.037666666666666654,
+          "action_smoothness": 0.07869956528234694,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04349369870033115
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 3469.860016974823,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.03799999999999999,
+          "action_smoothness": 0.0811124181160955,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04421868297504261
+        }
+      }
+    ]
+  },
+  "wall_time_sec": 1.6734897079877555,
+  "attempt_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/hopper_replay_action_beta1_150k_local_v1/runs/hopper_replay_action_beta1_150k_local_v1__hopper__ppo__beta1__s1__c25d32/evaluation/prior_baseline/attempt_841885a6"
+}

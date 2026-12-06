@@ -1,0 +1,15 @@
+{
+  "all_protocol_source_and_input_hashes_verified": true,
+  "report_figure_aggregate_hashes_verified": true,
+  "matched_and_full_bank_diagnostics_complete": true,
+  "cached_reuse_verified": true,
+  "no_duplicate_log_sections": true,
+  "extra_gradient_updates": 80000,
+  "regression_passed": 375,
+  "slow_deselected": 2,
+  "new_environment_steps": 0,
+  "cumulative_environment_steps": 1014098,
+  "formal_independent_runs": 0,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

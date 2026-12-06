@@ -7,13 +7,13 @@ import torch
 
 pytest.importorskip("gymnasium")
 
-from pgofp.config.compose import compose
-from pgofp.controllers.artifacts import load_prior_artifact
-from pgofp.controllers.ppo import PPOPriorController, build_ppo_controller
-from pgofp.core.exceptions import PriorUnavailableError
-from pgofp.core.specs import ActionSpec, EnvSpec
-from pgofp.networks.gaussian_policy import TanhGaussianPolicy
-from pgofp.training.prior_trainer import PPOTrainer, assign_tiers
+from rlharness.config.compose import compose
+from rlharness.controllers.artifacts import load_prior_artifact
+from rlharness.controllers.ppo import PPOPriorController, build_ppo_controller
+from rlharness.core.exceptions import PriorUnavailableError
+from rlharness.core.specs import ActionSpec, EnvSpec
+from rlharness.networks.gaussian_policy import TanhGaussianPolicy
+from rlharness.training.prior_trainer import PPOTrainer, assign_tiers
 
 
 @pytest.fixture(scope="module")
@@ -104,10 +104,48 @@ def test_tier_assignment_uses_calibration_only():
     assert tiers == {"a": "poor", "b": "medium", "c": "good"}
 
 
+def test_best_of_kappa_ppo_reference_checkpoint_survives_missing_artifact(artifact,tmp_path):
+    from rlharness.api import build_runner,runner_from_checkpoint
+    path,*_=artifact
+    copied=tmp_path/'reference';shutil.copytree(path,copied)
+    cfg=compose(['algorithm=best_of_kappa','env=inverted_pendulum','env.kwargs.max_episode_steps=4',
+        f'output_dir={tmp_path}/runs','algorithm.params.mode=collect',
+        f'algorithm.params.reference_ppo_artifact={copied}','algorithm.params.exploration_fraction=0',
+        'train.total_env_steps=16','algorithm.params.hidden=[8,8]','algorithm.params.critic_hidden=[8,8]',
+        'eval.episodes=1','eval.max_steps=4','logging.tensorboard=false'])
+    runner=build_runner(cfg).build();runner.train()
+    checkpoint=runner.run_dir/'checkpoints/final.pt'
+    obs=torch.zeros(2,4);g=torch.Generator().manual_seed(2)
+    expected=runner.reference.sample(obs,3,g)
+    offline_cfg=compose(['algorithm=best_of_kappa','env=inverted_pendulum','env.kwargs.max_episode_steps=4',
+        f'output_dir={tmp_path}/offline','algorithm.params.mode=offline',
+        f'algorithm.params.dataset_path={runner.run_dir}/dataset.npz',
+        f'algorithm.params.reference_ppo_artifact={copied}','algorithm.params.exploration_fraction=0',
+        'algorithm.params.actor_steps=2','algorithm.params.critic_steps=2','algorithm.params.fqe_samples=2',
+        'algorithm.params.candidate_pool=4','train.batch_size=4','algorithm.params.hidden=[8,8]',
+        'algorithm.params.critic_hidden=[8,8]','eval.episodes=1','eval.max_steps=4','logging.tensorboard=false'])
+    offline=build_runner(offline_cfg).build();result=offline.train()
+    assert result['env_transitions']==0 and result['gradient_steps']==4
+    offline_checkpoint=offline.run_dir/'checkpoints/final.pt'
+    shutil.rmtree(copied)
+    restored=runner_from_checkpoint(checkpoint,run_dir=tmp_path/'restored')
+    try:
+        assert torch.equal(expected,restored.reference.sample(obs,3,torch.Generator().manual_seed(2)))
+        episodes,_=restored.evaluate_frozen(1,95000,deterministic=True,max_steps=4)
+        assert len(episodes)==1
+    finally:restored.close();runner.close()
+    restored_offline=runner_from_checkpoint(offline_checkpoint,run_dir=tmp_path/'offline_restored')
+    try:
+        assert torch.equal(expected,restored_offline.teacher_reference.sample(obs,3,torch.Generator().manual_seed(2)))
+        episodes,_=restored_offline.evaluate_teacher(1,96000,kappa=2,max_steps=4)
+        assert len(episodes)==1
+    finally:restored_offline.close();offline.close()
+
+
 def test_ppo_baseline_records_native_and_center_policies_without_mutation(artifact, tmp_path):
-    from pgofp.config.compose import to_container
-    from pgofp.evaluation.prior_baseline import evaluate_prior
-    from pgofp.logging.logger import Logger
+    from rlharness.config.compose import to_container
+    from rlharness.evaluation.prior_baseline import evaluate_prior
+    from rlharness.logging.logger import Logger
 
     path, *_ = artifact
     before = load_prior_artifact(path).content_hash

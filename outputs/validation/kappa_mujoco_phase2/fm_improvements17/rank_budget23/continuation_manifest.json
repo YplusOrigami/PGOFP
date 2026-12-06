@@ -1,0 +1,7 @@
+{
+  "parent_step": 20000,
+  "parent_last_sha256": "e3a9537fe61802d046f070b3c12d34555259e632011362311ecb674e87d229af",
+  "parent_best_sha256": "7273e28e626e61ef6d11d6f84fe91f5d4266268f72c9089aacdba0c59e931f4c",
+  "inherits_actor_ema_adam_source_rng_and_previous_best": true,
+  "new_environment_steps": 0
+}

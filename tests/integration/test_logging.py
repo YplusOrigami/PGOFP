@@ -2,10 +2,10 @@ from pathlib import Path
 
 import pytest
 
-from pgofp.config.compose import compose, to_container
-from pgofp.core.types import MetricRecord
-from pgofp.logging.jsonl import read_jsonl, truncate_after_step
-from pgofp.logging.logger import Logger
+from rlharness.config.compose import compose, to_container
+from rlharness.core.types import MetricRecord
+from rlharness.logging.jsonl import read_jsonl, truncate_after_step
+from rlharness.logging.logger import Logger
 
 
 def _cfg(extra=()):
@@ -86,7 +86,7 @@ def test_truncated_final_line_after_crash_is_tolerated(tmp_path):
 
 
 def test_required_online_logging_fails_before_training_instead_of_degrading(tmp_path, monkeypatch):
-    from pgofp.core.exceptions import ConfigError
+    from rlharness.core.exceptions import ConfigError
 
     class Unavailable:
         error = "network unavailable"
@@ -98,7 +98,7 @@ def test_required_online_logging_fails_before_training_instead_of_degrading(tmp_
         def finish(self, code=0):
             pass
 
-    monkeypatch.setattr("pgofp.logging.logger.WandbSession", Unavailable)
+    monkeypatch.setattr("rlharness.logging.logger.WandbSession", Unavailable)
     cfg = _cfg(["logging=wandb_online", "logging.wandb.require_online=true"])
     with pytest.raises(ConfigError, match="No training was started"):
         Logger(tmp_path, cfg, to_container(cfg), "required-cloud")
@@ -118,7 +118,7 @@ def test_artifact_event_does_not_conflict_with_event_kind(tmp_path):
 def test_required_online_rejects_an_sdk_offline_run(tmp_path, monkeypatch):
     from types import SimpleNamespace
 
-    from pgofp.core.exceptions import ConfigError
+    from rlharness.core.exceptions import ConfigError
 
     class Offline:
         error = None
@@ -131,7 +131,7 @@ def test_required_online_rejects_an_sdk_offline_run(tmp_path, monkeypatch):
         def finish(self, code=0):
             pass
 
-    monkeypatch.setattr("pgofp.logging.logger.WandbSession", Offline)
+    monkeypatch.setattr("rlharness.logging.logger.WandbSession", Offline)
     cfg = _cfg(["logging=wandb_online", "logging.wandb.require_online=true"])
     with pytest.raises(ConfigError, match="online logging is required"):
         Logger(tmp_path, cfg, to_container(cfg), "required-cloud")
@@ -141,7 +141,7 @@ def test_direct_cloud_scalars_disable_tb_sync_and_preserve_duplicate_steps(tmp_p
     import sys
     from types import SimpleNamespace
 
-    from pgofp.logging.wandb import WandbSession
+    from rlharness.logging.wandb import WandbSession
 
     calls, rows, axes = [], [], []
     fake_run = SimpleNamespace(id="test", log=rows.append, define_metric=lambda *a, **kw: axes.append((a, kw)))
@@ -211,9 +211,9 @@ def test_broken_preinstalled_tensorflow_cannot_break_logging_or_preflight(tmp_pa
     fixed = run(
         "from pathlib import Path\n"
         "import numpy as np\n"
-        "from pgofp.config.compose import compose,to_container\n"
-        "from pgofp.logging.logger import Logger\n"
-        "from pgofp.core.types import MetricRecord\n"
+        "from rlharness.config.compose import compose,to_container\n"
+        "from rlharness.logging.logger import Logger\n"
+        "from rlharness.core.types import MetricRecord\n"
         "from tensorboard.backend.event_processing.event_accumulator import EventAccumulator\n"
         "cfg=compose(['env=toy','prior=gaussian','algorithm=gaussian_flame_m','logging=local'])\n"
         "logger=Logger(Path('run'),cfg,to_container(cfg),'tf-isolation')\n"
@@ -240,7 +240,7 @@ def test_broken_preinstalled_tensorflow_cannot_break_logging_or_preflight(tmp_pa
 def test_old_tensorboard_is_rejected_with_an_upgrade_instruction(tmp_path, monkeypatch):
     import importlib.metadata
 
-    from pgofp.logging.tensorboard import TensorBoardWriter
+    from rlharness.logging.tensorboard import TensorBoardWriter
 
     monkeypatch.setattr(importlib.metadata, "version", lambda name: "2.14.0")
     with pytest.raises(RuntimeError, match="install tensorboard>=2.18"):

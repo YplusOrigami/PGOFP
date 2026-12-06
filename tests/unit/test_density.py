@@ -4,12 +4,12 @@ import pytest
 import torch
 from torch import nn
 
-from pgofp.core.exceptions import NumericalError
-from pgofp.density import ContinuousInverseProxy, LocalMeanFlowProxy, check_finite
-from pgofp.math.action_transform import log_abs_det_tanh
-from pgofp.math.divergence import divergence_exact, divergence_hutchinson, rademacher_like
-from pgofp.priors.base import GaussianMixtureSource
-from pgofp.priors.gaussian import gaussian_source
+from rlharness.core.exceptions import NumericalError
+from rlharness.density import ContinuousInverseProxy, LocalMeanFlowProxy, check_finite
+from rlharness.math.action_transform import log_abs_det_tanh
+from rlharness.math.divergence import divergence_exact, divergence_hutchinson, rademacher_like
+from rlharness.priors.base import GaussianMixtureSource
+from rlharness.priors.gaussian import gaussian_source
 from tests.conftest import AffineField
 
 D64 = torch.float64

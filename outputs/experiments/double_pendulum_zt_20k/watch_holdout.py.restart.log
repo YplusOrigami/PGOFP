@@ -1,0 +1,44 @@
+replay_action_s2 9172.830222095668 1
+replay_action_s1 9178.943165986835 1
+[
+  {
+    "policy": "frozen_ppo",
+    "mean_return": 6664.075122468347,
+    "terminated": 15,
+    "episodes": 50
+  },
+  {
+    "policy": "replay_action_s0",
+    "mean_return": 9179.351910642075,
+    "terminated": 1,
+    "episodes": 50,
+    "paired_delta_vs_ppo": 2515.2767881737304,
+    "paired_episode_ci_95": [
+      1438.2001462526557,
+      3620.80274288625
+    ]
+  },
+  {
+    "policy": "replay_action_s1",
+    "mean_return": 9178.943165986835,
+    "terminated": 1,
+    "episodes": 50,
+    "paired_delta_vs_ppo": 2514.8680435184892,
+    "paired_episode_ci_95": [
+      1437.5360853157724,
+      3620.2800321295626
+    ]
+  },
+  {
+    "policy": "replay_action_s2",
+    "mean_return": 9172.830222095668,
+    "terminated": 1,
+    "episodes": 50,
+    "paired_delta_vs_ppo": 2508.7550996273226,
+    "paired_episode_ci_95": [
+      1431.098458446677,
+      3613.5077603240366
+    ]
+  }
+]
+

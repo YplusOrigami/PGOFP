@@ -7,8 +7,8 @@ import numpy as np
 import pytest
 import torch
 
-from pgofp.config.compose import compose
-from pgofp.training.runner import Runner
+from rlharness.config.compose import compose
+from rlharness.training.runner import Runner
 
 BASE = ["env=toy", "experiment=smoke", "train.total_env_steps=900", "train.learning_starts=200", "train.log_interval=300",
         "eval.interval=450", "eval.episodes=2", "checkpoint.interval=450", "algorithm.K_train=4", "network.actor_hidden=[32,32]",
@@ -53,9 +53,9 @@ def _toy_prior_cfg(tmp_path, extra=()):
 
 
 def _register_toy_controller():
-    from pgofp.controllers.base import BaseController
-    from pgofp.core.registry import CONTROLLERS
-    from pgofp.core.types import ControllerPrediction
+    from rlharness.controllers.base import BaseController
+    from rlharness.core.registry import CONTROLLERS
+    from rlharness.core.types import ControllerPrediction
 
     if "toy_p" in CONTROLLERS.names():
         return
@@ -71,16 +71,16 @@ def _register_toy_controller():
 
 def test_prior_source_trains_and_prior_params_are_frozen(tmp_path, monkeypatch):
     _register_toy_controller()
-    from pgofp.controllers import factory
+    from rlharness.controllers import factory
 
-    monkeypatch.setattr(factory, "_build_one", lambda ptype, c, spec, kw, ap, dist, seed: __import__("pgofp.core.registry", fromlist=["CONTROLLERS"]).CONTROLLERS.build("toy_p", c, spec))
+    monkeypatch.setattr(factory, "_build_one", lambda ptype, c, spec, kw, ap, dist, seed: __import__("rlharness.core.registry", fromlist=["CONTROLLERS"]).CONTROLLERS.build("toy_p", c, spec))
     cfg = compose(BASE + [f"output_dir={tmp_path}", "prior=gaussian", "algorithm=prior_flame_m", "source.kind=prior_mixture"])
     from omegaconf import OmegaConf
     OmegaConf.set_struct(cfg, False)
     cfg.prior.type = "toy_p"
     r = Runner.__new__(Runner)
     # use the standard validation-free path: build manually to inject the toy prior type
-    import pgofp.training.runner as runner_mod
+    import rlharness.training.runner as runner_mod
     monkeypatch.setattr(runner_mod, "validate_config", lambda c, check_artifacts=True: [])
     r = Runner(cfg).build()
     assert r.manager.n_prior == 1 and r.ctx_spec.n_prior == 1
@@ -108,7 +108,7 @@ def test_controller_only_runs_without_updates(tmp_path):
 
 
 def test_nan_stops_the_update_and_is_recorded(tmp_path, monkeypatch):
-    from pgofp.core.exceptions import NumericalError
+    from rlharness.core.exceptions import NumericalError
     r = Runner(_cfg(tmp_path, ["prior=gaussian", "algorithm=gaussian_flame_m"])).build()
     orig = r.agent.critic.forward
 

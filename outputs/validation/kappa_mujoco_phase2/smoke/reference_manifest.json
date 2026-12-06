@@ -1,0 +1,11 @@
+{
+  "snapshot_sha256": "098e92e607e4a63ce93136f96abae04c5e3834a9150bedb874f9fb418088e37f",
+  "artifact_hash": "8afbeb53c75a481d07a31577e456069aa830244905852678f01594fdf76652f6",
+  "source_schema": "pgofp.prior_artifact.v1",
+  "preexisting_pretraining_budget": {
+    "prior_pretrain_env_steps": 501760,
+    "prior_seed": 100,
+    "wall_time_sec": 1512.4613966941833
+  },
+  "original_artifact_not_rewritten": true
+}

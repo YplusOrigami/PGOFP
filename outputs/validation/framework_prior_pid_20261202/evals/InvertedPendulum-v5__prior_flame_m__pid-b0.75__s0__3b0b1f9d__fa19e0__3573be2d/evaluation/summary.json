@@ -1,0 +1,39 @@
+{
+  "checkpoint": "outputs/validation/framework_prior_pid_20261202/runs/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0/checkpoints/final.pt",
+  "algorithm": "prior_flame_m",
+  "env_transitions": 64,
+  "frozen_source_spec": {
+    "kind": "prior_mixture",
+    "beta": 0.75,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": 16.0,
+    "eval/return_std": 0.0,
+    "eval/length_mean": 16.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0,
+    "eval/action_saturation": 0.0,
+    "eval/action_smoothness": 0.45236479826271536
+  },
+  "representative_action_summary": {
+    "eval_representative/return_mean": 16.0,
+    "eval_representative/return_std": 0.0,
+    "eval_representative/length_mean": 16.0,
+    "eval_representative/failure_rate": 0.0,
+    "eval_representative/episodes": 2.0,
+    "eval_representative/action_saturation": 0.0,
+    "eval_representative/action_smoothness": 0.0017524006660096347
+  }
+}

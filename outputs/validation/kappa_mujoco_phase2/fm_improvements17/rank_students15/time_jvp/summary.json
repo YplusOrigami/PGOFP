@@ -1,0 +1,40 @@
+{
+  "objective": "time_jvp",
+  "steps": 20000,
+  "warmup_steps": 0,
+  "history": [
+    {
+      "step": 5000,
+      "loss": 0.09281831979751587,
+      "derivative_loss": 0.0,
+      "raw": 0.8828125,
+      "ema": 0.888671875
+    },
+    {
+      "step": 10000,
+      "loss": 0.028478849679231644,
+      "derivative_loss": 0.0,
+      "raw": 0.6669921875,
+      "ema": 0.7451171875
+    },
+    {
+      "step": 15000,
+      "loss": 0.03348333388566971,
+      "derivative_loss": 0.0,
+      "raw": 0.7744140625,
+      "ema": 0.728515625
+    },
+    {
+      "step": 20000,
+      "loss": 0.01579655520617962,
+      "derivative_loss": 0.0,
+      "raw": 0.6142578125,
+      "ema": 0.6640625
+    }
+  ],
+  "best_validation_worst": 0.6142578125,
+  "new_environment_steps": 0,
+  "original_time_jvp": true,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-05T13:35:14Z",
+  "validation_only": false,
+  "counts": {
+    "planned": 0,
+    "running": 0,
+    "completed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "interrupted": 0
+  },
+  "local": {
+    "all_passed": true,
+    "checks": [
+      {
+        "run_key": "walker2d_replay_action_beta1_150k_local_v1__walker2d__ppo__beta1__s0",
+        "ok": true,
+        "run_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/walker2d_replay_action_beta1_150k_local_v1/runs/walker2d_replay_action_beta1_150k_local_v1__walker2d__ppo__beta1__s0__beab4a",
+        "eval_records": 16,
+        "update_log_records": 146,
+        "wandb": null,
+        "record_audit": {
+          "ok": true,
+          "missing_files": [],
+          "missing_metrics": [],
+          "finite_metric_count": 93,
+          "conditional_metrics": {
+            "training_episode_returns": "Emitted when a training episode completes; no synthetic zero is written",
+            "discarded_metrics": "metrics_discarded.jsonl exists only after truncating a resumed run"
+          }
+        },
+        "prior_baseline_required": true,
+        "representative_eval_required": true
+      }
+    ]
+  },
+  "wandb_mode": "disabled",
+  "cloud": {
+    "skipped": true,
+    "reason": "WandB is disabled; all metrics remain local"
+  }
+}

@@ -6,16 +6,16 @@ import numpy as np
 import gymnasium as gym
 import mujoco
 from omegaconf import OmegaConf
-from pgofp.config.compose import compose
-from pgofp.envs.factory import make_pool
-from pgofp.controllers.factory import build_controllers
+from rlharness.config.compose import compose
+from rlharness.envs.factory import make_pool
+from rlharness.controllers.factory import build_controllers
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'outputs/controller_screening/inverted_double_pendulum_20261111'
 OUT.mkdir(parents=True,exist_ok=True)
 assert not (OUT/'protocol.json').exists(),'Existing assessment must not be overwritten'
 N=20;BASE=50000
 cfg=compose(['env=inverted_double_pendulum','prior=mpc','prior.controller_config=inverted_double_pendulum_mpc','logging=local','seed=0'])
 pool=make_pool(cfg,1,BASE,'screening');controllers,_=build_controllers(cfg,pool.spec,seed=0);pool.close();ctrl=controllers[0]
-protocol={'created_utc':datetime.now(timezone.utc).isoformat(),'env':cfg.env.id,'episodes_per_method':N,'environment_seed_range':[BASE,BASE+N-1],'controller_seed':0,'methods':['random','zero','mpc'],'no_learning':True,'max_steps':1000,'deployment_action_limit':.999,'gymnasium_version':gym.__version__,'mujoco_version':mujoco.__version__,'python':platform.python_version(),'controller':OmegaConf.to_container(cfg.prior.controller,resolve=True),'model_access':'public observation only; clipped velocities; independent planning model','cost':'environment distance+velocity penalty plus 10 per absorbing planned-fall step; no extra action penalty','source_sha256':{f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in ['src/pgofp/envs/mujoco/planning.py','src/pgofp/controllers/mpc.py','scripts/screen_double_pendulum_mpc.py']}}
+protocol={'created_utc':datetime.now(timezone.utc).isoformat(),'env':cfg.env.id,'episodes_per_method':N,'environment_seed_range':[BASE,BASE+N-1],'controller_seed':0,'methods':['random','zero','mpc'],'no_learning':True,'max_steps':1000,'deployment_action_limit':.999,'gymnasium_version':gym.__version__,'mujoco_version':mujoco.__version__,'python':platform.python_version(),'controller':OmegaConf.to_container(cfg.prior.controller,resolve=True),'model_access':'public observation only; clipped velocities; independent planning model','cost':'environment distance+velocity penalty plus 10 per absorbing planned-fall step; no extra action penalty','source_sha256':{f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in ['src/rlharness/envs/mujoco/planning.py','src/rlharness/controllers/mpc.py','scripts/screen_double_pendulum_mpc.py']}}
 (OUT/'protocol.json').write_text(json.dumps(protocol,indent=2));(OUT/'config_resolved.yaml').write_text(OmegaConf.to_yaml(cfg,resolve=True))
 results={};rng=np.random.default_rng(BASE)
 with (OUT/'episodes.jsonl').open('x',buffering=1) as log:

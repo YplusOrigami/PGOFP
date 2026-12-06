@@ -1,0 +1,26 @@
+{
+  "motivation": "remove conditional variation to isolate FM learnability from conditional-network capacity",
+  "training_only": true,
+  "bank_position": 0,
+  "train_index": 1251,
+  "kappa": 8,
+  "steps": 5000,
+  "batch": 2048,
+  "lr": 0.0003,
+  "noise_seed": 18017,
+  "spec": {
+    "obs_dim": 9,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "feature_mode": "state",
+    "kappa_features": "log_scale",
+    "anchor": true,
+    "initialization_seed": 17017
+  },
+  "label_bank_sha256": "8e43a98b1b0a650926fc54d7f7b276bc79649fef030b89cea6c50cc6ff3850c4",
+  "source_sha256": "3ca5e23233ca361986087139f72b9a590b000edee7258e9ff0fba2558588bfbe",
+  "original_distribution_gate_unchanged": true
+}

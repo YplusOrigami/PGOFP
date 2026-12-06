@@ -1,0 +1,10 @@
+FQE 100/500: Bellman=0.9671, Q=1.40
+FQE 200/500: Bellman=0.9581, Q=1.83
+FQE 300/500: Bellman=0.9474, Q=2.25
+FQE 400/500: Bellman=0.9404, Q=2.66
+FQE 500/500: Bellman=0.9322, Q=3.08
+MC probe 1/4: 720 simulation steps
+MC probe 2/4: 1440 simulation steps
+MC probe 3/4: 2160 simulation steps
+MC probe 4/4: 2880 simulation steps
+FQE qualification: False ranking None coverage 0.0

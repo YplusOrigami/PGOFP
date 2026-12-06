@@ -48,3 +48,35 @@ retry1 九组结束，7 完成、2 数值失败。β=0 最终随机评估 814.2�
 用户最终指定仅 MPC/PPO，不包含 PID。新矩阵 `double_pendulum_prior_beta_300k_v1`：InvertedDoublePendulum-v5，β0/.5/1，seeds0/1/2，共18 run，每run300k、默认CUDA、并发3；其余学习/评估/保存协议沿用30k批次，WandB disabled。优先复用上一轮seed100冻结PPO，缺失时在新目录独立制备。入口为根目录 launch_double_pendulum_300k.sh（**无参数启动正式训练**，--plan仅计划，--validate是隔离短验证）。正式计划存于 outputs/experiments/double_pendulum_prior_beta_300k_v1，仅有计划和解析配置，不应记为已启动或已完成实验。详情见[运行说明](double_pendulum_300k/运行说明.md)。
 
 本地隔离 CPU 短验证6/6完成、数值失败0、实际最大并发3，记录核验通过；目录 outputs/validation/double_pendulum_prior_beta_300k_v1_20261118_012350_dbb4ae。正式目录 validation_receipt.json 记录验证结果，不是训练 manifest。正式 PPO hash 仍为5e9e89068316fda9691be6aecb056bc006055d01dfba76af5c184016b227014b；300k正式训练未启动。
+
+### 300k服务器运行反馈与诊断工具（2026-11-18）
+
+以上“未启动”是本地准备时状态；用户随后在服务器启动。用户反馈计数为completed3/running3/planned12/failed0，当前PPO β=.5三seed约145k–155k、各9.74steps/s；update约89.8秒/1000步、collect约12.6秒。服务器CPU配额4核，affinity128；各进程约99%CPU。HAMI SM_LIMIT=0、显存限制20480m，实际约1.7GB使用，不能由面板GPU45%或瞬时GPU100%推断SM效率。当前服务器实时日志未同步到本地，以上为用户提供的观测，不是本地manifest状态。
+
+新增 scripts/profile_flow_update.py：暂停launcher后，从现有last+replay复制验证过的输入，在独立进程中比较1/2/3并发的固定更新吞吐，并单独导出CPU/CUDA trace；不做环境采样、不写正式checkpoint。只修改内存副本。原始权重/优化器/RNG/replay前后hash一致性及CPU真运行已测试。工具不自动终止/恢复服务器训练、不自动改变并发。步骤见[性能短测步骤](double_pendulum_300k/性能短测步骤.md)。
+
+### 倒立双摆 300k：PPO 子集返回与分析（2026-11-19）
+
+用户同步的数据提交为89fb80d；本地manifest更新时间2026-11-19T10:46:38Z，全矩阵completed6/failed3/running3/planned6，MPC尚未完成，仅分析PPO九个run。β0和β.5各三seed完成300k，β1三个在14403/14628/9930步Critic loss非有限退出，与30k同seed失败记录逐字段一致，不算额外独立seed。
+
+主评估十回合，seed间样本SD：β0最终1312.88±1508.11、250k–300k六点末段2017.35±2050.96、10k–300k归一化AUC1548.28±864.37；β.5分别2989.28±3165.54、3042.92±1786.00、2511.90±543.38。冻结PPO原生随机基线8433.07（十回合SD2780.49），三训练seed共享seed100的同一百万步先验，不是三份独立PPO baseline。
+
+β.5在30k均值487.10，100k升至7910.06，但110k已大幅回落；其三个seed的AUC均高于配对β0，终点仅两个优于β0。结论是先验混合有帮助迹象但当前实现长期不稳定，单纯加步数不能解释/解决全部问题，100k事后峰值不能当作稳定收敛或独立验证后的best成绩。代表动作与随机执行差距大，但前者仅五回合、最高权重源分量均值经Flow；β.5等权时选基础高斯latent0，不是PPO确定动作或策略均值。
+
+β.5每seed有两次episode_restart：s0/s1在150000/150001，s2在140000/140001；β0无恢复。早期回落发生在恢复前，但长程组间比较仍有恢复混杂。没有同步本批Flow checkpoint/replay，未重评策略；没有最终整批verification.json。本地仅交叉审计JSONL、manifest、eval summary、逐回合CSV和服务器tail/AUC汇总，未启动/续训/重试实验，未使用性能短测结果解释性能。
+
+人读报告及三图：[实验总结](../experiment_reports/double_pendulum_300k_ppo/实验总结.md)；agent接续：[PPO结果分析](double_pendulum_300k/PPO结果分析.md)。复算`scripts/summarize_double_pendulum_300k_ppo.py`，数据`outputs/analysis/double_pendulum_300k_ppo`。主曲线另存根目录`实验结果图/InvertedDoublePendulum-v5_PPO_300k.png`，不覆盖旧30k图。总实验目录尚属部分完成，未运行通用记录聚合器，避免把MPC多次运行目录误合并为完成样本。
+
+## 倒立双摆 MPC 200k 五β扫描（2026-11-23分析）
+
+数据提交8535a44，正式批次`double_pendulum_mpc_beta_sweep_200k_v1`，北京时间11-19 21:16:15至11-20 20:18:02，15run中14完成/1数值失败；每run200k、β0/.25/.5/.75/1、seeds0/1/2，实际最大并发3，平均2.887个活跃进程，整批23.03h。另一个`double_pendulum_prior_beta_200k_v1`为0完成/3中断/15计划，不混入统计。旧300k中的MPC仍非完成组。本地只离线分析，没有启动/续训/改训练配置。
+
+主随机评估十回合，组间±为seed样本SD。β0/.25/.5/.75的200k终点分别832.93±827.91、2171.85±1863.27、1097.24±1020.56、3393.32±4430.89；β1仅两个完成者4517.14±2919.82，seed2在144830步Critic loss非有限退出，不能把幸存者均值当完整三seed成绩。直接MPC619.24（回合SD299.59）；旧冻结PPO参考8433.07。
+
+共同区间10k–140k包含全部三seed，β1 AUC6255.88±1087.22，对β0的1588.32±461.03，三配对seed全部提高；纯MPC源有明显中前期学习收益，但未稳定保持。β.75终点均值较高主要由seed2拉高，仅1/3配对终点胜β0；β.25终点较好但三个fullAUC都低于β0。所有run无resume，公共高斯链路也反复高分后回落。
+
+β1/seed2在25k已出现熵proxy约1.43e12，26k loss约1.05e22，曾恢复后多次eval近9360；141k–144k再次出现密度/target/loss巨大增长后退出。熵/密度代理与soft target耦合为优先排查方向，但未确认因果触发点。只检查finite不足以判定训练健康。本次没有直接修改奖励或数值算法。
+
+本地审计十四个成功终点JSONL/manifest/eval summary/CSV一致、tail及AUC与服务器汇总一致；服务器verification仅数值失败run不通过。tail是170/180/190/200k四点，不是PPO300k报告的六点。训练collect/update记录约52.3/47.7%，与旧PPO窗口比例不同，非纯GPU时间。无Flow checkpoint/replay，未重评权重；运行89fb80d dirty，无完整源码差异。
+
+人读[实验总结](../experiment_reports/double_pendulum_mpc_200k/实验总结.md)，agent[实验记录](double_pendulum_mpc_200k/实验记录.md)。脚本`scripts/summarize_double_pendulum_mpc_200k.py`，派生数据`outputs/analysis/double_pendulum_mpc_200k`，三图在报告figures，主曲线另存根目录`实验结果图/InvertedDoublePendulum-v5_MPC_200k.png`。保留旧产物与此前未提交修改，未运行会混合历史尝试的通用总记录聚合器。

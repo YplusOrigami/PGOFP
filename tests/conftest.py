@@ -35,7 +35,7 @@ def affine_field():
 
 
 def make_ctx(B=4, d=2, M=1, obs=3, seed=0, valid=1.0, dtype=torch.float32):
-    from pgofp.core.types import ContextBatch
+    from rlharness.core.types import ContextBatch
 
     g = torch.Generator().manual_seed(seed)
     return ContextBatch(

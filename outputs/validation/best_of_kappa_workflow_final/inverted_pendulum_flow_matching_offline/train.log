@@ -1,0 +1,13 @@
+{
+  "outcome": "completed",
+  "env_transitions": 0,
+  "gradient_steps": 16,
+  "collection_steps": 0,
+  "selection_steps": 0,
+  "test_eval_steps": 8,
+  "rounds": 1,
+  "deploy_kappa": 2.0,
+  "reference_version": 1,
+  "wall_time_sec": 0.08040904998779297
+}
+run dir: outputs/validation/best_of_kappa_workflow_final/inverted_pendulum_flow_matching_offline/runs/InvertedPendulum-v5__best_of_kappa__flow_matching__s0__762c86aa__1e8d57

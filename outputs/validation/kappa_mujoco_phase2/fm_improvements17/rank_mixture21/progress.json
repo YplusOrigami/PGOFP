@@ -1,0 +1,28 @@
+{
+  "history": [
+    {
+      "step": 5000,
+      "negative_log_likelihood": 0.7908935546875,
+      "raw": 0.474609375,
+      "ema": 0.453125
+    },
+    {
+      "step": 10000,
+      "negative_log_likelihood": 0.8367763757705688,
+      "raw": 0.48046875,
+      "ema": 0.5146484375
+    },
+    {
+      "step": 15000,
+      "negative_log_likelihood": 0.786065936088562,
+      "raw": 0.54296875,
+      "ema": 0.5595703125
+    },
+    {
+      "step": 20000,
+      "negative_log_likelihood": 0.848831057548523,
+      "raw": 0.50390625,
+      "ema": 0.537109375
+    }
+  ]
+}

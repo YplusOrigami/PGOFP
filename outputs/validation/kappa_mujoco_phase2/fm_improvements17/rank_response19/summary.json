@@ -1,0 +1,37 @@
+{
+  "steps": 20000,
+  "history": [
+    {
+      "step": 5000,
+      "loss": 0.005589461885392666,
+      "derivative_loss": 0.0,
+      "raw": 0.484375,
+      "ema": 0.4619140625
+    },
+    {
+      "step": 10000,
+      "loss": 0.002196063520386815,
+      "derivative_loss": 0.0,
+      "raw": 0.431640625,
+      "ema": 0.421875
+    },
+    {
+      "step": 15000,
+      "loss": 0.001595300156623125,
+      "derivative_loss": 0.0,
+      "raw": 0.4140625,
+      "ema": 0.44140625
+    },
+    {
+      "step": 20000,
+      "loss": 0.0012756392825394869,
+      "derivative_loss": 0.0,
+      "raw": 0.52734375,
+      "ema": 0.5078125
+    }
+  ],
+  "best_validation_worst": 0.4140625,
+  "new_environment_steps": 0,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

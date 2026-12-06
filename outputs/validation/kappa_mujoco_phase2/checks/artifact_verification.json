@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_and_artifact_hashes_match": true,
+  "original_priors_unchanged": true,
+  "trajectory_splits_disjoint": true,
+  "probes_validation_only": true,
+  "unqualified_actor_gate_returncode": 2,
+  "unqualified_actor_gate_message": "Stopped at validation gate: FQE ranking qualification must pass before scientific actor training\n",
+  "formal_actor_checkpoints_absent": true,
+  "formal_test_unused": true
+}

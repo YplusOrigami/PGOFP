@@ -1,0 +1,36 @@
+{
+  "checkpoint": "outputs/validation/best_of_kappa_workflow/inverted_pendulum_flow_matching_offline/runs/InvertedPendulum-v5__best_of_kappa__flow_matching__s0__dd0b8fc4__36379a/checkpoints/final.pt",
+  "algorithm": "best_of_kappa",
+  "env_transitions": 0,
+  "frozen_source_spec": {
+    "kind": "gaussian",
+    "beta": 0.0,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": 4.0,
+    "eval/return_std": 0.0,
+    "eval/length_mean": 5.0,
+    "eval/failure_rate": 1.0,
+    "eval/episodes": 2.0
+  },
+  "kappa": null,
+  "representative_action_summary": {
+    "eval_representative/return_mean": 8.0,
+    "eval_representative/return_std": 0.0,
+    "eval_representative/length_mean": 8.0,
+    "eval_representative/failure_rate": 0.0,
+    "eval_representative/episodes": 2.0
+  }
+}

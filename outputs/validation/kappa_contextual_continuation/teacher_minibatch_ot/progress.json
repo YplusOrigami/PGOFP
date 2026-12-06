@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "step": 2500,
+      "loss": 0.013064280152320862,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.013064280152320862,
+      "raw": 0.0584150597357343,
+      "ema": 0.05458430529762226
+    },
+    {
+      "step": 5000,
+      "loss": 0.012962105683982372,
+      "actor/boundary_clip_fraction": 0.0023437500931322575,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.012962105683982372,
+      "raw": 0.07094268178537289,
+      "ema": 0.054364264883574376
+    },
+    {
+      "step": 7500,
+      "loss": 0.013870264403522015,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.013870264403522015,
+      "raw": 0.05538768782018488,
+      "ema": 0.057225300544107904
+    },
+    {
+      "step": 10000,
+      "loss": 0.00968129001557827,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.00968129001557827,
+      "raw": 0.053963472038065285,
+      "ema": 0.05639341951177712
+    }
+  ],
+  "elapsed": 78.79084633299499
+}

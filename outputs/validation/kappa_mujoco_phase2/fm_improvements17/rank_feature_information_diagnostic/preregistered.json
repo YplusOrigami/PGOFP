@@ -1,0 +1,34 @@
+{
+  "motivation": "decode rank features by fixed quadrature with no trained neural generator; distinguish representation resolution/smoothing from network optimization",
+  "time": "2026-12-04T11:59:21.012313+08:00",
+  "query_points": [
+    129,
+    513
+  ],
+  "rank_key_points": 2049,
+  "relative_temperature": 0.003,
+  "decoder": "linear rank interpolation to 4097 action nodes, Gaussian-mass weighted rank^(kappa-1), continuous inverse in reference-CDF coordinates",
+  "diagnostic_only": true,
+  "not_an_FM_or_student_qualification": true,
+  "new_environment_steps": 0,
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/protocol.json": "ce19e91f809d456fa3c8bc70966cd2bdf59aec2f28fe9c2bd801f8879ce22295",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f"
+  },
+  "sources": {
+    "scripts/improve_kappa_fm.py": "85d4a9cb6848cf669d62c4c8de97cf86d05ce8f09dcb84b1eb4eb3763aa05360",
+    "src/rlharness/experiments/kappa_fm_improvements.py": "d2bce76da4a3a96fcdb48c0b20666a05dea90af57f96c14ddbc767aacdd08b6a",
+    "src/rlharness/experiments/kappa_mujoco_actor.py": "a8420519ed0ae228cb2195a350e0f9a3b99a79e892c0b49bca90fd687fa9be21",
+    "src/rlharness/experiments/kappa_reference_coordinates.py": "da959e3c0764e4307097e705cc61bbbff15615514ec599634c03d5d5e390c47e",
+    "src/rlharness/algorithms/best_of_kappa/policy.py": "89fc4f9770f91e36965710183729dcb6cec69893cd29aaefcad09d61a599c6a7",
+    "src/rlharness/experiments/kappa_affine_fm.py": "543de8c1c2d6e481f4db09df8ef37408517e4fbe5cd36b528a94732a017ae4c7",
+    "tests/unit/test_kappa_affine_fm.py": "8c1d9909168df02888b72979b46e78d4c7bf4e8c8fb7659da2767f989074580e",
+    "src/rlharness/experiments/kappa_film_net.py": "f160681f52cc62c41e5cbcaf867e71aad5a90758e498570425e414f995e96a82",
+    "tests/unit/test_kappa_film_net.py": "f79a16e068cf259a6e9ba2b9ec60ea61ebf93e8b5197fa1caaf14bc509523deb",
+    "tests/unit/test_kappa_fm_resume.py": "f9d2c392e43392247379658056de7815bb9ab5637ab5630c312450e0602317ac",
+    "tests/unit/test_kappa_fm_improvements.py": "7c7aefdd9ee1128856023ca15a021a6e60ef89b34a105dd356ef10656e238b2a",
+    "scripts/diagnose_kappa_rank_features.py": "5b1cb6bdd8adc90826994659182d5ffd7ecbc75506f546c4a280b3ce29b2289b"
+  }
+}

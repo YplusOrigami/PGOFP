@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-03T06:00:20.986456+00:00",
+  "registered_inputs_and_training_sources_unchanged": true,
+  "original_checkpoints_unchanged": true,
+  "ppo_normalization_unchanged": true,
+  "fixed_train_statistics_preserved": true,
+  "new_updates": 50000,
+  "additional_environment_steps": 0,
+  "full_regression_passed": 308,
+  "unqualified_actor_gate_returncode": 2,
+  "formal_actor_artifacts_absent": true,
+  "final_test_unused": true,
+  "result_sha256": "9e4875a43ebd99731da754cbd3cfd29ede94560458bcb006db26cc542578a62c",
+  "comparison_sha256": "4a3611d7d4419daf509c5cbfdc5774ed49401522a3e58b21b50a8f7d5318157f",
+  "analysis_source_sha256": "d7407b1c46ea591dbaa7139c7c1ffa64a04c3278755415c32c29cc03249ab877",
+  "documentation_sha256": "775de4a5904c3b6c88656927a7b69178ffe082624d263edfcb78bd0bb833b402"
+}

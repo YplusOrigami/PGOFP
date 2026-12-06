@@ -1,0 +1,315 @@
+{
+  "env_id": "InvertedDoublePendulum-v5",
+  "prior_type": "ppo",
+  "beta": 1.0,
+  "flow_seed": 2,
+  "checkpoint_step": 0,
+  "eval_seed_base": 10000,
+  "policy_rng_seed": 2884281698,
+  "episodes": 10,
+  "max_steps": null,
+  "smoke": false,
+  "prior_config": {
+    "type": "ppo",
+    "controller_config": null,
+    "controller": {},
+    "artifact_path": "/Volumes/T7/projects/PGOFP/artifacts/priors/mujoco_prior_beta_30k_v1/inverted_double_pendulum_ppo_seed100/stage_1000000",
+    "distribution": "native",
+    "components": [],
+    "fallback": "gaussian",
+    "model_access": "observation_model",
+    "cache_in_replay": true
+  },
+  "primary_policy": "native_stochastic",
+  "controller_versions": [
+    "ppo:5e9e89068316:native"
+  ],
+  "prior_eval": {
+    "summary": {
+      "prior_eval/return_mean": 8433.072657511679,
+      "prior_eval/return_std": 2780.4944667497484,
+      "prior_eval/length_mean": 901.1,
+      "prior_eval/failure_rate": 0.1,
+      "prior_eval/episodes": 10.0,
+      "prior_eval/action_saturation": 0.0,
+      "prior_eval/action_smoothness": 0.05143962983747631
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 9359.944227903265,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.035827158555109706,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.05022088554687798
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 9359.936936215476,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.034365646353968465,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04509747849078849
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 9359.929247179583,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03475338219031873,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04465155437355861
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 91.5892586242814,
+        "length": 11,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.19385761469602586,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0456590840423649
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 9359.935262763429,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03578221815370454,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04393046966288239
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 9359.815703093733,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03644499091718866,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04434349708026275
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 9359.922076518966,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03626037414001116,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04348209087038413
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 9359.796403586732,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03610172055587273,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04877056798432022
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 9359.927467717354,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03545597043562889,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0718607505550608
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 9359.929991513976,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.03554722237693438,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.05132376548135653
+        }
+      }
+    ]
+  },
+  "prior_eval_deterministic": {
+    "summary": {
+      "prior_eval_deterministic/return_mean": 8433.123892935117,
+      "prior_eval_deterministic/return_std": 2780.498965120213,
+      "prior_eval_deterministic/length_mean": 901.1,
+      "prior_eval_deterministic/failure_rate": 0.1,
+      "prior_eval_deterministic/episodes": 10.0,
+      "prior_eval_deterministic/action_saturation": 0.0,
+      "prior_eval_deterministic/action_smoothness": 0.0200247924048816
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 9359.996853485914,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.00018180102507632274,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04979585425462574
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 9359.989943677816,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.00036959506675472356,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.044866613927297294
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 9359.979670024351,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.00032388952220915943,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04353712371084839
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 91.6269989046061,
+        "length": 11,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.1952426478266716,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04421972500329668
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 9359.988174065518,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.000216722072908996,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04309479024959728
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 9359.86779690509,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.001786714123556851,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.04317487351363525
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 9359.974822988406,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.0007841995162949958,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.043778451916296035
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 9359.851951206861,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.0007836360385193041,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.044844252697657794
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 9359.981104499475,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 7.100352425234498e-05,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.048216640308965
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 9359.981613593127,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.0,
+          "action_smoothness": 0.0004877153325716856,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.051247828640043736
+        }
+      }
+    ]
+  },
+  "wall_time_sec": 2.3840373750426807,
+  "attempt_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/double_pendulum_zt_20k/runs/replay_action_s2/evaluation/prior_baseline/attempt_c7d870f9"
+}

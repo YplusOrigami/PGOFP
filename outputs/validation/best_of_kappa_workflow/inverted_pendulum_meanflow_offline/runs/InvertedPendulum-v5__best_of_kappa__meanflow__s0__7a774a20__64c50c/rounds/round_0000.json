@@ -1,0 +1,57 @@
+{
+  "round": 0,
+  "reference_version": 0,
+  "reference_exec_kappa": 1.0,
+  "reference_exploration": 0.0,
+  "normalizer_version": 1,
+  "train_transitions": 52,
+  "validation_transitions": 12,
+  "candidate_pool": 4,
+  "strengths": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "mode": "offline",
+  "heldout_fqe_mse": 0.980975866317749,
+  "distribution_diagnostics": {
+    "1.0": {
+      "score_cdf_ks_mean": 0.14453125,
+      "generated_q_mean": -0.17841318249702454,
+      "reference_q_mean": -0.17772707343101501,
+      "action_marginal_w1": 0.0811406821012497,
+      "generated_action_spread": 0.40089547634124756,
+      "nfe": 1,
+      "critic_calls_at_deployment": 0
+    },
+    "2.0": {
+      "score_cdf_ks_mean": 0.3816413879394531,
+      "generated_q_mean": -0.1792127788066864,
+      "reference_q_mean": -0.17772707343101501,
+      "action_marginal_w1": 0.3683288097381592,
+      "generated_action_spread": 0.4268578886985779,
+      "nfe": 1,
+      "critic_calls_at_deployment": 0
+    },
+    "4.0": {
+      "score_cdf_ks_mean": 0.528993834508583,
+      "generated_q_mean": -0.1795506328344345,
+      "reference_q_mean": -0.17772707343101501,
+      "action_marginal_w1": 0.532870352268219,
+      "generated_action_spread": 0.3895708918571472,
+      "nfe": 1,
+      "critic_calls_at_deployment": 0
+    }
+  },
+  "selection": {
+    "mode": "fixed",
+    "old_reference_version": 0,
+    "old_exec_kappa": 1.0,
+    "accepted": true,
+    "selected_kappa": 2.0
+  },
+  "env_transitions": 0,
+  "policy_versions_in_replay": {
+    "0": 64
+  }
+}

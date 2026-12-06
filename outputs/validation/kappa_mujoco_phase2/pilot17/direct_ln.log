@@ -1,0 +1,16 @@
+Direct teacher fqe_residual_ln return 8006.366774510754 paired gain 896.5183499904078
+Traceback (most recent call last):
+  File "/Volumes/T7/projects/PGOFP/scripts/run_kappa_mujoco_phase2.py", line 386, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Volumes/T7/projects/PGOFP/scripts/run_kappa_mujoco_phase2.py", line 375, in main
+    result = report(args.root)
+             ^^^^^^^^^^^^^^^^^
+  File "/Volumes/T7/projects/PGOFP/scripts/run_kappa_mujoco_phase2.py", line 281, in report
+    path.stem: json.loads(path.read_text())
+                          ^^^^^^^^^^^^^^^^
+  File "/Users/wuaijia/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte

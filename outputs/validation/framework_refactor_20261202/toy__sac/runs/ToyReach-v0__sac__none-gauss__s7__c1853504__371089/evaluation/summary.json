@@ -1,0 +1,16 @@
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 14,
+  "wall_time_sec": 0.07221722602844238,
+  "best_eval_return": -19.588922618655488,
+  "final_eval": {
+    "eval/return_mean": -21.782289661467075,
+    "eval/return_std": 1.1880296096205711,
+    "eval/length_mean": 20.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0,
+    "eval/action_saturation": 0.0,
+    "eval/action_smoothness": 0.8293406912370732
+  }
+}

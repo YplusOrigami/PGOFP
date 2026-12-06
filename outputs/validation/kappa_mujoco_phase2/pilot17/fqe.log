@@ -1,0 +1,21 @@
+FQE 5000/20000: Bellman=52.1607, Q=199.90
+FQE 10000/20000: Bellman=33.7837, Q=355.54
+FQE 15000/20000: Bellman=39.1122, Q=474.43
+FQE 20000/20000: Bellman=103.1443, Q=562.13
+MC probe 1/16: 846 simulation steps
+MC probe 2/16: 1492 simulation steps
+MC probe 3/16: 1556 simulation steps
+MC probe 4/16: 2019 simulation steps
+MC probe 5/16: 2147 simulation steps
+MC probe 6/16: 2467 simulation steps
+MC probe 7/16: 2664 simulation steps
+MC probe 8/16: 2856 simulation steps
+MC probe 9/16: 34856 simulation steps
+MC probe 10/16: 66856 simulation steps
+MC probe 11/16: 98856 simulation steps
+MC probe 12/16: 130856 simulation steps
+MC probe 13/16: 162856 simulation steps
+MC probe 14/16: 194856 simulation steps
+MC probe 15/16: 226856 simulation steps
+MC probe 16/16: 258856 simulation steps
+FQE qualification: False ranking 0.41875 coverage 0.7142857142857143

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-03T10:47:33.323175+00:00",
+  "preregistered_inputs_and_sources_unchanged": true,
+  "parent_training_artifacts_unchanged": true,
+  "episode_seeds_aligned_and_complete": true,
+  "shared_reference_and_baseline_cache_verified": true,
+  "paired_statistics_recomputed_exactly": true,
+  "runtime_matches_inherited_evaluation": true,
+  "new_environment_steps": 34250,
+  "inherited_environment_steps_not_repeated": 32316,
+  "new_training_updates": 0,
+  "ranking_gates_unchanged_and_failed": true,
+  "unqualified_scientific_actor_guard_stopped_both_arms": true,
+  "final_test_unused": true,
+  "full_regression_passed": 316,
+  "results_sha256": "5f86293d914a2357b05f0f9b73b5bc5108169d2f14bd46011935bc06a0610813",
+  "documentation_sha256": "2a4a12bcb4254beeadbfdaca19e6097946652c33c9b772f916b54977fe3396dc",
+  "preregistration_sha256": "8ce27b550860c6283e9452d99a41d7ca345646eeae9967cd16dd14ddb0f95bee"
+}

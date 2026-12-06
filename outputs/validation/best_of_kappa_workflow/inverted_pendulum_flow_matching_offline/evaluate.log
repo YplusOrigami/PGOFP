@@ -1,0 +1,8 @@
+{
+  "eval/return_mean": 4.0,
+  "eval/return_std": 0.0,
+  "eval/length_mean": 5.0,
+  "eval/failure_rate": 1.0,
+  "eval/episodes": 2.0
+}
+episode table: outputs/validation/best_of_kappa_workflow/inverted_pendulum_flow_matching_offline/evals/InvertedPendulum-v5__best_of_kappa__flow_matching__s0__dd0b8fc4__36379a__84f86452/evaluation/episodes.csv

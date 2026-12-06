@@ -1,0 +1,52 @@
+[
+  {
+    "model": "Teacher",
+    "batch_size": 1,
+    "nfe": 128,
+    "median_ms": 4.7621455,
+    "mean_ms": 4.76874326,
+    "p95_ms": 4.83233545,
+    "repetitions": 100,
+    "warmup": 20
+  },
+  {
+    "model": "Previous student 17",
+    "batch_size": 1,
+    "nfe": 1,
+    "median_ms": 0.053959,
+    "mean_ms": 0.05453780999999999,
+    "p95_ms": 0.0577771,
+    "repetitions": 100,
+    "warmup": 20
+  },
+  {
+    "model": "Student 17",
+    "batch_size": 1,
+    "nfe": 1,
+    "median_ms": 0.058208,
+    "mean_ms": 0.058438699999999996,
+    "p95_ms": 0.0599274,
+    "repetitions": 100,
+    "warmup": 20
+  },
+  {
+    "model": "Student 29",
+    "batch_size": 1,
+    "nfe": 1,
+    "median_ms": 0.058292,
+    "mean_ms": 0.05853204999999999,
+    "p95_ms": 0.06142325,
+    "repetitions": 100,
+    "warmup": 20
+  },
+  {
+    "model": "Student 43",
+    "batch_size": 1,
+    "nfe": 1,
+    "median_ms": 0.058042,
+    "mean_ms": 0.05951372,
+    "p95_ms": 0.0694503,
+    "repetitions": 100,
+    "warmup": 20
+  }
+]

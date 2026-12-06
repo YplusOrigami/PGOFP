@@ -1,0 +1,29 @@
+{
+  "time": "2026-12-04T13:56:57.580574+08:00",
+  "rows": [
+    {
+      "method": "endpoint",
+      "checkpoint_sha256": "3845d1c0c6cfb89229de4973d60258db56fbe7e75d0d9c16b86e45b4d296db02",
+      "cache_teacher_and_encoder_verified": true
+    },
+    {
+      "method": "sobolev",
+      "checkpoint_sha256": "61405a5e0cdae23f4692802c4f3684a5b92a11344ea64dd58d824909ed1bccc0",
+      "cache_teacher_and_encoder_verified": true
+    },
+    {
+      "method": "time_jvp",
+      "checkpoint_sha256": "0b780874df75eed9ffe188b1b55fd203f834a9f596cfba5cfb9fa53e34a687cc",
+      "cache_teacher_and_encoder_verified": true
+    }
+  ],
+  "regression_passed": 361,
+  "slow_deselected": 2,
+  "source_rng_matched_across_objectives": true,
+  "source_and_input_hashes_verified": true,
+  "cache_sha256": "64c9cd350aa78f5e8a1cb808dcc8e38bf8af8525867537a52308644684881c38",
+  "report_code_sha256": "7ff11c36ac8a2f0b405cd89ba7286623dc291c2286a2a7cf5209ebacb35c9193",
+  "original_fm_branch_unchanged": true,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

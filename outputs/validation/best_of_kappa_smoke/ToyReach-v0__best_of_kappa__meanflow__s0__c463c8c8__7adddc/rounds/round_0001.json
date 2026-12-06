@@ -1,0 +1,29 @@
+{
+  "round": 1,
+  "reference_version": 1,
+  "reference_exec_kappa": 2.0,
+  "reference_exploration": 0.05,
+  "normalizer_version": 48,
+  "train_transitions": 28,
+  "validation_transitions": 20,
+  "candidate_pool": 4,
+  "strengths": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "mode": "online",
+  "heldout_fqe_mse": 1.1050314903259277,
+  "selection": {
+    "mode": "fixed",
+    "old_reference_version": 1,
+    "old_exec_kappa": 2.0,
+    "accepted": true,
+    "selected_kappa": 2.0
+  },
+  "env_transitions": 48,
+  "policy_versions_in_replay": {
+    "0": 24,
+    "1": 24
+  }
+}

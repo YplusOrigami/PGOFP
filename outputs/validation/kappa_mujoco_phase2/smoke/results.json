@@ -1,0 +1,388 @@
+{
+  "protocol": {
+    "kind": "mujoco_phase2_smoke",
+    "env_id": "InvertedPendulum-v5",
+    "seed": 17,
+    "reference_artifact": "artifacts/priors/mujoco_prior_beta_30k_v1/attempts/inverted_pendulum_e7c44a41/inverted_pendulum_ppo_seed100/stage_500000",
+    "reference_hash": "8afbeb53c75a481d07a31577e456069aa830244905852678f01594fdf76652f6",
+    "exploration": 0,
+    "data_steps": 5000,
+    "collection_episode_cap": 200,
+    "train_kappas": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "evaluation_kappas": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "deploy_kappa": 4,
+    "gamma": 0.99,
+    "target_tau": 0.005,
+    "fqe_samples": 8,
+    "fqe_hidden": [
+      256,
+      256
+    ],
+    "fqe_lr": 0.0003,
+    "fqe_steps": 500,
+    "fqe_max_steps": 500,
+    "fqe_batch": 256,
+    "actor_hidden": [
+      128,
+      128,
+      128
+    ],
+    "probe_states": 4,
+    "probe_actions": 4,
+    "probe_repeats": 3,
+    "probe_horizon": 30,
+    "rank_accuracy_gate": 0.7,
+    "reliable_pair_coverage_gate": 0.1,
+    "scientific_acceptance": false,
+    "pilot_not_formal_independent_pipeline": true,
+    "reference_prior_seed": 100,
+    "fm_steps": 500,
+    "student_steps": 200,
+    "fm_state_bank": 16,
+    "label_bank": 256,
+    "student_noise_cache": 16,
+    "normalization": "train split only; PPO retains its own normalizer",
+    "evaluation_seeds": {
+      "calibration": 1700000,
+      "direct_validation": 1800000,
+      "final_test": 1900000
+    },
+    "selection": "Offline Bellman residual first; simulator-assisted validation gates. Final test seeds are not used for tuning.",
+    "counting": "Pretraining, collection, simulator diagnostics and policy evaluation are reported separately."
+  },
+  "data": {
+    "steps": 5000,
+    "trajectories": 25,
+    "episode_cap": 200,
+    "dataset_sha256": "22e34886deec46b7f2c67d994ea4242fdefbdf02fb26fa2602996241a1e83d81",
+    "split_transitions": {
+      "validation": 400,
+      "test": 400,
+      "train": 4200
+    },
+    "split_trajectories": {
+      "validation": [
+        7,
+        10
+      ],
+      "test": [
+        4,
+        20
+      ],
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "state_signature": 16383,
+    "normalizer_fit_split": "train_only"
+  },
+  "calibration": null,
+  "fqe_trials": [
+    {
+      "trial": "fqe",
+      "qualification": {
+        "states": 4,
+        "rows": [
+          {
+            "index": 2045,
+            "reliable_pairs": 0,
+            "correct_pairs": 0,
+            "spearman": null,
+            "selected_action_mc_regret": 0.0,
+            "score_span": 0.021336078643798828,
+            "mc_value_span": 0.0,
+            "critic_disagreement": 0.04316890239715576
+          },
+          {
+            "index": 2001,
+            "reliable_pairs": 0,
+            "correct_pairs": 0,
+            "spearman": null,
+            "selected_action_mc_regret": 0.0,
+            "score_span": 0.028787851333618164,
+            "mc_value_span": 0.0,
+            "critic_disagreement": 0.03117060661315918
+          },
+          {
+            "index": 2066,
+            "reliable_pairs": 0,
+            "correct_pairs": 0,
+            "spearman": null,
+            "selected_action_mc_regret": 0.0,
+            "score_span": 0.017549514770507812,
+            "mc_value_span": 0.0,
+            "critic_disagreement": 0.012018382549285889
+          },
+          {
+            "index": 2028,
+            "reliable_pairs": 0,
+            "correct_pairs": 0,
+            "spearman": null,
+            "selected_action_mc_regret": 0.0,
+            "score_span": 0.0026230812072753906,
+            "mc_value_span": 0.0,
+            "critic_disagreement": 0.0024917125701904297
+          }
+        ],
+        "reliable_pairs": 0,
+        "all_pairs": 24,
+        "reliable_pair_coverage": 0.0,
+        "reliable_pair_accuracy": null,
+        "value_rmse": 42.22840809652216,
+        "predicted_q_mean": 3.055964231491089,
+        "mc_q_mean": 45.284335760923845,
+        "mc_method": "paired common-random-number rollouts; two-sided 95% Student-t intervals; near-ties excluded with coverage reported",
+        "passed": false,
+        "scientific_acceptance": false,
+        "critic_checkpoint_sha256": "5b5dc54a673fb89edc477df84c94e3ce2dc08782339c0d70a64e7c389da7a5a5",
+        "best_step": 500,
+        "mc_environment_steps": 2880,
+        "ranking_gate": 0.7,
+        "coverage_gate": 0.1
+      },
+      "training": {
+        "steps": 500,
+        "best_step": 500,
+        "best_validation_bellman_mse": 0.9321548938751221,
+        "history": [
+          {
+            "step": 100,
+            "train_loss": 0.0076523274183273315,
+            "validation_bellman_mse": 0.967059850692749,
+            "q_mean": 1.3999618291854858,
+            "critic_disagreement": 0.011440575122833252
+          },
+          {
+            "step": 200,
+            "train_loss": 0.008960697799921036,
+            "validation_bellman_mse": 0.9581149816513062,
+            "q_mean": 1.8279472589492798,
+            "critic_disagreement": 0.010538389906287193
+          },
+          {
+            "step": 300,
+            "train_loss": 0.003742376109585166,
+            "validation_bellman_mse": 0.9473510980606079,
+            "q_mean": 2.2479350566864014,
+            "critic_disagreement": 0.01134614460170269
+          },
+          {
+            "step": 400,
+            "train_loss": 0.0023963244166225195,
+            "validation_bellman_mse": 0.9404242038726807,
+            "q_mean": 2.6552822589874268,
+            "critic_disagreement": 0.009427760727703571
+          },
+          {
+            "step": 500,
+            "train_loss": 0.00190075789578259,
+            "validation_bellman_mse": 0.9321548938751221,
+            "q_mean": 3.0759332180023193,
+            "critic_disagreement": 0.008802343159914017
+          }
+        ],
+        "training_environment_steps": 0,
+        "seconds_this_session": 3.9573027919977903
+      }
+    }
+  ],
+  "direct_validation": {},
+  "smoke_actor_chain": {
+    "models": {
+      "fm": {
+        "rows": [
+          {
+            "seed": 1750000,
+            "return": 25.0,
+            "discounted_return": 22.217864060085315,
+            "length": 26,
+            "terminated": true,
+            "truncated": false,
+            "externally_capped": false
+          },
+          {
+            "seed": 1750001,
+            "return": 28.0,
+            "discounted_return": 24.52807127963672,
+            "length": 29,
+            "terminated": true,
+            "truncated": false,
+            "externally_capped": false
+          }
+        ],
+        "return_mean": 26.5,
+        "return_std": 2.1213203435596424,
+        "length_mean": 27.5,
+        "failure_rate": 1.0,
+        "steps": 55,
+        "episodes": 2,
+        "cap": 50,
+        "gamma": 0.99
+      },
+      "student_endpoint": {
+        "rows": [
+          {
+            "seed": 1750000,
+            "return": 13.0,
+            "discounted_return": 12.247897700103202,
+            "length": 14,
+            "terminated": true,
+            "truncated": false,
+            "externally_capped": false
+          },
+          {
+            "seed": 1750001,
+            "return": 14.0,
+            "discounted_return": 13.12541872310217,
+            "length": 15,
+            "terminated": true,
+            "truncated": false,
+            "externally_capped": false
+          }
+        ],
+        "return_mean": 13.5,
+        "return_std": 0.7071067811865476,
+        "length_mean": 14.5,
+        "failure_rate": 1.0,
+        "steps": 29,
+        "episodes": 2,
+        "cap": 50,
+        "gamma": 0.99
+      },
+      "student_sobolev": {
+        "rows": [
+          {
+            "seed": 1750000,
+            "return": 14.0,
+            "discounted_return": 13.12541872310217,
+            "length": 15,
+            "terminated": true,
+            "truncated": false,
+            "externally_capped": false
+          },
+          {
+            "seed": 1750001,
+            "return": 15.0,
+            "discounted_return": 13.994164535871148,
+            "length": 16,
+            "terminated": true,
+            "truncated": false,
+            "externally_capped": false
+          }
+        ],
+        "return_mean": 14.5,
+        "return_std": 0.7071067811865476,
+        "length_mean": 15.5,
+        "failure_rate": 1.0,
+        "steps": 31,
+        "episodes": 2,
+        "cap": 50,
+        "gamma": 0.99
+      }
+    },
+    "smoke_only": true,
+    "scientific_claim": false,
+    "training_environment_steps": 0
+  },
+  "actor_validation": null,
+  "reference_provenance": {
+    "snapshot_sha256": "098e92e607e4a63ce93136f96abae04c5e3834a9150bedb874f9fb418088e37f",
+    "artifact_hash": "8afbeb53c75a481d07a31577e456069aa830244905852678f01594fdf76652f6",
+    "source_schema": "pgofp.prior_artifact.v1",
+    "preexisting_pretraining_budget": {
+      "prior_pretrain_env_steps": 501760,
+      "prior_seed": 100,
+      "wall_time_sec": 1512.4613966941833
+    },
+    "original_artifact_not_rewritten": true
+  },
+  "fqe_qualified": false,
+  "scientific_stage_passed": false,
+  "status": "smoke_complete",
+  "formal_independent_runs": 0,
+  "final_test_split_used": false,
+  "ledger": {
+    "collection_steps": 5000,
+    "calibration_steps": 0,
+    "mc_validation_steps": 2880,
+    "mc_tail_validation_steps": 0,
+    "direct_policy_validation_steps": 0,
+    "smoke_policy_evaluation_steps": 115,
+    "actor_policy_validation_steps": 0,
+    "fm_teacher_validation_steps": 0,
+    "offline_gradient_training_environment_steps": 0,
+    "final_test_steps": 0
+  },
+  "source_sha256": {
+    "src/rlharness/controllers/artifacts.py": "8dbd6056cc0340a5917c95f720820a9041c897fdabd2f5e5044ade80c52d2235",
+    "src/rlharness/algorithms/best_of_kappa/ppo_reference.py": "2a4ece449436c6328a6ef065464897dd9d32d99ddd61dc4b8bb888c42a8ff0f7",
+    "src/rlharness/algorithms/best_of_kappa/learner.py": "9d1077deef2e268377177a234627a8a014987c789eff4d21f3782bdb1e148e08",
+    "src/rlharness/algorithms/best_of_kappa/config.py": "2669a156f65f69fbf3a0896b629247a1a25aa3cca2824090c684a619a44d25c6",
+    "src/rlharness/training/kappa_runner.py": "4b5a0da0332e603a52e3ef057c13c80b37a24f2df0e87cc920b82424a2257e18",
+    "src/rlharness/experiments/kappa_student_loss.py": "a96d4179dbe02369c3523ef3e63f253620f15a1c691dd2371b563392ae94ccba",
+    "src/rlharness/experiments/kappa_mujoco_data.py": "e5ea77676293d0efde4a71eeba12c919ee416055b6ec7da7de2eb432e9496089",
+    "src/rlharness/experiments/kappa_mujoco_fqe.py": "54b86facc4770e271a9c505fbe1661e4597b872996d89f212056a3b3066fc513",
+    "src/rlharness/experiments/kappa_mujoco_actor.py": "b4fd1d1d288e861b827e56b1844b97224cca1d8cd8e64661966cdcb59881a68c",
+    "src/rlharness/experiments/kappa_residual_q.py": "dc06c2dac18eb63f0af27147ace3fe6c7e954c3fc5e9792a0722a100c3bcad63",
+    "scripts/run_kappa_mujoco_phase2.py": "09a2ad55e340ce117867cf381f9530e3e8f8e90b6d63241583eaa1fb792456cc",
+    "tests/unit/test_kappa_phase2_interfaces.py": "06f26dc66897142f4fa6400a3f6110480d410582248614dfd59710c8e62ff4ab",
+    "tests/integration/test_kappa_mujoco_snapshots.py": "00618e6a99ddc0a6406e4558a06a3d511aab73ae11ce19225c577a3a492e77eb",
+    "tests/integration/test_prior_artifact.py": "9b9e2a0516f5efdf3999f27b5b0c0ac3c08cbd33fad2da8d37a83d3b00f248aa",
+    "scripts/check_kappa_mujoco_mc_tail.py": "274b8bc024dc7105753a9f399e9908f37853831a6ea413c8cd9bf2846fa9a547",
+    "scripts/plot_kappa_mujoco_phase2.py": "779eced3cbe2c2ee05a2e8f038393445eb29547e3a6bb3b86197efbdaa92fe8e"
+  },
+  "artifact_sha256": {
+    "protocol.json": "67361887e869d5441f9e6f796b9229478eeb547d8b4441cbeeca9152061586f4",
+    "reference.pt": "098e92e607e4a63ce93136f96abae04c5e3834a9150bedb874f9fb418088e37f",
+    "data.npz": "22e34886deec46b7f2c67d994ea4242fdefbdf02fb26fa2602996241a1e83d81",
+    "data.pt": "891a7bd1411aed7e3f3774baa8a794acefb50c99e54d3f2c77d82cee41fec17d",
+    "mc_probe.npz": "ecc905a6cf5ee1cd424fd689d71388bc3fb42328fec76263e40b8f8e3870d9d8",
+    "label_bank.pt": "eb421a276c197eb9d57f89f34fe0277eb71570096b7c4b78463c1d848e113411",
+    "transport_cache.pt": "44201dbaa80c0c299d503faa35938c6e481319bd92ae7cb6d12e60843af39fdb",
+    "fqe/best.pt": "5b5dc54a673fb89edc477df84c94e3ce2dc08782339c0d70a64e7c389da7a5a5",
+    "fm/best.pt": "3fdaff68f66ca5060c638fabea377129e508636ea498d2b760e71f164eb16e72",
+    "student_endpoint/best.pt": "147b0a01085388cc16b6e30392405c0c4a1aa752ad5dd5fc0354d4b05970deac",
+    "student_sobolev/best.pt": "df07ff5a35f97cee4b15c350e6b6e19916b8dc8457b49c15dcde01d630617966",
+    "fqe/last.pt": "2ff08f68b614177d201bd814c3c150d85793971fdddd9e5301e5d4b75d0058b1"
+  },
+  "execution": {
+    "python": "3.12.11",
+    "torch": "2.14.1",
+    "gymnasium": "1.4.0",
+    "mujoco": "3.16.0",
+    "device": "cpu",
+    "torch_threads": 1
+  }
+}

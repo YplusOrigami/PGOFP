@@ -1,0 +1,186 @@
+{
+  "posthoc": true,
+  "scope": "Only each selected worst cell; not a second full holdout grid",
+  "samples_per_case": 65536,
+  "seed": 8910011,
+  "model_selection_changed": false,
+  "rows": [
+    {
+      "model": "teacher",
+      "original_worst_error": 0.046796084760458045,
+      "checkpoint_sha256": "00225f2805d7c15da7c4a2e44696ae2db37a84af72d79a65af4adb7cd8675527",
+      "check": {
+        "rows": [
+          {
+            "state": 0.0390625,
+            "kappa": 16,
+            "seen_state": false,
+            "seen_kappa": true,
+            "worst_error": 0.042746185918576485,
+            "passed": true,
+            "score_ks": 0.042746185918576485,
+            "action_ks": 0.019277171070715693,
+            "mode_mass_error": 0.00477797089366605,
+            "right_mass": 0.5314178466796875,
+            "expected_right_mass": 0.5361958175733536,
+            "out_of_support_fraction": 0.0,
+            "score_mean": 0.931374928696767,
+            "reference_right_mass": 0.505859375,
+            "score_mean_theory": 0.9413419217299714,
+            "score_mean_error": 0.009966993033204474
+          }
+        ],
+        "cases": 1,
+        "passed_cases": 1,
+        "worst_error": 0.042746185918576485,
+        "worst_state": 0.0390625,
+        "worst_kappa": 16,
+        "fit_passed": true,
+        "groups": {
+          "unseen_state__seen_kappa": {
+            "cases": 1,
+            "passed": 1,
+            "worst_error": 0.042746185918576485
+          }
+        },
+        "samples_per_case": 65536,
+        "seed": 8910011,
+        "ignore_state": false,
+        "variant": "half_uniform"
+      }
+    },
+    {
+      "model": "s17",
+      "original_worst_error": 0.048940906966145614,
+      "checkpoint_sha256": "7f41e094ff446ec9c958d8625494f871e677025980d9e4e018310f4ccccdfd7a",
+      "check": {
+        "rows": [
+          {
+            "state": 0.0390625,
+            "kappa": 16,
+            "seen_state": false,
+            "seen_kappa": true,
+            "worst_error": 0.04547130380660247,
+            "passed": true,
+            "score_ks": 0.04547130380660247,
+            "action_ks": 0.023906299172752332,
+            "mode_mass_error": 0.00636488495616605,
+            "right_mass": 0.5298309326171875,
+            "expected_right_mass": 0.5361958175733536,
+            "out_of_support_fraction": 0.0,
+            "score_mean": 0.9226308632420454,
+            "reference_right_mass": 0.505859375,
+            "score_mean_theory": 0.9413419217299714,
+            "score_mean_error": 0.01871105848792609
+          }
+        ],
+        "cases": 1,
+        "passed_cases": 1,
+        "worst_error": 0.04547130380660247,
+        "worst_state": 0.0390625,
+        "worst_kappa": 16,
+        "fit_passed": true,
+        "groups": {
+          "unseen_state__seen_kappa": {
+            "cases": 1,
+            "passed": 1,
+            "worst_error": 0.04547130380660247
+          }
+        },
+        "samples_per_case": 65536,
+        "seed": 8910011,
+        "ignore_state": false,
+        "variant": "half_uniform"
+      }
+    },
+    {
+      "model": "s29",
+      "original_worst_error": 0.046520715971311064,
+      "checkpoint_sha256": "e02fd710c621d5f95784d99db83e34d15e7ead9f7cfe6468f236bcfa3ca504e4",
+      "check": {
+        "rows": [
+          {
+            "state": 0.0390625,
+            "kappa": 16,
+            "seen_state": false,
+            "seen_kappa": true,
+            "worst_error": 0.04407610510168125,
+            "passed": true,
+            "score_ks": 0.04407610510168125,
+            "action_ks": 0.024772790974061265,
+            "mode_mass_error": 0.0033589035108535503,
+            "right_mass": 0.5328369140625,
+            "expected_right_mass": 0.5361958175733536,
+            "out_of_support_fraction": 0.0,
+            "score_mean": 0.9211237693758156,
+            "reference_right_mass": 0.505859375,
+            "score_mean_theory": 0.9413419217299714,
+            "score_mean_error": 0.020218152354155805
+          }
+        ],
+        "cases": 1,
+        "passed_cases": 1,
+        "worst_error": 0.04407610510168125,
+        "worst_state": 0.0390625,
+        "worst_kappa": 16,
+        "fit_passed": true,
+        "groups": {
+          "unseen_state__seen_kappa": {
+            "cases": 1,
+            "passed": 1,
+            "worst_error": 0.04407610510168125
+          }
+        },
+        "samples_per_case": 65536,
+        "seed": 8910011,
+        "ignore_state": false,
+        "variant": "half_uniform"
+      }
+    },
+    {
+      "model": "s43",
+      "original_worst_error": 0.03820878855241694,
+      "checkpoint_sha256": "ff3a140090804b6527a76a17e76d8dd9767c7bdaf119e8653acfcbdab673b978",
+      "check": {
+        "rows": [
+          {
+            "state": 0.0390625,
+            "kappa": 16,
+            "seen_state": false,
+            "seen_kappa": true,
+            "worst_error": 0.040505313503789164,
+            "passed": true,
+            "score_ks": 0.040505313503789164,
+            "action_ks": 0.022553976662094022,
+            "mode_mass_error": 0.0026264816358535503,
+            "right_mass": 0.5335693359375,
+            "expected_right_mass": 0.5361958175733536,
+            "out_of_support_fraction": 0.0,
+            "score_mean": 0.9234536446015034,
+            "reference_right_mass": 0.505859375,
+            "score_mean_theory": 0.9413419217299714,
+            "score_mean_error": 0.017888277128468077
+          }
+        ],
+        "cases": 1,
+        "passed_cases": 1,
+        "worst_error": 0.040505313503789164,
+        "worst_state": 0.0390625,
+        "worst_kappa": 16,
+        "fit_passed": true,
+        "groups": {
+          "unseen_state__seen_kappa": {
+            "cases": 1,
+            "passed": 1,
+            "worst_error": 0.040505313503789164
+          }
+        },
+        "samples_per_case": 65536,
+        "seed": 8910011,
+        "ignore_state": false,
+        "variant": "half_uniform"
+      }
+    }
+  ],
+  "all_passed": true
+}

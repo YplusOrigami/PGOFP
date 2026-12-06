@@ -2,7 +2,7 @@ import math
 
 import torch
 
-from pgofp.math.action_transform import (atanh_clamped, log_abs_det_affine, log_abs_det_tanh, to_normalized,
+from rlharness.math.action_transform import (atanh_clamped, log_abs_det_affine, log_abs_det_tanh, to_normalized,
                                          to_physical)
 
 

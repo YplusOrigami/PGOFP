@@ -1,0 +1,98 @@
+[
+  {
+    "proposal": "standard_normal",
+    "seed": 0,
+    "outcome": "failed_numerical",
+    "env_steps": 11040,
+    "updates": 6040,
+    "prior_return": 8433.072657511679,
+    "return_10k": 31.586937586133963,
+    "return_20k": null,
+    "common_last_update": 6000,
+    "target_p99_common_median": 198.39724731445312,
+    "target_p99_common_peak": 590366.0625,
+    "jvp_p99_common_median": 450.7889099121094,
+    "jvp_p99_common_peak": 1326457.125
+  },
+  {
+    "proposal": "standard_normal",
+    "seed": 1,
+    "outcome": "failed_numerical",
+    "env_steps": 17381,
+    "updates": 12381,
+    "prior_return": 8433.072657511679,
+    "return_10k": 53.11528370614311,
+    "return_20k": null,
+    "common_last_update": 6000,
+    "target_p99_common_median": 318.6339111328125,
+    "target_p99_common_peak": 166283.90625,
+    "jvp_p99_common_median": 625.817626953125,
+    "jvp_p99_common_peak": 378500.8125
+  },
+  {
+    "proposal": "standard_normal",
+    "seed": 2,
+    "outcome": "failed_numerical",
+    "env_steps": 17657,
+    "updates": 12657,
+    "prior_return": 8433.072657511679,
+    "return_10k": 39.89775794881326,
+    "return_20k": null,
+    "common_last_update": 6000,
+    "target_p99_common_median": 193.68545532226562,
+    "target_p99_common_peak": 72248.609375,
+    "jvp_p99_common_median": 282.54461669921875,
+    "jvp_p99_common_peak": 1367507.0
+  },
+  {
+    "proposal": "replay_action",
+    "seed": 0,
+    "outcome": "completed",
+    "env_steps": 20000,
+    "updates": 15001,
+    "prior_return": 8433.072657511679,
+    "return_10k": 8537.479963727948,
+    "return_20k": 9357.344295419753,
+    "common_last_update": 6000,
+    "target_p99_common_median": 17.55772590637207,
+    "target_p99_common_peak": 36.171791076660156,
+    "jvp_p99_common_median": 20.19137954711914,
+    "jvp_p99_common_peak": 42.559356689453125
+  },
+  {
+    "proposal": "replay_action",
+    "seed": 1,
+    "outcome": "completed",
+    "env_steps": 20000,
+    "updates": 15001,
+    "prior_return": 8433.072657511679,
+    "return_10k": 530.773574682126,
+    "return_20k": 9357.099288506393,
+    "common_last_update": 6000,
+    "target_p99_common_median": 17.57607078552246,
+    "target_p99_common_peak": 34.716339111328125,
+    "jvp_p99_common_median": 20.16039276123047,
+    "jvp_p99_common_peak": 45.462162017822266
+  },
+  {
+    "proposal": "replay_action",
+    "seed": 2,
+    "outcome": "completed",
+    "env_steps": 20000,
+    "updates": 15001,
+    "prior_return": 8433.072657511679,
+    "return_10k": 442.4958347873147,
+    "return_20k": 9352.866191843166,
+    "common_last_update": 6000,
+    "target_p99_common_median": 18.662853240966797,
+    "target_p99_common_peak": 33.805660247802734,
+    "jvp_p99_common_median": 20.741212844848633,
+    "jvp_p99_common_peak": 39.519859313964844
+  }
+]
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/wuaijia/.cache/fontconfig
+	/Users/wuaijia/.fontconfig
+Matplotlib is building the font cache; this may take a moment.

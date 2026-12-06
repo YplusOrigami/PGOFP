@@ -1,0 +1,53 @@
+{
+  "time": "2026-12-04T13:35:31.433085+08:00",
+  "step": 20,
+  "change": "\u54cd\u5e94\u7279\u5f81\u5b66\u751f\u589e\u52a0\u540c\u4e00\u5bfc\u6570\u635f\u5931\uff0c\u4e0e\u7b2c19\u6b65\u914d\u5bf9",
+  "motivation": "\u539f\u5339\u914d\u5bf9\u7167\u7684Sobolev\u4f18\u4e8e\u7aef\u70b9(.657\u5bf9.862)\u4f46\u5747\u5931\u8d25\uff1b\u7b2c19\u6b65\u8868\u793a\u5df2\u9884\u5148\u56fa\u5b9a\uff0c\u68c0\u9a8c\u8868\u793a\u4e0e\u5bfc\u6570\u76d1\u7763\u7ec4\u5408\uff0c\u4e0d\u6309\u5c1a\u672a\u5b8c\u6210\u7684\u7b2c19\u6b65\u6700\u7ec8\u7ed3\u679c\u8c03\u53c2\u3002",
+  "spec": {
+    "obs_dim": 9,
+    "feature_mode": "q_state",
+    "method": "meanflow",
+    "condition_arch": "film",
+    "condition_hidden": 128,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "kappa_features": "log_scale",
+    "anchor": true,
+    "feature_scale_floor": 0.1,
+    "initialization_seed": 17017,
+    "steps": 20000,
+    "lr": 0.0003,
+    "check_every": 5000,
+    "response_gain": 16.140012391568973
+  },
+  "objective": "sobolev",
+  "fixed": "\u4e0e\u7b2c19\u6b65\u540c\u4e00\u7f13\u5b58\u3001\u521d\u59cb\u5316\u51fd\u6570\u3001\u5168\u90e8\u7279\u5f81\u53ca\u589e\u76ca\u300120k\u66f4\u65b0\u3001RNG\u3001LR\u4e0e\u95e8\u69db",
+  "loss": "\u7aef\u70b9+\u539f\u03bb=.05\u5bfc\u6570\uff0c2k\u6e10\u5165\uff1b\u566a\u58f0/9\u7ef4\u5f52\u4e00\u5316\u72b6\u6001/log\u03ba\u7b49\u6743\uff0c\u5c3a\u5ea6.25+|\u6559\u5e08Jac|",
+  "inference_cost": "\u989d\u5916\u56fa\u5b9aQ\u52a8\u4f5c\u63a2\u9488\uff1b\u4e0d\u518d\u662f\u65e0Q\u8bc4\u5206\u7684\u5185\u90e8\u7279\u5f81\u5b66\u751f\uff0c\u5fc5\u987b\u8ba1\u5165\u5b8c\u6574\u7b56\u7565\u6210\u672c\uff0c\u4e0d\u58f0\u79f0\u90e8\u7f72\u63d0\u901f",
+  "final_test_used": false,
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_response19/preregistered.json": "bccc24486d175e159876d398e08bca2295d551f0c69b5405466074c7f2c7fb0e",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_response19/transport_cache.pt": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_response19/cache_manifest.json": "3182e725cd59e8d1ccd4d78e9f41d55530d774c3e6acc8e72a49f14c0335da23",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_students15/endpoint/qualification.json": "c2465c1129ec954a90443d1210cf2c4d506828de13614284fb099e115ec4624b",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_students15/sobolev/qualification.json": "0d6937da3697a1a67575937393c94a80810f50c365cf0ab8554193a04d4a46cf",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualified_teacher.pt": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualification.json": "4eb6d5da32c625440611a0d1b03773992ae6803ad358bf5a39942eb08bbf2b6c",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/protocol.json": "ce19e91f809d456fa3c8bc70966cd2bdf59aec2f28fe9c2bd801f8879ce22295",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/calibration.json": "bd93ad113527d7f00cb66ed5a8459a787057db5c7bebaebd65112312728d6806"
+  },
+  "sources": {
+    "scripts/run_kappa_response_sobolev.py": "e3c65c7e5f5edf1bfba1cc99f22b41dca252b7d41fe27fdb2a283c0f0acc1c1f",
+    "src/rlharness/experiments/kappa_response_student.py": "eddadf2ba33b6b6acd926b1a2ec3706e2948fbb25439d8fdc87788e52049761b",
+    "src/rlharness/experiments/kappa_rank_distillation.py": "5edfe280e11e8dc88144e08bfef7f7627348c8061424c36237d4473e6743e0a7",
+    "scripts/run_kappa_rank_students.py": "a2b47527eee0147f7380d1163d8b7298835555dad9531c4cb1643f0ab518928d",
+    "src/rlharness/experiments/kappa_student_loss.py": "a96d4179dbe02369c3523ef3e63f253620f15a1c691dd2371b563392ae94ccba",
+    "tests/unit/test_kappa_response_student.py": "48ca396ed20689cb4e9b397e41863ca9901b3ca06129f6f21e0706d6aa9b0685"
+  }
+}

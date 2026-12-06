@@ -1,0 +1,10 @@
+# Use with algorithm=best_of_kappa. Best validation recipe in the initial analytic screen.
+# Keep the legacy unweighted recipe available through experiment=null.
+algorithm:
+  params:
+    loss_power: 1.0
+    loss_epsilon: 0.01
+    time_sampling: uniform
+    diagonal_ratio: 0.5
+    time_condition: r_t
+    ema_decay: 0.0

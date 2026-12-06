@@ -1,0 +1,39 @@
+{
+  "runs": {
+    "fqe_residual_ln": {
+      "updates": 50000,
+      "best_step": 35000,
+      "observation_clip": "dataset",
+      "best_validation_bellman_mse": 18.72577667236328,
+      "reliable_pairs": 320,
+      "reliable_pair_accuracy": 0.646875,
+      "reliable_pair_coverage": 0.7142857142857143,
+      "value_rmse": 125.1098914065771,
+      "passed": false,
+      "max_selected_action_mc_regret": 13.877035944144481,
+      "last_step_diagnostic_only": {
+        "reliable_pair_accuracy": 0.628125,
+        "value_rmse": 57.87216346080893
+      },
+      "best_checkpoint_sha256": "7d2b846d5132c76be17b4962902299e8d54afd1a89ebc1a016804d35310671f5"
+    },
+    "fqe_residual_ln_unclipped": {
+      "updates": 50000,
+      "best_step": 35000,
+      "observation_clip": "none",
+      "best_validation_bellman_mse": 18.062088012695312,
+      "reliable_pairs": 320,
+      "reliable_pair_accuracy": 0.55625,
+      "reliable_pair_coverage": 0.7142857142857143,
+      "value_rmse": 123.88097205565748,
+      "passed": false,
+      "max_selected_action_mc_regret": 13.877035944144481,
+      "last_step_diagnostic_only": {
+        "reliable_pair_accuracy": 0.446875,
+        "value_rmse": 56.80374885463229
+      },
+      "best_checkpoint_sha256": "8e8876da13a28f204de8b4e1ee8a411e338aae6afb42cd0a97ae48b25efdf904"
+    }
+  },
+  "accuracy_delta_percentage_points": -9.062499999999996
+}

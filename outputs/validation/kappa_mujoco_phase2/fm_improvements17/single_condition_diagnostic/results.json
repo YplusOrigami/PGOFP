@@ -1,0 +1,35 @@
+{
+  "diagnostic_only": true,
+  "history": [
+    {
+      "step": 1000,
+      "fm_loss": 0.004363417159765959,
+      "training_bank_ks": 0.0374755859375
+    },
+    {
+      "step": 2000,
+      "fm_loss": 0.0020919921807944775,
+      "training_bank_ks": 0.020751953125
+    },
+    {
+      "step": 3000,
+      "fm_loss": 0.0012654183665290475,
+      "training_bank_ks": 0.018798828125
+    },
+    {
+      "step": 4000,
+      "fm_loss": 0.0004125393461436033,
+      "training_bank_ks": 0.01708984375
+    },
+    {
+      "step": 5000,
+      "fm_loss": 0.0005073717329651117,
+      "training_bank_ks": 0.0155029296875
+    }
+  ],
+  "independent_same_training_state_action_ks": 0.017578125,
+  "independent_same_training_state_score_ks": 0.0244140625,
+  "new_environment_steps": 0,
+  "multi_condition_teacher_qualified": false,
+  "final_test_used": false
+}

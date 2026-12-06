@@ -1,0 +1,6 @@
+{
+  "ready_for_distillation": false,
+  "validation_error": 0.11257171630859375,
+  "test_error": 0.13271957635879517,
+  "threshold": 0.05
+}

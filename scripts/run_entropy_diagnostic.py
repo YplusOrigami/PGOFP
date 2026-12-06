@@ -1,8 +1,8 @@
 """Run the bounded local-only diagnostic, then generate report even for failed runs."""
 from pathlib import Path
 import subprocess,sys
-from pgofp.experiments.manifest import MatrixManifest
-from pgofp.experiments.launcher import Launcher
+from rlharness.experiments.manifest import MatrixManifest
+from rlharness.experiments.launcher import Launcher
 ROOT=Path(__file__).resolve().parents[1]
 p=ROOT/'outputs/experiments/halfcheetah_ppo_beta1_noentropy_20k'
 try:

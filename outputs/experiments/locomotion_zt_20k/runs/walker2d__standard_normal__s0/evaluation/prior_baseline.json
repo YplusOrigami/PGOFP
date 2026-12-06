@@ -1,0 +1,315 @@
+{
+  "env_id": "Walker2d-v5",
+  "prior_type": "ppo",
+  "beta": 1.0,
+  "flow_seed": 0,
+  "checkpoint_step": 0,
+  "eval_seed_base": 10000,
+  "policy_rng_seed": 2884281698,
+  "episodes": 10,
+  "max_steps": null,
+  "smoke": false,
+  "prior_config": {
+    "type": "ppo",
+    "controller_config": null,
+    "controller": {},
+    "artifact_path": "/Volumes/T7/projects/PGOFP/artifacts/priors/mujoco_prior_beta_30k_v1/walker2d_ppo_seed100/stage_1000000",
+    "distribution": "native",
+    "components": [],
+    "fallback": "gaussian",
+    "model_access": "observation_model",
+    "cache_in_replay": true
+  },
+  "primary_policy": "native_stochastic",
+  "controller_versions": [
+    "ppo:187f6087195c:native"
+  ],
+  "prior_eval": {
+    "summary": {
+      "prior_eval/return_mean": 3284.28456047707,
+      "prior_eval/return_std": 1681.4830579693328,
+      "prior_eval/length_mean": 720.8,
+      "prior_eval/failure_rate": 0.5,
+      "prior_eval/episodes": 10.0,
+      "prior_eval/action_saturation": 0.015640497641673197,
+      "prior_eval/action_smoothness": 0.2631440073229561
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 4772.492926586638,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.01633333333333331,
+          "action_smoothness": 0.2515810977693673,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.06217066623503342
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 4661.87072067243,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.01716666666666665,
+          "action_smoothness": 0.2574403415973838,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0485175991198048
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 297.878947413579,
+        "length": 125,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.006666666666666666,
+          "action_smoothness": 0.2975816511579098,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.06708270916715264
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 3256.191416566199,
+        "length": 714,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.018440709617180195,
+          "action_smoothness": 0.263200898120522,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.06590859820356681
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 2273.074653330156,
+        "length": 514,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.018482490272373548,
+          "action_smoothness": 0.25772559910751225,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.05696620475065963
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 4676.070927240331,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.015666666666666645,
+          "action_smoothness": 0.24739062137252935,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.042214955552481115
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 3158.1939465952846,
+        "length": 706,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.018177525967894223,
+          "action_smoothness": 0.2536516362682302,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.043661039614147655
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 4663.426557694376,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.015999999999999976,
+          "action_smoothness": 0.2617145911366255,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03812286973698065
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 389.85947205011246,
+        "length": 149,
+        "terminated": true,
+        "truncated": false,
+        "extras": {
+          "action_saturation": 0.012304250559284116,
+          "action_smoothness": 0.2878149574924562,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.031899549098272854
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 4693.786036621591,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.01716666666666665,
+          "action_smoothness": 0.25333867920702463,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03356057469500229
+        }
+      }
+    ]
+  },
+  "prior_eval_deterministic": {
+    "summary": {
+      "prior_eval_deterministic/return_mean": 4822.562029561357,
+      "prior_eval_deterministic/return_std": 5.1863847299822545,
+      "prior_eval_deterministic/length_mean": 1000.0,
+      "prior_eval_deterministic/failure_rate": 0.0,
+      "prior_eval_deterministic/episodes": 10.0,
+      "prior_eval_deterministic/action_saturation": 0.014283333333333315,
+      "prior_eval_deterministic/action_smoothness": 0.08536752540817685
+    },
+    "episodes": [
+      {
+        "seed": 10000,
+        "ret": 4825.97376201234,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.013999999999999985,
+          "action_smoothness": 0.08426334311788504,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.038095423427876085
+        }
+      },
+      {
+        "seed": 10001,
+        "ret": 4819.221919275254,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.013999999999999985,
+          "action_smoothness": 0.08521136333205709,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03254005336202681
+        }
+      },
+      {
+        "seed": 10002,
+        "ret": 4830.319541428306,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.013833333333333317,
+          "action_smoothness": 0.08638141386106506,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03341200272552669
+        }
+      },
+      {
+        "seed": 10003,
+        "ret": 4817.493043794334,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.013833333333333317,
+          "action_smoothness": 0.08479573956883706,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03219400625675917
+        }
+      },
+      {
+        "seed": 10004,
+        "ret": 4812.894893161545,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.01416666666666665,
+          "action_smoothness": 0.08604318645873198,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03225823160028085
+        }
+      },
+      {
+        "seed": 10005,
+        "ret": 4825.145532805321,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.01416666666666665,
+          "action_smoothness": 0.08567563719391166,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03511368023464456
+        }
+      },
+      {
+        "seed": 10006,
+        "ret": 4823.456557187656,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.013999999999999985,
+          "action_smoothness": 0.08441734614896702,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.041327096754685044
+        }
+      },
+      {
+        "seed": 10007,
+        "ret": 4829.738345510648,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.014833333333333315,
+          "action_smoothness": 0.08623104784227498,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.0405378972645849
+        }
+      },
+      {
+        "seed": 10008,
+        "ret": 4821.346738229176,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.015166666666666646,
+          "action_smoothness": 0.08464048626376791,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03518753335811198
+        }
+      },
+      {
+        "seed": 10009,
+        "ret": 4820.029962208997,
+        "length": 1000,
+        "terminated": false,
+        "truncated": true,
+        "extras": {
+          "action_saturation": 0.014833333333333315,
+          "action_smoothness": 0.08601569029427059,
+          "prior/fallback_rate": 0.0,
+          "prior/controller_latency_ms": 0.03827032266417518
+        }
+      }
+    ]
+  },
+  "wall_time_sec": 2.554876875015907,
+  "attempt_dir": "/Volumes/T7/projects/PGOFP/outputs/experiments/locomotion_zt_20k/runs/walker2d__standard_normal__s0/evaluation/prior_baseline/attempt_7532bcb1"
+}

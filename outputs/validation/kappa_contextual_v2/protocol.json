@@ -1,0 +1,88 @@
+{
+  "benchmark": "contextual_half_uniform_v2",
+  "recorded_after_initial_runs": true,
+  "state_domain": [
+    -1,
+    1
+  ],
+  "physical_action_domain": [
+    -2,
+    2
+  ],
+  "train_states": [
+    -1.0,
+    -0.75,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "validation_states": [
+    -0.875,
+    -0.375,
+    0.125,
+    0.625
+  ],
+  "development_test_states": [
+    -0.625,
+    -0.125,
+    0.375,
+    0.875
+  ],
+  "final_audit_states": [
+    -0.9375,
+    -0.6875,
+    -0.4375,
+    -0.1875,
+    0.0625,
+    0.3125,
+    0.5625,
+    0.8125
+  ],
+  "final_audit_seed": 910011,
+  "final_audit_samples_per_case": 16384,
+  "train_kappas": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0
+  ],
+  "evaluation_kappas": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    3.5,
+    6.0,
+    12.0
+  ],
+  "threshold": 0.05,
+  "pass_rule": "Every state/kappa cell must have score KS, action KS and absolute right-mode mass error strictly below .05. Validation and test must both pass.",
+  "checkpoint_selection": "minimum worst validation error across raw/EMA and recorded checkpoints",
+  "solver_selection": "validation-only 32/64/128 Heun steps; lowest cost within .001 of best validation",
+  "warm_start": "outputs/validation/kappa_transport/fm_ot_endpoint_pairs1280/qualified_teacher.pt; state=0 is exactly the original single-state benchmark",
+  "development_test_disclosure": "Initial and refinement test results were inspected. Final audit states and noise seed recorded before dense-label training finished, and will not guide another refinement in this phase.",
+  "teacher_seed": 11,
+  "planned_student_seeds": [
+    17,
+    29,
+    43
+  ],
+  "student_gate": "Only qualified contextual teacher; no distillation from a failed teacher",
+  "real_environment_training": false,
+  "formula": {
+    "p_right": ".5+.15*s",
+    "left_peak": "-1+.2*s",
+    "right_peak": "1+.2*sin(pi*s/2)",
+    "left_bias": "-.1*s",
+    "right_bias": ".1*s",
+    "reference": "Uniform within [-2,0] or [0,2], with state-dependent mixture weights",
+    "score": "Piecewise-linear tent in each half, from bias at endpoints to bias+1 at state-dependent peak",
+    "target_score_cdf": "((1-p)*clip(y-left_bias,0,1)+p*clip(y-right_bias,0,1))**kappa"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_cache_sha256": "64c9cd350aa78f5e8a1cb808dcc8e38bf8af8525867537a52308644684881c38",
+  "response_cache_sha256": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd",
+  "same_teacher_supervision": true,
+  "new_feature_shape": [
+    512,
+    523
+  ],
+  "old_feature_normalization_unchanged": true,
+  "new_environment_steps": 0
+}

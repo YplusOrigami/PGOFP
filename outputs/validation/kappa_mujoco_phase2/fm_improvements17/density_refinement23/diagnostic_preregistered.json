@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-04T19:01:24.412413+08:00",
+  "diagnostic_only": true,
+  "same_original32_train_16_validation_and_noise": true,
+  "new_environment_steps": 0,
+  "inputs": {
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/transport_cache.pt": "ef4c8ff012081c019161f16f075f389fb83378bea4a00da0716316172ba5eee6",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualified_teacher.pt": "f73e3695a18e47b0722e2973562f26eb465f04510278faedc97c8213c707fabf",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_transport14/qualification.json": "4eb6d5da32c625440611a0d1b03773992ae6803ad358bf5a39942eb08bbf2b6c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_response19/transport_cache.pt": "974a93473f54d8aee11dd9bb324c61157ed846fb3934b2c0146f8ab874217dfd",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/preregistered.json": "a24f893b61b080c3b92b18f4e1e76fcd1debe2bb36d39ea2713d96c0096875dc",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/best.pt": "7273e28e626e61ef6d11d6f84fe91f5d4266268f72c9089aacdba0c59e931f4c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/last.pt": "e3a9537fe61802d046f070b3c12d34555259e632011362311ecb674e87d229af",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_coverage22/qualification.json": "ebdcfc94d4330d68c091553eac8625f4dd45febd1cc4b2e76ed375c9530a51b0",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_budget23/preregistered.json": "a85a03cd218756d0722e2a7a38bd504d00d4c196f35e8cf8615045e1cc74ca43",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_budget23/best.pt": "8a05325b7071659264747dec9b9ff12cb3c72a562172be14f12486c2171ba62c",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_budget23/last.pt": "3d9df336f25a7e7640af0a8179427b94a80d61f1be0b6f93877c587bcaa23118",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_budget23/qualification.json": "e7f83d5ab4bbbc40fa097c54d56a3d5a181cf3e0b39d85adf8909da4196a2629",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_cdf24/preregistered.json": "7342034c11d3c710518ff6b70b6220117893ddba949721d80596c23b840d6dfb",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_cdf24/best.pt": "eeb4cfc957bc55159db5bd5ab551605a4c15bf86b0efebbb83729e7cecf3d491",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_cdf24/last.pt": "d6a521db38d83de5d186a124326a270205b11569837390775c40256f2c435e38",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_cdf24/qualification.json": "3233e04068e1e716f7c9e403ff74c4eafdbf08c4c4142a156d7419947123c5fe",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_source_cdf25/preregistered.json": "79cd1be4e8149ac1c157c0c931f8b97c91bfbb58417a8bdffb9d00bb82ee8d52",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_source_cdf25/best.pt": "896ff5f18192ba7a257c76396ce9fc942e61aa4955500a3714660560f08b5633",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_source_cdf25/last.pt": "f33b03b0bdf43df6274d53741d9781ce5ffa39c3c49f57055d18fa14958564f9",
+    "outputs/validation/kappa_mujoco_phase2/fm_improvements17/rank_source_cdf25/qualification.json": "20ade47c5e588f7d0a680d60d07bb39435e0e97804cf34be1e432bfdfa1ce1fa"
+  },
+  "sources": {
+    "scripts/audit_kappa_density_refinement.py": "20e83e0dda59270b0efae0b30555d9c6c891fb9882dc54e64b3d1ca78157dfab",
+    "scripts/audit_kappa_mixture_student.py": "bcdb9f34c6588158af36c619e3aa6a8a2063917f72456c2090952e0f5cb998a3",
+    "scripts/audit_kappa_rank_student_round.py": "2755a10358fecafb0fbccd16dfd356ba0db23563da11b1e981ae70cb0468dbab"
+  }
+}

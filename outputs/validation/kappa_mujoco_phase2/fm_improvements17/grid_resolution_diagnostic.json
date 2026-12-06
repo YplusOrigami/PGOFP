@@ -1,0 +1,15 @@
+{
+  "motivation": "isolate grid resolution before choosing another teacher architecture",
+  "diagnostic_only": true,
+  "rows": [
+    {
+      "points": 129,
+      "worst_ks": 0.18505859375
+    },
+    {
+      "points": 513,
+      "worst_ks": 0.08544921875
+    }
+  ],
+  "new_environment_steps": 0
+}

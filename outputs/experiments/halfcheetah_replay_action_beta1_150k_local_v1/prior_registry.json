@@ -1,0 +1,11 @@
+{
+  "half_cheetah": {
+    "path": "/Volumes/T7/projects/PGOFP/artifacts/priors/half_cheetah_ppo_seed100/stage_1000000",
+    "status": "ready",
+    "content_hash": "a27496680c583ad0a4be1ec77e40eaf358944b63351b54defbe5dec6498c7e38",
+    "actual_env_steps": 1001472,
+    "prior_seed": 100,
+    "validation_only": false,
+    "updated_utc": "2026-12-04T17:08:55Z"
+  }
+}

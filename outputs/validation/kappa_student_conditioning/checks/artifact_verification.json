@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "all_models_and_protocol_hashes_match": true,
+  "all_students_share_teacher": true,
+  "audit_json_unchanged_on_resume": true,
+  "guards": [
+    {
+      "arguments": [
+        "scripts/improve_kappa_students.py",
+        "--stage",
+        "audit"
+      ],
+      "returncode": 0,
+      "output": "Chosen arm: sobolev validation: 0.052088749248290656\nTeacher passed: True Students passed: True\n17 64 / 64 0.048940906966145614\n29 64 / 64 0.046520715971311064\n43 64 / 64 0.03820878855241694\n"
+    },
+    {
+      "arguments": [
+        "scripts/improve_kappa_students.py",
+        "--stage",
+        "confirm",
+        "--seed",
+        "17"
+      ],
+      "returncode": 2,
+      "output": "usage: improve_kappa_students.py [-h] [--output-dir OUTPUT_DIR] --stage\n                                 {screen,select,confirm,audit,summarize}\n                                 [--arm ARM] [--seed SEED]\nimprove_kappa_students.py: error: Final audit started; development is closed\n"
+    },
+    {
+      "arguments": [
+        "scripts/check_kappa_student_precision.py"
+      ],
+      "returncode": 2,
+      "output": "usage: check_kappa_student_precision.py [-h] [--output-dir OUTPUT_DIR]\ncheck_kappa_student_precision.py: error: Precision check already recorded; retained without redrawing samples\n"
+    }
+  ],
+  "source_snapshot_matches_live_hashes": true,
+  "student_final_cases": 64,
+  "samples_per_case": 16384,
+  "regression_passed": 295
+}

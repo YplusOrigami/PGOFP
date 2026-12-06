@@ -1,0 +1,15 @@
+Evaluating seed 0 at 20000 steps
+Evaluating seed 0 at 150000 steps
+[
+  {
+    "seed": 0,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 6.904139316034734,
+    "return_150k": 1661.5280974489237,
+    "holdout_frozen_ppo": 3675.6241247007347,
+    "holdout_20k": 9.89353481063532,
+    "holdout_150k": 2425.322093365864,
+    "holdout_gain_150k_vs_20k": 2415.428558555229
+  }
+]

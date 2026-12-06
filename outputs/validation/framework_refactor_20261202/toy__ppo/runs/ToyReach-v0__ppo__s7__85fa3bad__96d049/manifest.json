@@ -1,0 +1,46 @@
+{
+  "run_id": "ToyReach-v0__ppo__s7__85fa3bad__96d049",
+  "parent_run_id": null,
+  "outcome": "completed",
+  "algorithm": "ppo",
+  "config_hash": "85fa3bada2112ab2",
+  "smoke": true,
+  "env_spec_hash": "fd9cf46e94005a26",
+  "updated_utc": "2026-12-02T08:12:02Z",
+  "provenance": {
+    "utc_time": "2026-12-02T08:12:02Z",
+    "python": "3.12.11",
+    "platform": "macOS-15.4.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "versions": {
+      "torch": "2.14.1",
+      "numpy": "2.5.4",
+      "gymnasium": "1.4.0",
+      "mujoco": "3.16.0",
+      "omegaconf": "2.4.0",
+      "tensorboard": "2.21.0",
+      "wandb": "0.31.0"
+    },
+    "cuda_available": false,
+    "cuda_device": null,
+    "torch_threads": 1,
+    "git": {
+      "commit": "8535a44c775acc55de088b4459442359e761cf66",
+      "dirty": true
+    }
+  },
+  "summary": {
+    "outcome": "completed",
+    "env_transitions": 64,
+    "gradient_steps": 16,
+    "wall_time_sec": 0.7593479156494141,
+    "best_eval_return": -10.979804698377848,
+    "final_eval": {
+      "eval/return_mean": -11.903309024870396,
+      "eval/return_std": 0.7653611898422241,
+      "eval/length_mean": 20.0,
+      "eval/failure_rate": 0.0,
+      "eval/episodes": 2.0
+    }
+  }
+}

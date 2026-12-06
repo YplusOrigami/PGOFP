@@ -1,0 +1,36 @@
+{
+  "checkpoint": "outputs/validation/best_of_kappa_workflow/toy_flow_matching_offline/runs/ToyReach-v0__best_of_kappa__flow_matching__s0__73589da0__ef03b9/checkpoints/final.pt",
+  "algorithm": "best_of_kappa",
+  "env_transitions": 0,
+  "frozen_source_spec": {
+    "kind": "gaussian",
+    "beta": 0.0,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": -7.036899067461491,
+    "eval/return_std": 1.189834825694561,
+    "eval/length_mean": 8.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0
+  },
+  "kappa": 3.5,
+  "representative_action_summary": {
+    "eval_representative/return_mean": -1.0390666902530938,
+    "eval_representative/return_std": 0.8497975661884993,
+    "eval_representative/length_mean": 8.0,
+    "eval_representative/failure_rate": 0.0,
+    "eval_representative/episodes": 2.0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "step": 5000,
+      "loss": 0.014158323407173157,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.014158323407173157,
+      "raw": 0.2959768154506138,
+      "ema": 0.4192236588575132
+    },
+    {
+      "step": 10000,
+      "loss": 0.009029789827764034,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.009029789827764034,
+      "raw": 0.19892187052044097,
+      "ema": 0.18245338327842206
+    },
+    {
+      "step": 15000,
+      "loss": 0.024749329313635826,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.024749329313635826,
+      "raw": 0.2149325767201702,
+      "ema": 0.14451038919288756
+    },
+    {
+      "step": 20000,
+      "loss": 0.00876208208501339,
+      "actor/boundary_clip_fraction": 0.0,
+      "actor/jvp_norm": 0.0,
+      "actor/raw_mse": 0.00876208208501339,
+      "raw": 0.13820660025477866,
+      "ema": 0.13403478736683483
+    }
+  ],
+  "elapsed": 104.73843995798961
+}

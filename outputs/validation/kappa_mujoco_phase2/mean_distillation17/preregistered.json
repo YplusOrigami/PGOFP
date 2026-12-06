@@ -1,0 +1,67 @@
+{
+  "registered_at_utc": "2026-12-03T16:33:44.131955+00:00",
+  "kind": "mean_scorer_residual_distillation_development",
+  "development_seed": 17,
+  "scope": "one FM fit; only after FM qualifies, matched endpoint/Sobolev students and time-JVP baseline",
+  "coordinates": "frozen PPO residual, decoded to original actions for every distribution/return evaluation",
+  "residual_limit": "atanh(.999); record clipping; no analytic Best-of-kappa law used",
+  "kappa1_anchor": "known native Gaussian identity in residual coordinates",
+  "fm": {
+    "steps": 20000,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "lr": 0.0003,
+    "states": 512,
+    "labels_per_state_kappa": 4096,
+    "heun_steps": 32,
+    "time_sampling": "endpoint_mixture",
+    "raw_and_ema_selection": true
+  },
+  "students": {
+    "methods": [
+      "endpoint",
+      "sobolev"
+    ],
+    "matched_cache": true,
+    "noise_samples_per_state_kappa": 256,
+    "warmup_kappa1": 5000,
+    "initial_steps": 20000,
+    "initial_lr": 0.0003,
+    "refine_steps": 20000,
+    "refine_lr": 0.0001,
+    "jacobian_weight": 0.05,
+    "ramp_steps": 2000,
+    "state_jacobian_group_average": true
+  },
+  "time_jvp_baseline_steps": 20000,
+  "distribution_gate": "all 16 validation states x kappa[1,2,3,4,6,8], 8192 samples, action/score KS < .05",
+  "return_gate": "mean validation return >= confirmed direct mean teacher minus .05*(calibration PPO-random)",
+  "closed_loop_evaluation": "same 100 development validation seeds as frozen teacher; not independent confirmation of students",
+  "checkpoint_selection": "fixed 8-state/1024-sample worst action/score KS, raw or EMA, every 5000 updates",
+  "stopping": "FM gate failure stops student training; no threshold changes, final tests or independent pipeline claims",
+  "latency": "include frozen PPO evaluation; student is one residual-generator evaluation plus frozen reference",
+  "new_training_environment_steps": 0,
+  "input_sha256": {
+    "outputs/validation/kappa_mujoco_phase2/pilot17/data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "outputs/validation/kappa_mujoco_phase2/pilot17/data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "outputs/validation/kappa_mujoco_phase2/pilot17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "outputs/validation/kappa_mujoco_phase2/pilot17/calibration.json": "bd93ad113527d7f00cb66ed5a8459a787057db5c7bebaebd65112312728d6806",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/mean/qualified_ensemble.pt": "d3e7b8220df5dce6a410ff15dfd111a44ecbc6cae348b25d87eca90d772b1593",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/mean/qualification.json": "42a5b2e4c7a2384f158098c56c5152093679644fb77ccbfdfc8dfb753cb192fe",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/results.json": "3099c6d8a17191389a09d6e38853546c9e0dba9c725623b974c390dd1e86febc",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/mean.json": "b7d4fdda3b31ae4a71e671d1224c9127d8ee72b273baa2b75cf86f92892beed3",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/preregistered.json": "e6d619e4ce192ec94123b1dd3f56ebe4b28210ccd7cbda30c68c7956ba6acfca"
+  },
+  "source_sha256": {
+    "scripts/run_kappa_mean_distillation.py": "2079bdba2f24c14347ba169907a3331c026e5ac130c23fdffec1ade9c27b96bc",
+    "src/rlharness/experiments/kappa_mujoco_actor.py": "a8420519ed0ae228cb2195a350e0f9a3b99a79e892c0b49bca90fd687fa9be21",
+    "src/rlharness/experiments/kappa_reference_coordinates.py": "da959e3c0764e4307097e705cc61bbbff15615514ec599634c03d5d5e390c47e",
+    "src/rlharness/experiments/kappa_student_loss.py": "a96d4179dbe02369c3523ef3e63f253620f15a1c691dd2371b563392ae94ccba",
+    "src/rlharness/algorithms/best_of_kappa/policy.py": "89fc4f9770f91e36965710183729dcb6cec69893cd29aaefcad09d61a599c6a7",
+    "src/rlharness/algorithms/best_of_kappa/coupling.py": "31e3fb0a9b04758ab4ae576f6540c2280d367c39225599266ae2688b035f0e48",
+    "tests/unit/test_kappa_reference_coordinates.py": "61f21e9320026f5fd7eb392d34b538968e76cdc04fb4eab2e5d9ea10a7d578da"
+  }
+}

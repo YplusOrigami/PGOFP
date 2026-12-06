@@ -1,0 +1,11 @@
+["/Volumes/T7/projects/PGOFP/.venv/bin/python", "-m", "rlharness", "train", "env=inverted_pendulum", "algorithm=gaussian_flame_m", "prior=gaussian", "source.kind=gaussian", "device=cpu", "seed=7", "smoke=true", "output_dir=/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/inverted_pendulum__gaussian_flame_m/runs", "train.total_env_steps=64", "train.num_envs=1", "train.learning_starts=8", "train.batch_size=8", "train.utd_ratio=0.25", "train.log_interval=8", "network.actor_hidden=[16,16]", "network.critic_hidden=[16,16]", "algorithm.params.hidden=[16,16]", "algorithm.K_train=2", "algorithm.K_local=0", "algorithm.density.steps=1", "replay.capacity=256", "eval.interval=64", "eval.episodes=2", "eval.max_steps=32", "eval.representative_action=false", "checkpoint.interval=64", "logging.tensorboard=false", "logging.wandb.mode=disabled", "env.kwargs.max_episode_steps=32"]
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 14,
+  "wall_time_sec": 0.16471195220947266,
+  "best_eval_return": 6.5
+}
+run dir: /Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/inverted_pendulum__gaussian_flame_m/runs/InvertedPendulum-v5__gaussian_flame_m__none-gauss__s7__4044e421__fd6837

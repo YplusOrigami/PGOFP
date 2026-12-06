@@ -1,0 +1,74 @@
+{
+  "1": {
+    "score_ks": 0.017175912857055664,
+    "action_ks": 0.01259031891822815,
+    "right_mass": 0.503173828125,
+    "mode_mass_error": 0.003173828125,
+    "score_mean": 0.5087292790412903,
+    "score_mean_theory": 0.5,
+    "score_mean_error": 0.008729279041290283
+  },
+  "2": {
+    "score_ks": 0.01929539442062378,
+    "action_ks": 0.017583876848220825,
+    "right_mass": 0.514404296875,
+    "mode_mass_error": 0.014404296875,
+    "score_mean": 0.6617732048034668,
+    "score_mean_theory": 0.6666666666666666,
+    "score_mean_error": 0.004893481731414795
+  },
+  "4": {
+    "score_ks": 0.027442529797554016,
+    "action_ks": 0.021176457405090332,
+    "right_mass": 0.49853515625,
+    "mode_mass_error": 0.00146484375,
+    "score_mean": 0.8026922941207886,
+    "score_mean_theory": 0.8,
+    "score_mean_error": 0.002692282199859619
+  },
+  "8": {
+    "score_ks": 0.03330439329147339,
+    "action_ks": 0.026677250862121582,
+    "right_mass": 0.500732421875,
+    "mode_mass_error": 0.000732421875,
+    "score_mean": 0.890051543712616,
+    "score_mean_theory": 0.8888888888888888,
+    "score_mean_error": 0.0011626482009887695
+  },
+  "16": {
+    "score_ks": 0.07779401540756226,
+    "action_ks": 0.03643578290939331,
+    "right_mass": 0.499267578125,
+    "mode_mass_error": 0.000732421875,
+    "score_mean": 0.9354845285415649,
+    "score_mean_theory": 0.9411764705882353,
+    "score_mean_error": 0.005691945552825928
+  },
+  "3.5": {
+    "score_ks": 0.025522977113723755,
+    "action_ks": 0.021387934684753418,
+    "right_mass": 0.499755859375,
+    "mode_mass_error": 0.000244140625,
+    "score_mean": 0.78203284740448,
+    "score_mean_theory": 0.7777777777777778,
+    "score_mean_error": 0.004255056381225586
+  },
+  "6": {
+    "score_ks": 0.046256959438323975,
+    "action_ks": 0.024802565574645996,
+    "right_mass": 0.5078125,
+    "mode_mass_error": 0.0078125,
+    "score_mean": 0.8606958985328674,
+    "score_mean_theory": 0.8571428571428571,
+    "score_mean_error": 0.003553032875061035
+  },
+  "12": {
+    "score_ks": 0.06144726276397705,
+    "action_ks": 0.03390228748321533,
+    "right_mass": 0.522216796875,
+    "mode_mass_error": 0.022216796875,
+    "score_mean": 0.9187177419662476,
+    "score_mean_theory": 0.9230769230769231,
+    "score_mean_error": 0.004359185695648193
+  }
+}

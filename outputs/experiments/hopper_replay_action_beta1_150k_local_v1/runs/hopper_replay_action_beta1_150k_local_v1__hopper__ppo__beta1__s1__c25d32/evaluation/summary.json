@@ -1,0 +1,23 @@
+{
+  "outcome": "completed",
+  "env_transitions": 150000,
+  "gradient_steps": 145001,
+  "wall_time_sec": 30624.814683914185,
+  "best_eval_return": 3468.420931987913,
+  "final_eval": {
+    "eval/return_mean": 3255.584548762713,
+    "eval/return_std": 395.01919485713813,
+    "eval/length_mean": 931.7,
+    "eval/failure_rate": 0.3,
+    "eval/episodes": 10.0,
+    "eval/action_saturation": 0.02453037235926981,
+    "eval/action_smoothness": 0.46087888463578724,
+    "eval_representative/return_mean": 2663.5664526772753,
+    "eval_representative/return_std": 644.8642098636968,
+    "eval_representative/length_mean": 748.4,
+    "eval_representative/failure_rate": 0.8,
+    "eval_representative/episodes": 5.0,
+    "eval_representative/action_saturation": 0.019318943670198915,
+    "eval_representative/action_smoothness": 0.09694504653202837
+  }
+}

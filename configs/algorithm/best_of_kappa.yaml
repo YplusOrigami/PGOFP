@@ -1,0 +1,13 @@
+# Full defaults are registered in algorithms/best_of_kappa/config.py.
+name: best_of_kappa
+gamma: 0.99
+target_tau: 0.005
+params:
+  mode: online            # collect | offline | online
+  method: meanflow        # meanflow | flow_matching
+  kappa_features: log     # log | log_scale (inverse/linear strength and state interaction)
+  strengths: [1.0, 2.0, 4.0]
+  deploy_kappa: 2.0
+  selection: fixed        # adaptive charges paired rollout interactions to the training budget
+forces:
+  source.kind: gaussian

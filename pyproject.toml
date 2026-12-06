@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pgofp"
-version = "0.1.0"
-description = "Prior-Guided One-Step Flow Policy (PGOFP): control-prior source distributions for one-step MeanFlow max-entropy RL"
+name = "rlharness"
+version = "0.2.0"
+description = "Extensible reinforcement learning training and evaluation harness with reusable simulation environments"
 requires-python = ">=3.10,<3.13"
 dependencies = [
     "numpy>=1.26",
@@ -22,7 +22,8 @@ analysis = ["pandas", "matplotlib", "scipy"]
 dev = ["pytest>=8", "ruff"]
 
 [project.scripts]
-pgofp = "pgofp.cli:main"
+rlharness = "rlharness.cli:main"
+pgofp = "rlharness.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

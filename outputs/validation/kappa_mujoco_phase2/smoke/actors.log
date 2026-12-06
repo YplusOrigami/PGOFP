@@ -1,0 +1,14 @@
+flow_matching 100 validation 0.6640625 0.84375
+flow_matching 200 validation 0.59375 0.8359375
+flow_matching 300 validation 0.7734375 0.8359375
+flow_matching 400 validation 0.796875 0.8359375
+flow_matching 500 validation 0.8359375 0.828125
+student False 100 validation 0.6484375
+student False 200 validation 0.6484375
+student False 250 validation 0.6328125
+student True 100 validation 0.6328125
+student True 200 validation 0.6015625
+student True 250 validation 0.59375
+Smoke fm 26.5
+Smoke student_endpoint 13.5
+Smoke student_sobolev 14.5

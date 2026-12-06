@@ -1,0 +1,5 @@
+context teacher 5000/20000: validation=0.0748/0.1045
+context teacher 10000/20000: validation=0.0853/0.0674
+context teacher 15000/20000: validation=0.1047/0.0600
+context teacher 20000/20000: validation=0.0638/0.0598
+context teacher test 0.07197059419672669 passed 102 / 104

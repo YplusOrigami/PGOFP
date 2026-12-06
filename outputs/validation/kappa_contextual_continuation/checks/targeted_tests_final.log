@@ -1,0 +1,7 @@
+...........................................                              [100%]
+=============================== warnings summary ===============================
+tests/unit/test_kappa_transport.py::test_external_noise_does_not_receive_gradients
+  /Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

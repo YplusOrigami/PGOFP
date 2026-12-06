@@ -1,0 +1,5 @@
+{
+  "time": "2026-12-04T14:17:16.742815+08:00",
+  "error": "'numpy.ndarray' object has no attribute 'numpy'",
+  "stage": "run"
+}

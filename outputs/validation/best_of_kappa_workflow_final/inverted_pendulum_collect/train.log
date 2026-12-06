@@ -1,0 +1,13 @@
+{
+  "outcome": "completed",
+  "env_transitions": 64,
+  "gradient_steps": 0,
+  "collection_steps": 64,
+  "selection_steps": 0,
+  "test_eval_steps": 11,
+  "rounds": 0,
+  "deploy_kappa": 1.0,
+  "reference_version": 0,
+  "wall_time_sec": 0.05434083938598633
+}
+run dir: outputs/validation/best_of_kappa_workflow_final/inverted_pendulum_collect/runs/InvertedPendulum-v5__best_of_kappa__meanflow__s0__1df1935f__6bc0c1

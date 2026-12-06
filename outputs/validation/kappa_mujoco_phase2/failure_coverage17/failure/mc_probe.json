@@ -1,0 +1,45 @@
+{
+  "steps": 0,
+  "horizon": 500,
+  "gamma": 0.99,
+  "tail_checks": [
+    {
+      "index": 39330,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    },
+    {
+      "index": 39333,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    },
+    {
+      "index": 22105,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    },
+    {
+      "index": 39336,
+      "extra_return_mean": 0.0,
+      "extra_return_max_abs": 0.0,
+      "horizon": 500,
+      "extended_horizon": 1000
+    }
+  ],
+  "policy": "first forced action, then frozen reference; no TimeLimit termination",
+  "reference_snapshot_sha256": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+  "dataset_sha256": "c0a236c98dbb21f58020b59841402bdee7401eaa7beb84ba356a3e18cf5cddf3",
+  "split": "validation_only",
+  "privileged_simulator_diagnostic": true,
+  "inherited_environment_steps": 258856,
+  "inherited_from": "outputs/validation/kappa_mujoco_phase2/pilot17",
+  "inherited_mc_probe_sha256": "dae606a6e8315b6fb867eb1fcbb11db60a00a669259a162053b99804b167e81a",
+  "inherited_dataset_sha256": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+  "rebind_reason": "original dataset prefix, heldout splits, policy and probe values preserved exactly"
+}

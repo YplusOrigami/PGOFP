@@ -5,7 +5,7 @@ import pytest
 gym = pytest.importorskip("gymnasium")
 pytest.importorskip("mujoco")
 
-from pgofp.controllers.pid import InvertedPendulumPID, ReacherPID  # noqa: E402
+from rlharness.controllers.pid import InvertedPendulumPID, ReacherPID  # noqa: E402
 
 pytestmark = pytest.mark.mujoco
 
@@ -52,9 +52,9 @@ def test_reacher_pd_reaches_target():
 
 
 def test_mpc_balances_pendulum_and_is_deterministic_and_does_not_touch_env():
-    from pgofp.controllers.mpc import CEMMPC
-    from pgofp.core.specs import ActionSpec, EnvSpec
-    from pgofp.core.exceptions import UnsupportedCombinationError
+    from rlharness.controllers.mpc import CEMMPC
+    from rlharness.core.specs import ActionSpec, EnvSpec
+    from rlharness.core.exceptions import UnsupportedCombinationError
 
     spec = EnvSpec("InvertedPendulum-v5", 4, ActionSpec((-3.0,), (3.0,)))
     cfg = {"horizon": 15, "population": 64, "iterations": 3, "init_std": 0.4, "elite_fraction": 0.1,

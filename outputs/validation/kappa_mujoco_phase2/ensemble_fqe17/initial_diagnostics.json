@@ -1,0 +1,59 @@
+{
+  "models": {
+    "baseline": {
+      "scoring_diagnostics_only": {
+        "min": {
+          "reliable_pair_accuracy": 0.646875,
+          "value_rmse": 125.1098914065771
+        },
+        "head1": {
+          "reliable_pair_accuracy": 0.69375,
+          "value_rmse": 125.10870566758808
+        },
+        "head2": {
+          "reliable_pair_accuracy": 0.665625,
+          "value_rmse": 125.16393826232671
+        },
+        "mean": {
+          "reliable_pair_accuracy": 0.696875,
+          "value_rmse": 125.13002275029932
+        },
+        "min_network64": {
+          "reliable_pair_accuracy": 0.646875,
+          "value_rmse": 125.1098948772668
+        }
+      },
+      "states_with_min_head_switches": 10,
+      "max_abs_score32_minus_network64": 8.348235519406444e-05
+    },
+    "failure": {
+      "scoring_diagnostics_only": {
+        "min": {
+          "reliable_pair_accuracy": 0.634375,
+          "value_rmse": 84.61208563282415
+        },
+        "head1": {
+          "reliable_pair_accuracy": 0.459375,
+          "value_rmse": 84.28541697161609
+        },
+        "head2": {
+          "reliable_pair_accuracy": 0.60625,
+          "value_rmse": 84.56124556412462
+        },
+        "mean": {
+          "reliable_pair_accuracy": 0.528125,
+          "value_rmse": 84.41091626870465
+        },
+        "min_network64": {
+          "reliable_pair_accuracy": 0.634375,
+          "value_rmse": 84.61208407707336
+        }
+      },
+      "states_with_min_head_switches": 6,
+      "max_abs_score32_minus_network64": 8.324633222400735e-05
+    }
+  },
+  "new_environment_steps": 0,
+  "precision_scope": "double critic network on fixed float32 features, not full PPO/input precision",
+  "interpretation": "development hypothesis only; no gate or checkpoint change from these diagnostics"
+}

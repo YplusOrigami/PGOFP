@@ -1,0 +1,28 @@
+Evaluating seed 1 at 20000 steps
+Evaluating seed 2 at 20000 steps
+Evaluating seed 1 at 150000 steps
+Evaluating seed 2 at 150000 steps
+[
+  {
+    "seed": 1,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 362.3375874030345,
+    "return_150k": 2363.7276543556145,
+    "holdout_frozen_ppo": 3675.6241247007347,
+    "holdout_20k": 260.7215548359463,
+    "holdout_150k": 2577.895906256539,
+    "holdout_gain_150k_vs_20k": 2317.1743514205928
+  },
+  {
+    "seed": 2,
+    "outcome": "completed",
+    "env_steps": 150000,
+    "return_20k": 247.1297149648054,
+    "return_150k": 1656.6075986112362,
+    "holdout_frozen_ppo": 3675.6241247007347,
+    "holdout_20k": 234.40107160853304,
+    "holdout_150k": 1372.971774454826,
+    "holdout_gain_150k_vs_20k": 1138.5707028462928
+  }
+]

@@ -2,9 +2,9 @@ import numpy as np
 import pytest
 import torch
 
-from pgofp.core.exceptions import ConfigError
-from pgofp.core.types import CONTEXT_FIELDS, ContextSpec
-from pgofp.data.replay_buffer import ReplayBuffer
+from rlharness.core.exceptions import ConfigError
+from rlharness.core.types import CONTEXT_FIELDS, ContextSpec
+from rlharness.data.replay_buffer import ReplayBuffer
 
 
 def _rec(n, d=2, o=3, M=1, base=0.0):

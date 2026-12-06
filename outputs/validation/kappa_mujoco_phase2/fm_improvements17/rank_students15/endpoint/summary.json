@@ -1,0 +1,40 @@
+{
+  "objective": "endpoint",
+  "steps": 20000,
+  "warmup_steps": 0,
+  "history": [
+    {
+      "step": 5000,
+      "loss": 0.014574487693607807,
+      "derivative_loss": 0.0,
+      "raw": 0.9296875,
+      "ema": 0.8974609375
+    },
+    {
+      "step": 10000,
+      "loss": 0.005196939688175917,
+      "derivative_loss": 0.0,
+      "raw": 0.865234375,
+      "ema": 0.892578125
+    },
+    {
+      "step": 15000,
+      "loss": 0.002194394823163748,
+      "derivative_loss": 0.0,
+      "raw": 0.8193359375,
+      "ema": 0.8359375
+    },
+    {
+      "step": 20000,
+      "loss": 0.001949519501067698,
+      "derivative_loss": 0.0,
+      "raw": 0.8583984375,
+      "ema": 0.82421875
+    }
+  ],
+  "best_validation_worst": 0.8193359375,
+  "new_environment_steps": 0,
+  "original_time_jvp": false,
+  "scientific_stage_passed": false,
+  "final_test_used": false
+}

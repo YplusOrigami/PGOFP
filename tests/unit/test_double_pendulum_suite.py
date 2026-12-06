@@ -4,10 +4,11 @@ from pathlib import Path
 
 import pytest
 
-from pgofp.config.compose import compose
-from pgofp.experiments import benchmark_suite as suite
+from rlharness.config.compose import compose
+from rlharness.experiments import benchmark_suite as suite
 
 SPEC = Path(__file__).resolve().parents[2] / "configs/experiment/double_pendulum_prior_beta_300k.yaml"
+MPC_200K_SPEC = SPEC.with_name("double_pendulum_mpc_beta_200k.yaml")
 
 
 def test_exact_18_runs_and_300k_budget_and_same_learning_protocol(tmp_path):
@@ -105,3 +106,38 @@ def test_execution_acceptance_uses_300k_not_previous_30k(monkeypatch, tmp_path):
     assert seen == {"parallel": 3, "steps": 300000}
     preflight = json.loads((tmp_path / "preflight.json").read_text())
     assert preflight["max_parallel"] == 3 and preflight["flow_steps_each"] == 300000
+
+
+def test_200k_mpc_suite_preserves_fifteen_runs_and_original_launch_order(tmp_path):
+    """The previous 200k matrix remains available under a budget-accurate name."""
+    spec = suite.load_suite(MPC_200K_SPEC)
+    assert spec["name"] == "double_pendulum_mpc_beta_sweep_200k_v1"
+    assert spec["ppo_envs"] == [] and spec["pid_envs"] == []
+    assert spec["flow_steps"] == 200000 and spec["max_parallel"] == 3
+    assert spec["betas"] == [1.0, 0.75, 0.5, 0.0, 0.25]
+    assert suite.default_prior_paths(spec, tmp_path) == {}
+    plans = suite.build_plans(spec, {}, device="cuda")
+    assert len(plans) == len({plan.run_key for plan in plans}) == 15
+    assert [(p.axes["prior"], p.axes["source.beta"], p.seed) for p in plans] == [
+        ("mpc", beta, seed) for beta in (1.0, 0.75, 0.5, 0.0, 0.25) for seed in (0, 1, 2)
+    ]
+    for plan in plans:
+        cfg = compose(plan.overrides)
+        assert cfg.train.total_env_steps == 200000
+        assert cfg.logging.wandb.project == "pgofp-inverted_double_pendulum-200k"
+        assert cfg.prior.controller.version == "double_pendulum_cem_v1"
+
+
+def test_budget_specific_launchers_select_matching_specs():
+    root = SPEC.parents[2]
+    for budget, spec in ((200, MPC_200K_SPEC), (300, SPEC)):
+        launcher = root / f"launch_double_pendulum_{budget}k.sh"
+        assert f"configs/experiment/{spec.name}" in launcher.read_text()
+
+
+def test_200k_and_300k_share_learning_protocol():
+    old = suite.load_suite(MPC_200K_SPEC)
+    new = suite.load_suite(SPEC)
+    omit_budget = lambda overrides: [value for value in overrides if not value.startswith("train.total_env_steps=")]
+    assert omit_budget(old["flow_overrides"]) == omit_budget(new["flow_overrides"])
+    assert old["prior_overrides"] == new["prior_overrides"]

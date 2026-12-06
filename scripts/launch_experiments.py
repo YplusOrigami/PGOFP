@@ -1,8 +1,8 @@
 #!/usr/bin/env python
-"""Thin entry point; implementation lives in pgofp.cli (no algorithm code is duplicated here)."""
+"""Thin entry point; implementation lives in rlharness.cli (no algorithm code is duplicated here)."""
 import sys
 
-from pgofp.cli import COMMANDS
+from rlharness.cli import COMMANDS
 
 if __name__ == "__main__":
     sys.exit(COMMANDS["launch"](sys.argv[1:]))

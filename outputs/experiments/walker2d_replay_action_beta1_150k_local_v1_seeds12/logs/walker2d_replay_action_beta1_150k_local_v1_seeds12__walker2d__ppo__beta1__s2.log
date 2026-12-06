@@ -1,0 +1,10 @@
+/Volumes/T7/projects/PGOFP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "outcome": "completed",
+  "env_transitions": 150000,
+  "gradient_steps": 145001,
+  "wall_time_sec": 32723.221395015717,
+  "best_eval_return": 3170.2298336259196
+}
+run dir: /Volumes/T7/projects/PGOFP/outputs/experiments/walker2d_replay_action_beta1_150k_local_v1_seeds12/runs/walker2d_replay_action_beta1_150k_local_v1_seeds12__walker2d__ppo__beta1__s2__f59a51

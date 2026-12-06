@@ -1,0 +1,70 @@
+{
+  "modes": {
+    "source_only": 0.0,
+    "flow_25pct": 0.25,
+    "flow_50pct": 0.5,
+    "flow_full": 1.0
+  },
+  "checkpoints": [
+    [
+      "double_pendulum",
+      0,
+      "outputs/experiments/double_pendulum_zt_20k/runs/replay_action_s0/checkpoints/final.pt"
+    ],
+    [
+      "double_pendulum",
+      1,
+      "outputs/experiments/double_pendulum_zt_20k/runs/replay_action_s1/checkpoints/final.pt"
+    ],
+    [
+      "double_pendulum",
+      2,
+      "outputs/experiments/double_pendulum_zt_20k/runs/replay_action_s2/checkpoints/final.pt"
+    ],
+    [
+      "half_cheetah",
+      0,
+      "outputs/experiments/halfcheetah_replay_action_beta1_150k_local_v1/runs/halfcheetah_replay_action_beta1_150k_local_v1__half_cheetah__ppo__beta1__s0__1d596a/checkpoints/final.pt"
+    ],
+    [
+      "half_cheetah",
+      1,
+      "outputs/experiments/halfcheetah_replay_action_beta1_150k_local_v1/runs/halfcheetah_replay_action_beta1_150k_local_v1__half_cheetah__ppo__beta1__s1__82ef04/checkpoints/final.pt"
+    ],
+    [
+      "half_cheetah",
+      2,
+      "outputs/experiments/halfcheetah_replay_action_beta1_150k_local_v1/runs/halfcheetah_replay_action_beta1_150k_local_v1__half_cheetah__ppo__beta1__s2__9c25d6/checkpoints/final.pt"
+    ],
+    [
+      "walker2d",
+      0,
+      "outputs/experiments/walker2d_replay_action_beta1_150k_local_v1/runs/walker2d_replay_action_beta1_150k_local_v1__walker2d__ppo__beta1__s0__beab4a/checkpoints/final.pt"
+    ],
+    [
+      "walker2d",
+      1,
+      "outputs/experiments/walker2d_replay_action_beta1_150k_local_v1_seeds12/runs/walker2d_replay_action_beta1_150k_local_v1_seeds12__walker2d__ppo__beta1__s1__de38fe/checkpoints/final.pt"
+    ],
+    [
+      "walker2d",
+      2,
+      "outputs/experiments/walker2d_replay_action_beta1_150k_local_v1_seeds12/runs/walker2d_replay_action_beta1_150k_local_v1_seeds12__walker2d__ppo__beta1__s2__f59a51/checkpoints/final.pt"
+    ],
+    [
+      "walker2d_best",
+      0,
+      "outputs/experiments/walker2d_replay_action_beta1_150k_local_v1/runs/walker2d_replay_action_beta1_150k_local_v1__walker2d__ppo__beta1__s0__beab4a/checkpoints/best.pt"
+    ],
+    [
+      "walker2d_best",
+      1,
+      "outputs/experiments/walker2d_replay_action_beta1_150k_local_v1_seeds12/runs/walker2d_replay_action_beta1_150k_local_v1_seeds12__walker2d__ppo__beta1__s1__de38fe/checkpoints/best.pt"
+    ],
+    [
+      "walker2d_best",
+      2,
+      "outputs/experiments/walker2d_replay_action_beta1_150k_local_v1_seeds12/runs/walker2d_replay_action_beta1_150k_local_v1_seeds12__walker2d__ppo__beta1__s2__f59a51/checkpoints/best.pt"
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "checkpoint": "/Volumes/T7/projects/PGOFP/outputs/validation/framework_refactor_20261202/toy__gaussian_flame_m/runs/ToyReach-v0__gaussian_flame_m__none-gauss__s7__5878a0a0__a3a728/checkpoints/final.pt",
+  "algorithm": "gaussian_flame_m",
+  "env_transitions": 64,
+  "frozen_source_spec": {
+    "kind": "gaussian",
+    "beta": 0.0,
+    "sigma_base": 1.0,
+    "sigma_prior": 0.3,
+    "sigma_min": 0.05,
+    "sigma_max": 2.0,
+    "std_multiplier": 1.0,
+    "prior_std_mode": "fixed",
+    "component_weights": [
+      1.0
+    ],
+    "version": 0,
+    "schema_version": 1
+  },
+  "K_eval": 1,
+  "summary": {
+    "eval/return_mean": -20.265894006937742,
+    "eval/return_std": 0.5001783929765224,
+    "eval/length_mean": 20.0,
+    "eval/failure_rate": 0.0,
+    "eval/episodes": 2.0,
+    "eval/action_saturation": 0.0,
+    "eval/action_smoothness": 0.7954083771297806
+  }
+}

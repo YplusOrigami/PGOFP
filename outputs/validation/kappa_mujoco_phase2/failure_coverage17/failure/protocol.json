@@ -1,0 +1,65 @@
+{
+  "kind": "mujoco_phase2_coverage_development",
+  "env_id": "InvertedDoublePendulum-v5",
+  "seed": 17,
+  "reference_artifact": "artifacts/priors/mujoco_prior_beta_30k_v1/inverted_double_pendulum_ppo_seed100/stage_500000",
+  "reference_hash": "7a36554d21095aa1f00f5467d40897137782ab63387f916497ee79c2ee6c0eed",
+  "exploration": 0,
+  "data_steps": 60343,
+  "collection_episode_cap": null,
+  "train_kappas": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "evaluation_kappas": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "deploy_kappa": 4,
+  "gamma": 0.99,
+  "target_tau": 0.005,
+  "fqe_samples": 8,
+  "fqe_hidden": [
+    256,
+    256
+  ],
+  "fqe_lr": 0.0001,
+  "fqe_steps": 50000,
+  "fqe_max_steps": 50000,
+  "fqe_batch": 256,
+  "actor_hidden": [
+    128,
+    128,
+    128
+  ],
+  "probe_states": 16,
+  "probe_actions": 8,
+  "probe_repeats": 8,
+  "probe_horizon": 500,
+  "rank_accuracy_gate": 0.7,
+  "reliable_pair_coverage_gate": 0.1,
+  "scientific_acceptance": true,
+  "pilot_not_formal_independent_pipeline": true,
+  "reference_prior_seed": 100,
+  "fm_steps": 20000,
+  "student_steps": 20000,
+  "fm_state_bank": 512,
+  "label_bank": 4096,
+  "student_noise_cache": 256,
+  "normalization": "freeze original training-only mean, std and clip; PPO normalization unchanged",
+  "evaluation_seeds": {
+    "calibration": 1700000,
+    "direct_validation": 1800000,
+    "final_test": 1900000
+  },
+  "selection": "Offline Bellman residual first; simulator-assisted validation gates. Final test seeds are not used for tuning.",
+  "counting": "Pretraining, collection, simulator diagnostics and policy evaluation are reported separately.",
+  "coverage_arm": "failure",
+  "coverage_preregistration_sha256": "ab90c6b4d11f2dae8851c934855db258aae148fbf2f8d6231c814f3d6b7fe92b"
+}

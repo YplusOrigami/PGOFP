@@ -1,0 +1,77 @@
+{
+  "history": [
+    {
+      "step": 5000,
+      "train_loss": 1.6670632362365723,
+      "validation_bellman_mse": 67.58158111572266,
+      "q_mean": 132.291259765625,
+      "critic_disagreement": 0.19880744814872742
+    },
+    {
+      "step": 10000,
+      "train_loss": 0.07654915750026703,
+      "validation_bellman_mse": 40.91452407836914,
+      "q_mean": 303.63525390625,
+      "critic_disagreement": 0.15574616193771362
+    },
+    {
+      "step": 15000,
+      "train_loss": 10.164563179016113,
+      "validation_bellman_mse": 28.053407669067383,
+      "q_mean": 439.3682861328125,
+      "critic_disagreement": 0.21486058831214905
+    },
+    {
+      "step": 20000,
+      "train_loss": 1.3347539901733398,
+      "validation_bellman_mse": 22.277950286865234,
+      "q_mean": 545.5821533203125,
+      "critic_disagreement": 0.27591654658317566
+    },
+    {
+      "step": 25000,
+      "train_loss": 6.027446269989014,
+      "validation_bellman_mse": 19.521312713623047,
+      "q_mean": 628.7662963867188,
+      "critic_disagreement": 0.29174262285232544
+    },
+    {
+      "step": 30000,
+      "train_loss": 0.6968103051185608,
+      "validation_bellman_mse": 18.24787139892578,
+      "q_mean": 693.3272705078125,
+      "critic_disagreement": 0.38506484031677246
+    },
+    {
+      "step": 35000,
+      "train_loss": 2.3219168186187744,
+      "validation_bellman_mse": 18.062088012695312,
+      "q_mean": 743.4642333984375,
+      "critic_disagreement": 0.2930677533149719
+    },
+    {
+      "step": 40000,
+      "train_loss": 1.2492088079452515,
+      "validation_bellman_mse": 20.37822151184082,
+      "q_mean": 782.8455810546875,
+      "critic_disagreement": 0.36593782901763916
+    },
+    {
+      "step": 45000,
+      "train_loss": 1.5662519931793213,
+      "validation_bellman_mse": 22.39040756225586,
+      "q_mean": 813.4547729492188,
+      "critic_disagreement": 0.3537386953830719
+    },
+    {
+      "step": 50000,
+      "train_loss": 0.35618746280670166,
+      "validation_bellman_mse": 25.417015075683594,
+      "q_mean": 837.0926513671875,
+      "critic_disagreement": 0.3059290051460266
+    }
+  ],
+  "elapsed_seconds": 281.9935442089918,
+  "start_step": 0,
+  "training_environment_steps": 0
+}

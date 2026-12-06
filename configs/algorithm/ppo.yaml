@@ -1,4 +1,4 @@
-# PPO (prior制备 and classic comparison). Own entry points: scripts/train_prior.py / baselines.
+# PPO: the unified lifecycle saves checkpoints for standalone evaluation and resume.
 name: ppo
 gamma: 0.99
 params:
@@ -15,3 +15,6 @@ params:
   total_steps: 1000000
   normalize_obs: true
   normalize_advantage: true
+
+forces:
+  source.kind: gaussian

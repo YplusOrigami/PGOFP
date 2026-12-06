@@ -1,0 +1,51 @@
+{
+  "motivation": "isolate solver discretization from conditional field fitting at the three worst development cases",
+  "diagnostic_only": true,
+  "checkpoint_sha256": "bb8e356ab1ddc8e79c4c9470ecfe080e73392d01f966076d8c56b67bc035cb3e",
+  "source_sha256": "2b83bb0c800e0a039f8eed92fd96a7c7e9d43ffbda8b4015e83e51f7c405ae9e",
+  "rows": [
+    {
+      "index": 4973,
+      "kappa": 8,
+      "steps": 128,
+      "ks_against_32": 0.00244140625,
+      "max_pseudo_action_difference": 0.0005231201648712158
+    },
+    {
+      "index": 4973,
+      "kappa": 8,
+      "steps": 512,
+      "ks_against_32": 0.00244140625,
+      "max_pseudo_action_difference": 0.0005574226379394531
+    },
+    {
+      "index": 35968,
+      "kappa": 8,
+      "steps": 128,
+      "ks_against_32": 0.00244140625,
+      "max_pseudo_action_difference": 0.0003279149532318115
+    },
+    {
+      "index": 35968,
+      "kappa": 8,
+      "steps": 512,
+      "ks_against_32": 0.00244140625,
+      "max_pseudo_action_difference": 0.00034931302070617676
+    },
+    {
+      "index": 4973,
+      "kappa": 6,
+      "steps": 128,
+      "ks_against_32": 0.001953125,
+      "max_pseudo_action_difference": 0.00025631487369537354
+    },
+    {
+      "index": 4973,
+      "kappa": 6,
+      "steps": 512,
+      "ks_against_32": 0.001953125,
+      "max_pseudo_action_difference": 0.00027242302894592285
+    }
+  ],
+  "new_environment_steps": 0
+}

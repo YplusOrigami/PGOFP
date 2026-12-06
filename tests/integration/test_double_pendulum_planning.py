@@ -3,7 +3,7 @@ import numpy as np
 import pytest
 pytest.importorskip('gymnasium')
 pytest.importorskip('mujoco')
-from pgofp.envs.mujoco.planning import RolloutPlanner, double_pendulum_tip
+from rlharness.envs.mujoco.planning import RolloutPlanner, double_pendulum_tip
 
 
 def test_public_state_and_kinematics():

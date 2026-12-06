@@ -1,8 +1,8 @@
 import pytest
 
-from pgofp.config.compose import compose, config_hash
-from pgofp.config.validate import validate_config
-from pgofp.core.exceptions import (BackendUnavailableError, ConfigError, UnsupportedCombinationError)
+from rlharness.config.compose import compose, config_hash
+from rlharness.config.validate import validate_config
+from rlharness.core.exceptions import (BackendUnavailableError, ConfigError, UnsupportedCombinationError)
 
 
 def test_default_compose_valid():

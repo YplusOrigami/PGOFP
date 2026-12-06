@@ -1,0 +1,52 @@
+{
+  "time": "2026-12-04T01:16:13.552130+08:00",
+  "step": "step04_qcurve",
+  "change": "\u7528\u51bb\u7ed3Q\u7684\u52a8\u4f5c\u8bc4\u5206\u5f62\u72b6\u4f5c\u4e3a\u6559\u5e08\u6761\u4ef6",
+  "motivation": "\u539f\u59cb\u72b6\u6001\u5230\u52a8\u4f5c\u6392\u540d\u53d8\u5316\u590d\u6742\uff1b\u8ba9\u6559\u5e08\u76f4\u63a5\u770b\u5230\u6807\u51c6\u5316\u6b8b\u5dee\u7f51\u683c\u4e0a\u7684\u8bc4\u5206\u66f2\u7ebf\uff0c\u514d\u53bb\u91cd\u65b0\u5b66\u4e60\u8bc4\u5206\u5668\u51e0\u4f55\u3002",
+  "spec": {
+    "name": "step04_qcurve",
+    "obs_dim": 9,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "feature_mode": "q_curve",
+    "kappa_features": "log_scale",
+    "anchor": true,
+    "steps": 20000,
+    "lr": 0.0003,
+    "check_every": 5000,
+    "initialization_seed": 17017,
+    "endpoint_weight": 1.0,
+    "curve_points": 129
+  },
+  "fixed": "\u540c\u4e00512\u72b6\u6001/4096\u6807\u7b7e\u5e93\u3001PPO\u3001\u5747\u503c\u8bc4\u5206\u5668\u3001\u5f52\u4e00\u5316\u3001\u6279\u6b21/\u566a\u58f0\u79cd\u5b50\u3001LR\u4e0e20k\u66f4\u65b0\u9884\u7b97",
+  "selection": "\u539f8\u9a8c\u8bc1\u72b6\u6001/1024\u6837\u672c\u7684\u6700\u574f\u52a8\u4f5c/\u8bc4\u5206KS\uff0craw\u6216EMA\uff0c\u6bcf5000\u6b65",
+  "audit": "\u539f16\u9a8c\u8bc1\u72b6\u6001\u00d7\u03ba[1,2,3,4,6,8]\u00d78192\u6837\u672c\uff0c\u6240\u6709\u52a8\u4f5c/\u8bc4\u5206KS<.05",
+  "endpoint_recipe": "warmup5000\uff1b\u6bcf8\u6b6564\u6837\u672c\uff0c\u540c32\u6b65Heun\uff1b\u5bc6\u5ea6\u6743\u91cd\uff1b\u03bb=1\u7684\u9891\u7387\u8865\u507f\u548c2k\u6e10\u5165",
+  "qcurve_recipe": "129\u4e2a\u03b5\u2208[-3.8,3.8]\uff1b\u51bb\u7ed3Q\u53cc\u7cbe\u5ea6\u7b97\u5f62\u72b6\u540e\u8f6cfloat32\uff1b\u51cf\u4e2d\u5fc3\u3001\u6309\u6700\u5927\u5e45\u5ea6\u6807\u51c6\u5316\uff0cfloor=1e-4",
+  "return_gate": "100\u4e2a\u539f\u9a8c\u8bc1\u79cd\u5b50\uff0c\u56de\u62a5\u4e0d\u4f4e\u4e8e\u76f4\u63a5\u6559\u5e08-.05*(\u6821\u51c6PPO-\u968f\u673a)",
+  "known_boundary": "\u03ba1\u6052\u7b49\u7ed3\u6784\u5728\u540e\u7eed\u6b65\u9aa4\u4fdd\u7559\uff1b\u4e0d\u964d\u4f4e\u603b\u4f53\u9608\u503c",
+  "no_final_test_or_student_bypass": true,
+  "input_sha256": {
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/label_bank.pt": "8e43a98b1b0a650926fc54d7f7b276bc79649fef030b89cea6c50cc6ff3850c4",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/protocol.json": "ce19e91f809d456fa3c8bc70966cd2bdf59aec2f28fe9c2bd801f8879ce22295",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.npz": "2ea0107902bcd31f52273e7f2334c85c2d4ccbc08940d22f1287c7784d02eb98",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/data.pt": "226f6278e80af7bfa345b0aa42ce958bdf35f43a162f7250ad16e02fa6f183fc",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/reference.pt": "511669ceec7faba445fb82fe01acdb82c494eb8551bf455607ecfcf216caea4f",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/fm/qualification.json": "07853561df68babb7591c1e35a95d8259f9bc8f14cfb2696076520461885d716",
+    "outputs/validation/kappa_mujoco_phase2/mean_distillation17/fm/best.pt": "436612a31de8e9873236640f8d748e933c4dae4b330e81eb20a3b478fd96bef6",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/results.json": "3099c6d8a17191389a09d6e38853546c9e0dba9c725623b974c390dd1e86febc",
+    "outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/closed_loop_confirmation100/mean.json": "b7d4fdda3b31ae4a71e671d1224c9127d8ee72b273baa2b75cf86f92892beed3",
+    "/Volumes/T7/projects/PGOFP/outputs/validation/kappa_mujoco_phase2/ensemble_fqe17/mean/qualified_ensemble.pt": "d3e7b8220df5dce6a410ff15dfd111a44ecbc6cae348b25d87eca90d772b1593"
+  },
+  "source_sha256": {
+    "scripts/improve_kappa_fm.py": "759db72030f1af38ef889b26a844a26dbacf0330cd972da487c169f79557de41",
+    "src/rlharness/experiments/kappa_fm_improvements.py": "c2140d027a619f269aed93d6a7eed868d87402ce30fde1f2c95701fff9d7d2ca",
+    "src/rlharness/experiments/kappa_mujoco_actor.py": "a8420519ed0ae228cb2195a350e0f9a3b99a79e892c0b49bca90fd687fa9be21",
+    "src/rlharness/experiments/kappa_reference_coordinates.py": "da959e3c0764e4307097e705cc61bbbff15615514ec599634c03d5d5e390c47e",
+    "src/rlharness/algorithms/best_of_kappa/policy.py": "89fc4f9770f91e36965710183729dcb6cec69893cd29aaefcad09d61a599c6a7",
+    "tests/unit/test_kappa_fm_improvements.py": "1121d1c6de5536a5cefcd4505faf7569fabd3660ccadebbd19fb6a97c47c1f02"
+  }
+}

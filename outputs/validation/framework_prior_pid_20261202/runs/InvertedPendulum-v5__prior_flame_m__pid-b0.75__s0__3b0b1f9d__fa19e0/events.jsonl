@@ -1,0 +1,5 @@
+{"utc": "2026-12-02T08:18:29Z", "kind": "config_warning", "message": "smoke=true: this run must not enter formal statistics"}
+{"utc": "2026-12-02T08:18:29Z", "kind": "checkpoint", "name": "best", "env_transitions": 32, "path": "outputs/validation/framework_prior_pid_20261202/runs/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0/checkpoints/best.pt"}
+{"utc": "2026-12-02T08:18:29Z", "kind": "checkpoint", "name": "best", "env_transitions": 64, "path": "outputs/validation/framework_prior_pid_20261202/runs/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0/checkpoints/best.pt"}
+{"utc": "2026-12-02T08:18:29Z", "kind": "checkpoint", "name": "last", "env_transitions": 64, "path": "outputs/validation/framework_prior_pid_20261202/runs/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0/checkpoints/last.pt"}
+{"utc": "2026-12-02T08:18:29Z", "kind": "checkpoint", "name": "final", "env_transitions": 64, "path": "outputs/validation/framework_prior_pid_20261202/runs/InvertedPendulum-v5__prior_flame_m__pid-b0.75__s0__3b0b1f9d__fa19e0/checkpoints/final.pt"}

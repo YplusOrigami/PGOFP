@@ -1,0 +1,121 @@
+{
+  "benchmark": "contextual_half_uniform_v2",
+  "teacher": "outputs/validation/kappa_contextual_continuation/teacher_quantile_refine/audited_teacher.pt",
+  "teacher_sha256": "00225f2805d7c15da7c4a2e44696ae2db37a84af72d79a65af4adb7cd8675527",
+  "train_states": [
+    -1.0,
+    -0.75,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "validation_states": [
+    -0.875,
+    -0.375,
+    0.125,
+    0.625
+  ],
+  "development_states": [
+    -0.625,
+    -0.125,
+    0.375,
+    0.875
+  ],
+  "train_kappas": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "test_kappas": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    3.5,
+    6,
+    12
+  ],
+  "threshold": 0.05,
+  "pilot_seed": 17,
+  "pilot_steps": 20000,
+  "pilot_lr": 0.0003,
+  "pilot_arms": {
+    "baseline": {
+      "kappa_features": "log",
+      "transport_loss": "mse"
+    },
+    "features": {
+      "kappa_features": "log_scale",
+      "transport_loss": "mse"
+    },
+    "density": {
+      "kappa_features": "log",
+      "transport_loss": "density_scaled"
+    },
+    "combined": {
+      "kappa_features": "log_scale",
+      "transport_loss": "density_scaled"
+    },
+    "sobolev": {
+      "kappa_features": "log_scale",
+      "transport_loss": "density_sobolev"
+    }
+  },
+  "selection": "Minimum worst validation error only across 5 arms and raw/EMA checkpoints; final audit remains unused until confirmations finish.",
+  "confirmation_seeds": [
+    17,
+    29,
+    43
+  ],
+  "confirmation_round_steps": [
+    20000,
+    20000
+  ],
+  "confirmation_lr": [
+    0.0003,
+    0.0001
+  ],
+  "warm_start": "All pilot arms use previous selected student s17; confirmation uses previous selected student of the matching seed. New feature weights start at zero, preserving initial policies.",
+  "cache_per_case": 2048,
+  "per_case": 16,
+  "teacher_queries_per_cache": 92160,
+  "density_loss": "Teacher latent empirical density squared, window=32, clipped [.05,100], global mean normalized; no analytic target CDF.",
+  "new_features": "[obs, log(k)/log(k_max), 1/k, k/k_max, obs*k/k_max]",
+  "final_audit_states": [
+    -0.9609375,
+    -0.7109375,
+    -0.4609375,
+    -0.2109375,
+    0.0390625,
+    0.2890625,
+    0.5390625,
+    0.7890625
+  ],
+  "final_audit_samples_per_case": 16384,
+  "teacher_final_seed": 5910011,
+  "student_final_seed_base": 6910000,
+  "old_audits_are_development": true,
+  "full_pass_rule": "Teacher and every confirmed student must pass validation, development test, and all 64 new audit cells.",
+  "amendments": [
+    {
+      "reason": "Four initial arms did not resolve validation interpolation errors; final audit has not started.",
+      "new_arm": "sobolev",
+      "supervision": "Exact teacher transport input Jacobians at the same 45 training cells and same cached noise points; no nearby state or kappa labels.",
+      "gradient_columns": [
+        "source_noise",
+        "state",
+        "log_kappa"
+      ],
+      "derivative_loss_weight": 0.05,
+      "derivative_scale_floor": 0.25,
+      "selection": "Minimum worst validation error across all 5 arms; final states, seed and threshold unchanged."
+    }
+  ]
+}

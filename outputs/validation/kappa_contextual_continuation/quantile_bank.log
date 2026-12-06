@@ -1,0 +1,10 @@
+context quantile bank (45, 65536)
+context teacher 2500/10000: validation=0.0547/0.0519
+context teacher 5000/10000: validation=0.0460/0.0489
+context teacher 7500/10000: validation=0.0459/0.0464
+context teacher 10000/10000: validation=0.0448/0.0454
+context teacher test 0.054433994691649334 passed 103 / 104
+context solver 32 0.04482846520919315
+context solver 64 0.04289052706811525
+context solver 128 0.042691215330169174
+context qualification False 0.051334129973317544 103

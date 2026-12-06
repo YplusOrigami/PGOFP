@@ -1,0 +1,42 @@
+{
+  "run_id": "half_cheetah__standard_normal__s0",
+  "parent_run_id": null,
+  "outcome": "failed_numerical",
+  "config_hash": "5fc3cfa10f4ea049",
+  "provenance": {
+    "utc_time": "2026-12-04T16:36:31Z",
+    "python": "3.12.11",
+    "platform": "macOS-15.4.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "versions": {
+      "torch": "2.14.1",
+      "numpy": "2.5.4",
+      "gymnasium": "1.4.0",
+      "mujoco": "3.16.0",
+      "omegaconf": "2.4.0",
+      "tensorboard": "2.21.0",
+      "wandb": "0.31.0"
+    },
+    "cuda_available": false,
+    "cuda_device": null,
+    "torch_threads": 1,
+    "git": {
+      "commit": "8535a44c775acc55de088b4459442359e761cf66",
+      "dirty": true
+    }
+  },
+  "env_spec_hash": "00b64f29d43de416",
+  "controller_versions": [
+    "ppo:a27496680c58:native"
+  ],
+  "smoke": false,
+  "updated_utc": "2026-12-04T16:36:31Z",
+  "summary": {
+    "outcome": "failed_numerical",
+    "env_transitions": 13632,
+    "gradient_steps": 8632,
+    "wall_time_sec": 2341.6324338912964,
+    "best_eval_return": -514.3586857432036,
+    "failure_stage": "training"
+  }
+}

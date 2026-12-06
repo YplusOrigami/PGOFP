@@ -1,0 +1,12 @@
+{
+  "all_current_input_and_source_hashes_verified": true,
+  "reports_figures_aggregate_hashes_verified": true,
+  "no_duplicate_log_sections": true,
+  "retry_scientific_spec_unchanged": true,
+  "regression_passed": 368,
+  "slow_deselected": 2,
+  "extra_gradient_updates": 40000,
+  "cumulative_environment_steps": 1014098,
+  "new_environment_steps": 0,
+  "final_test_used": false
+}

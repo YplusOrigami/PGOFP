@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "train_position": 0,
+      "kappa": 1,
+      "max_abs_jacobian": 1.483553171157837
+    },
+    {
+      "train_position": 0,
+      "kappa": 2,
+      "max_abs_jacobian": 9.240533828735352
+    },
+    {
+      "train_position": 0,
+      "kappa": 4,
+      "max_abs_jacobian": 16.114362716674805
+    },
+    {
+      "train_position": 0,
+      "kappa": 8,
+      "max_abs_jacobian": 24.20411491394043
+    },
+    {
+      "train_position": 123,
+      "kappa": 1,
+      "max_abs_jacobian": 1.5950621366500854
+    },
+    {
+      "train_position": 123,
+      "kappa": 2,
+      "max_abs_jacobian": 7.513118267059326
+    },
+    {
+      "train_position": 123,
+      "kappa": 4,
+      "max_abs_jacobian": 8.230719566345215
+    },
+    {
+      "train_position": 123,
+      "kappa": 8,
+      "max_abs_jacobian": 2.943469285964966
+    },
+    {
+      "train_position": 456,
+      "kappa": 1,
+      "max_abs_jacobian": 1.5282567739486694
+    },
+    {
+      "train_position": 456,
+      "kappa": 2,
+      "max_abs_jacobian": 3.1747217178344727
+    },
+    {
+      "train_position": 456,
+      "kappa": 4,
+      "max_abs_jacobian": 11.3850736618042
+    },
+    {
+      "train_position": 456,
+      "kappa": 8,
+      "max_abs_jacobian": 48.38188171386719
+    }
+  ],
+  "checkpoint_sha256": "44cf1600c09de4036d110cfe0fcbfb139db37d17ac7780c368ad0dd2fc0720ce"
+}

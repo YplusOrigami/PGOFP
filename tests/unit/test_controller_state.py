@@ -1,11 +1,11 @@
 import numpy as np
 import pytest
 
-from pgofp.controllers.manager import ControllerManager
-from pgofp.controllers.pid import InvertedPendulumPID, ReacherPID
-from pgofp.core.exceptions import PriorUnavailableError
-from pgofp.core.types import ControllerPrediction
-from pgofp.controllers.base import BaseController
+from rlharness.controllers.manager import ControllerManager
+from rlharness.controllers.pid import InvertedPendulumPID, ReacherPID
+from rlharness.core.exceptions import PriorUnavailableError
+from rlharness.core.types import ControllerPrediction
+from rlharness.controllers.base import BaseController
 
 
 def _obs(n=3, seed=0):
@@ -110,8 +110,8 @@ def test_failed_component_weight_moves_to_base_in_both_sampling_and_density(ctx_
     """invalid prior_valid reaches the source builder and zeroes the prior weight consistently (see test_sources too)."""
     import torch
 
-    from pgofp.core.specs import SourceSpec
-    from pgofp.priors.mixture import build_source
+    from rlharness.core.specs import SourceSpec
+    from rlharness.priors.mixture import build_source
 
     ctx = ctx_factory(B=2, d=1, M=1)
     ctx.prior_valid[0] = 0.0

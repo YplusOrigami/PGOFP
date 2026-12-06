@@ -1,0 +1,398 @@
+{
+  "distribution": {
+    "rows": [
+      {
+        "index": 4896,
+        "kappa": 1,
+        "score_ks": 0.041015625,
+        "action_ks": 0.052734375,
+        "action_w1": 0.003940301015973091,
+        "worst_error": 0.052734375
+      },
+      {
+        "index": 4896,
+        "kappa": 2,
+        "score_ks": 0.1083984375,
+        "action_ks": 0.068359375,
+        "action_w1": 0.003948716446757317,
+        "worst_error": 0.1083984375
+      },
+      {
+        "index": 4896,
+        "kappa": 3,
+        "score_ks": 0.16015625,
+        "action_ks": 0.087890625,
+        "action_w1": 0.005313092842698097,
+        "worst_error": 0.16015625
+      },
+      {
+        "index": 4896,
+        "kappa": 4,
+        "score_ks": 0.138671875,
+        "action_ks": 0.0908203125,
+        "action_w1": 0.004860452376306057,
+        "worst_error": 0.138671875
+      },
+      {
+        "index": 4896,
+        "kappa": 6,
+        "score_ks": 0.1328125,
+        "action_ks": 0.0791015625,
+        "action_w1": 0.0034030217211693525,
+        "worst_error": 0.1328125
+      },
+      {
+        "index": 4896,
+        "kappa": 8,
+        "score_ks": 0.130859375,
+        "action_ks": 0.0712890625,
+        "action_w1": 0.0021081469021737576,
+        "worst_error": 0.130859375
+      },
+      {
+        "index": 3515,
+        "kappa": 1,
+        "score_ks": 0.0390625,
+        "action_ks": 0.0380859375,
+        "action_w1": 0.003016900271177292,
+        "worst_error": 0.0390625
+      },
+      {
+        "index": 3515,
+        "kappa": 2,
+        "score_ks": 0.0732421875,
+        "action_ks": 0.046875,
+        "action_w1": 0.0034389635547995567,
+        "worst_error": 0.0732421875
+      },
+      {
+        "index": 3515,
+        "kappa": 3,
+        "score_ks": 0.1591796875,
+        "action_ks": 0.0615234375,
+        "action_w1": 0.0032054493203759193,
+        "worst_error": 0.1591796875
+      },
+      {
+        "index": 3515,
+        "kappa": 4,
+        "score_ks": 0.2236328125,
+        "action_ks": 0.0654296875,
+        "action_w1": 0.002869359217584133,
+        "worst_error": 0.2236328125
+      },
+      {
+        "index": 3515,
+        "kappa": 6,
+        "score_ks": 0.34765625,
+        "action_ks": 0.10546875,
+        "action_w1": 0.003558199619874358,
+        "worst_error": 0.34765625
+      },
+      {
+        "index": 3515,
+        "kappa": 8,
+        "score_ks": 0.4375,
+        "action_ks": 0.134765625,
+        "action_w1": 0.004630221985280514,
+        "worst_error": 0.4375
+      },
+      {
+        "index": 3943,
+        "kappa": 1,
+        "score_ks": 0.0185546875,
+        "action_ks": 0.0224609375,
+        "action_w1": 0.001775662531144917,
+        "worst_error": 0.0224609375
+      },
+      {
+        "index": 3943,
+        "kappa": 2,
+        "score_ks": 0.046875,
+        "action_ks": 0.03515625,
+        "action_w1": 0.001832644222304225,
+        "worst_error": 0.046875
+      },
+      {
+        "index": 3943,
+        "kappa": 3,
+        "score_ks": 0.07421875,
+        "action_ks": 0.080078125,
+        "action_w1": 0.002696376759558916,
+        "worst_error": 0.080078125
+      },
+      {
+        "index": 3943,
+        "kappa": 4,
+        "score_ks": 0.0869140625,
+        "action_ks": 0.0751953125,
+        "action_w1": 0.0020704593043774366,
+        "worst_error": 0.0869140625
+      },
+      {
+        "index": 3943,
+        "kappa": 6,
+        "score_ks": 0.0888671875,
+        "action_ks": 0.0751953125,
+        "action_w1": 0.0019928726833313704,
+        "worst_error": 0.0888671875
+      },
+      {
+        "index": 3943,
+        "kappa": 8,
+        "score_ks": 0.0859375,
+        "action_ks": 0.07421875,
+        "action_w1": 0.0013557374477386475,
+        "worst_error": 0.0859375
+      },
+      {
+        "index": 4867,
+        "kappa": 1,
+        "score_ks": 0.03125,
+        "action_ks": 0.03515625,
+        "action_w1": 0.0031279651448130608,
+        "worst_error": 0.03515625
+      },
+      {
+        "index": 4867,
+        "kappa": 2,
+        "score_ks": 0.0771484375,
+        "action_ks": 0.06640625,
+        "action_w1": 0.0034995651803910732,
+        "worst_error": 0.0771484375
+      },
+      {
+        "index": 4867,
+        "kappa": 3,
+        "score_ks": 0.08984375,
+        "action_ks": 0.0673828125,
+        "action_w1": 0.003300640732049942,
+        "worst_error": 0.08984375
+      },
+      {
+        "index": 4867,
+        "kappa": 4,
+        "score_ks": 0.078125,
+        "action_ks": 0.0625,
+        "action_w1": 0.002456401940435171,
+        "worst_error": 0.078125
+      },
+      {
+        "index": 4867,
+        "kappa": 6,
+        "score_ks": 0.07421875,
+        "action_ks": 0.046875,
+        "action_w1": 0.0012887152843177319,
+        "worst_error": 0.07421875
+      },
+      {
+        "index": 4867,
+        "kappa": 8,
+        "score_ks": 0.091796875,
+        "action_ks": 0.0537109375,
+        "action_w1": 0.0010192464105784893,
+        "worst_error": 0.091796875
+      },
+      {
+        "index": 5001,
+        "kappa": 1,
+        "score_ks": 0.0498046875,
+        "action_ks": 0.0458984375,
+        "action_w1": 0.004206257872283459,
+        "worst_error": 0.0498046875
+      },
+      {
+        "index": 5001,
+        "kappa": 2,
+        "score_ks": 0.0859375,
+        "action_ks": 0.08203125,
+        "action_w1": 0.005821069236844778,
+        "worst_error": 0.0859375
+      },
+      {
+        "index": 5001,
+        "kappa": 3,
+        "score_ks": 0.1064453125,
+        "action_ks": 0.083984375,
+        "action_w1": 0.004651939030736685,
+        "worst_error": 0.1064453125
+      },
+      {
+        "index": 5001,
+        "kappa": 4,
+        "score_ks": 0.1005859375,
+        "action_ks": 0.0849609375,
+        "action_w1": 0.003444996662437916,
+        "worst_error": 0.1005859375
+      },
+      {
+        "index": 5001,
+        "kappa": 6,
+        "score_ks": 0.0888671875,
+        "action_ks": 0.076171875,
+        "action_w1": 0.0018463972955942154,
+        "worst_error": 0.0888671875
+      },
+      {
+        "index": 5001,
+        "kappa": 8,
+        "score_ks": 0.1162109375,
+        "action_ks": 0.078125,
+        "action_w1": 0.001305909245274961,
+        "worst_error": 0.1162109375
+      },
+      {
+        "index": 11068,
+        "kappa": 1,
+        "score_ks": 0.044921875,
+        "action_ks": 0.0263671875,
+        "action_w1": 0.0015699344221502542,
+        "worst_error": 0.044921875
+      },
+      {
+        "index": 11068,
+        "kappa": 2,
+        "score_ks": 0.1123046875,
+        "action_ks": 0.056640625,
+        "action_w1": 0.00490462826564908,
+        "worst_error": 0.1123046875
+      },
+      {
+        "index": 11068,
+        "kappa": 3,
+        "score_ks": 0.16015625,
+        "action_ks": 0.1005859375,
+        "action_w1": 0.007454198785126209,
+        "worst_error": 0.16015625
+      },
+      {
+        "index": 11068,
+        "kappa": 4,
+        "score_ks": 0.193359375,
+        "action_ks": 0.1240234375,
+        "action_w1": 0.007352810353040695,
+        "worst_error": 0.193359375
+      },
+      {
+        "index": 11068,
+        "kappa": 6,
+        "score_ks": 0.2333984375,
+        "action_ks": 0.11328125,
+        "action_w1": 0.005327662453055382,
+        "worst_error": 0.2333984375
+      },
+      {
+        "index": 11068,
+        "kappa": 8,
+        "score_ks": 0.220703125,
+        "action_ks": 0.1181640625,
+        "action_w1": 0.0031771825160831213,
+        "worst_error": 0.220703125
+      },
+      {
+        "index": 4977,
+        "kappa": 1,
+        "score_ks": 0.0283203125,
+        "action_ks": 0.041015625,
+        "action_w1": 0.003129759104922414,
+        "worst_error": 0.041015625
+      },
+      {
+        "index": 4977,
+        "kappa": 2,
+        "score_ks": 0.1259765625,
+        "action_ks": 0.0712890625,
+        "action_w1": 0.005349000915884972,
+        "worst_error": 0.1259765625
+      },
+      {
+        "index": 4977,
+        "kappa": 3,
+        "score_ks": 0.1982421875,
+        "action_ks": 0.0908203125,
+        "action_w1": 0.008559268899261951,
+        "worst_error": 0.1982421875
+      },
+      {
+        "index": 4977,
+        "kappa": 4,
+        "score_ks": 0.21484375,
+        "action_ks": 0.10546875,
+        "action_w1": 0.010073274374008179,
+        "worst_error": 0.21484375
+      },
+      {
+        "index": 4977,
+        "kappa": 6,
+        "score_ks": 0.166015625,
+        "action_ks": 0.11328125,
+        "action_w1": 0.010057535953819752,
+        "worst_error": 0.166015625
+      },
+      {
+        "index": 4977,
+        "kappa": 8,
+        "score_ks": 0.1875,
+        "action_ks": 0.1181640625,
+        "action_w1": 0.008043201640248299,
+        "worst_error": 0.1875
+      },
+      {
+        "index": 3062,
+        "kappa": 1,
+        "score_ks": 0.0380859375,
+        "action_ks": 0.044921875,
+        "action_w1": 0.003503412939608097,
+        "worst_error": 0.044921875
+      },
+      {
+        "index": 3062,
+        "kappa": 2,
+        "score_ks": 0.1591796875,
+        "action_ks": 0.1201171875,
+        "action_w1": 0.011905310675501823,
+        "worst_error": 0.1591796875
+      },
+      {
+        "index": 3062,
+        "kappa": 3,
+        "score_ks": 0.236328125,
+        "action_ks": 0.1630859375,
+        "action_w1": 0.018842361867427826,
+        "worst_error": 0.236328125
+      },
+      {
+        "index": 3062,
+        "kappa": 4,
+        "score_ks": 0.26171875,
+        "action_ks": 0.189453125,
+        "action_w1": 0.022195296362042427,
+        "worst_error": 0.26171875
+      },
+      {
+        "index": 3062,
+        "kappa": 6,
+        "score_ks": 0.2802734375,
+        "action_ks": 0.208984375,
+        "action_w1": 0.025215700268745422,
+        "worst_error": 0.2802734375
+      },
+      {
+        "index": 3062,
+        "kappa": 8,
+        "score_ks": 0.2783203125,
+        "action_ks": 0.22265625,
+        "action_w1": 0.025871457532048225,
+        "worst_error": 0.2783203125
+      }
+    ],
+    "worst_error": 0.4375,
+    "passed": false,
+    "samples_per_case": 1024,
+    "split": "validation",
+    "analytic_truth_used": false,
+    "target": "independent exact integer Best-of-kappa from frozen PPO and scorer"
+  },
+  "checkpoint_selection": false,
+  "motivation": "measure the frozen-score affine base before residual learning"
+}

@@ -2,8 +2,8 @@
 import torch
 from torch import nn
 
-from pgofp.density.diagnostics import generate_multistep, one_step_gap
-from pgofp.networks.mean_flow import MeanFlowNet
+from rlharness.density.diagnostics import generate_multistep, one_step_gap
+from rlharness.networks.mean_flow import MeanFlowNet
 
 
 def test_consistent_straight_flow_has_zero_gap():

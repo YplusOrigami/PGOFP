@@ -3,9 +3,9 @@ import json
 import sys
 from pathlib import Path
 
-from pgofp.experiments.benchmark_suite import build_plans, default_prior_paths, load_suite, phase
-from pgofp.experiments.launcher import Launcher
-from pgofp.experiments.manifest import MatrixManifest
+from rlharness.experiments.benchmark_suite import build_plans, default_prior_paths, load_suite, phase
+from rlharness.experiments.launcher import Launcher
+from rlharness.experiments.manifest import MatrixManifest
 
 
 def bootstrap():
@@ -93,7 +93,7 @@ def test_failed_phase_is_recorded_with_a_redacted_error(tmp_path, monkeypatch):
 
 
 def test_short_phases_remain_visible_between_parent_polls(tmp_path, capsys):
-    from pgofp.logging.progress import ProgressDisplay, ProgressFile
+    from rlharness.logging.progress import ProgressDisplay, ProgressFile
 
     path = tmp_path / "progress.json"
     progress = ProgressFile(path, True)

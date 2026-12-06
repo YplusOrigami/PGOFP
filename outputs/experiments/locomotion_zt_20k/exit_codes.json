@@ -1,0 +1,22 @@
+[
+  {
+    "task": "half_cheetah",
+    "proposal": "standard_normal",
+    "exit_code": 1
+  },
+  {
+    "task": "half_cheetah",
+    "proposal": "replay_action",
+    "exit_code": 0
+  },
+  {
+    "task": "walker2d",
+    "proposal": "standard_normal",
+    "exit_code": 1
+  },
+  {
+    "task": "walker2d",
+    "proposal": "replay_action",
+    "exit_code": 0
+  }
+]

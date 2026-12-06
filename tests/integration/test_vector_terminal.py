@@ -3,19 +3,19 @@ import numpy as np
 import pytest
 import torch
 
-from pgofp.config.compose import compose
-from pgofp.controllers.manager import ControllerManager
-from pgofp.core.types import ContextSpec
-from pgofp.data.replay_buffer import ReplayBuffer
-from pgofp.envs.factory import make_pool
-from pgofp.envs.toy import ToyReach
-from pgofp.envs.vector import SyncEnvPool
-from pgofp.training.collector import Collector
-from pgofp.utils.normalization import RunningNorm
-from pgofp.utils.seed import RngStreams
-from pgofp.controllers.base import BaseController
-from pgofp.core.types import ControllerPrediction
-from pgofp.core.specs import SourceSpec
+from rlharness.config.compose import compose
+from rlharness.controllers.manager import ControllerManager
+from rlharness.core.types import ContextSpec
+from rlharness.data.replay_buffer import ReplayBuffer
+from rlharness.envs.factory import make_pool
+from rlharness.envs.toy import ToyReach
+from rlharness.envs.vector import SyncEnvPool
+from rlharness.training.collector import Collector
+from rlharness.utils.normalization import RunningNorm
+from rlharness.utils.seed import RngStreams
+from rlharness.controllers.base import BaseController
+from rlharness.core.types import ControllerPrediction
+from rlharness.core.specs import SourceSpec
 
 
 class _CountingController(BaseController):
@@ -38,7 +38,7 @@ class _CountingController(BaseController):
 
 class _Agent:
     def act(self, ctx, spec, norm, gen, deterministic=False, K=1):
-        from pgofp.core.types import ActionResult
+        from rlharness.core.types import ActionResult
         a = torch.zeros(len(ctx), 2)
         return ActionResult(a, a, a)
 
@@ -78,7 +78,7 @@ def test_termination_stops_bootstrap():
 
     class Push:
         def act(self, ctx, spec, norm, gen, deterministic=False, K=1):
-            from pgofp.core.types import ActionResult
+            from rlharness.core.types import ActionResult
             a = torch.ones(len(ctx), 2)
             return ActionResult(a, a, a)
 
